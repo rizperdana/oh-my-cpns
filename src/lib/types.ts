@@ -53,6 +53,7 @@ export interface Facets {
   agencies: { agency: string; n: number; quota: number }[];
   levels: { level: string; n: number }[];
   groups: { grp: string; n: number; label: string }[];
+  majors: { major: string; n: number }[];
   totals: { formations: number; quota: number };
 }
 

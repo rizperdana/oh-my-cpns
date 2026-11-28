@@ -107,6 +107,7 @@ app.get("/api/formations", async (c) => {
   const agency = c.req.query("agency") ?? "";
   const level = c.req.query("level") ?? "";
   const group = c.req.query("group") ?? "";
+  const major = (c.req.query("major") ?? "").trim();
   const sort = c.req.query("sort") ?? "quota";
   const page = Math.max(1, Number(c.req.query("page") ?? 1) || 1);
   const limit = Math.min(100, Math.max(1, Number(c.req.query("limit") ?? 25) || 25));
@@ -130,6 +131,10 @@ app.get("/api/formations", async (c) => {
   if (group) {
     where.push("skb_group = ?");
     params.push(group);
+  }
+  if (major) {
+    where.push("EXISTS (SELECT 1 FROM formation_majors m WHERE m.formation_id = formations.id AND m.major = ?)");
+    params.push(major);
   }
   const order =
     sort === "agency"
@@ -160,16 +165,18 @@ app.get("/api/formations", async (c) => {
 });
 
 app.get("/api/formations/facets", async (c) => {
-  const [agencies, levels, groups, totals] = await Promise.all([
+  const [agencies, levels, groups, majors, totals] = await Promise.all([
     c.env.DB.prepare("SELECT agency, COUNT(*) AS n, SUM(quota_total) AS quota FROM formations GROUP BY agency ORDER BY agency").all<{ agency: string; n: number; quota: number }>(),
     c.env.DB.prepare("SELECT education_level AS level, COUNT(*) AS n FROM formations WHERE education_level IS NOT NULL GROUP BY education_level ORDER BY level").all<{ level: string; n: number }>(),
     c.env.DB.prepare("SELECT skb_group AS grp, COUNT(*) AS n FROM formations GROUP BY skb_group").all<{ grp: string; n: number }>(),
+    c.env.DB.prepare("SELECT major, COUNT(*) AS n FROM formation_majors GROUP BY major ORDER BY major").all<{ major: string; n: number }>(),
     c.env.DB.prepare("SELECT COUNT(*) AS formations, COALESCE(SUM(quota_total),0) AS quota FROM formations").first<{ formations: number; quota: number }>(),
   ]);
   return c.json({
     agencies: agencies.results ?? [],
     levels: levels.results ?? [],
     groups: (groups.results ?? []).map((g) => ({ ...g, label: skbGroupLabel(g.grp) })),
+    majors: majors.results ?? [],
     totals: totals ?? { formations: 0, quota: 0 },
   });
 });

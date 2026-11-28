@@ -10,8 +10,10 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
 - **Formasi** — 5.333 formasi CPNS 2026 dari API portal SSCASN
   (`api-rekrutmen.bkn.go.id/portal/api/spf`): instansi, jabatan, kualifikasi pendidikan,
   unit penempatan, kuota per jenis formasi, **rentang gaji**, batas usia, uraian tugas,
-  dan daftar dokumen persyaratan. Hasil ekstraksi PDF pengumuman instansi tetap tersimpan
-  di `data/formations/` sebagai cadangan (`data/extraction-report.md`).
+  dan daftar dokumen persyaratan. Filter tersedia per instansi, jenjang, rumpun SKB, dan
+  **jurusan** (1.338 program studi, exact match lewat tabel `formation_majors`). Hasil
+  ekstraksi PDF pengumuman instansi tetap tersimpan di `data/formations/` sebagai
+  cadangan (`data/extraction-report.md`).
 - **Alur CPNS** — 10 tahap dari pengumuman sampai pengangkatan, jadwal resmi
   25 Nov 2026 – 22 Mei 2027, ambang batas, dan FAQ singkat.
 - **Latihan & Ujian** — SKD (TWK 30 / TIU 35 / TKP 45, 100 menit) dan SKB 40 soal

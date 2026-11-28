@@ -17,6 +17,7 @@ export default function Formations() {
   const agency = params.get("agency") ?? "";
   const level = params.get("level") ?? "";
   const group = params.get("group") ?? "";
+  const major = params.get("major") ?? "";
   const sort = params.get("sort") ?? "quota";
   const page = Number(params.get("page") ?? 1) || 1;
 
@@ -42,6 +43,7 @@ export default function Formations() {
     if (agency) search.set("agency", agency);
     if (level) search.set("level", level);
     if (group) search.set("group", group);
+    if (major) search.set("major", major);
     if (sort) search.set("sort", sort);
     search.set("page", String(page));
     api<ListResponse>(`/api/formations?${search}`)
@@ -55,10 +57,10 @@ export default function Formations() {
     return () => {
       alive = false;
     };
-  }, [q, agency, level, group, sort, page]);
+  }, [q, agency, level, group, major, sort, page]);
 
   const groupOptions = useMemo(() => facets?.groups ?? [], [facets]);
-  const activeFilters = [agency, level, group].filter(Boolean).length;
+  const activeFilters = [agency, level, group, major].filter(Boolean).length;
 
   const update = (patch: Record<string, string>) => {
     const next = new URLSearchParams(params);
@@ -118,6 +120,14 @@ export default function Formations() {
           {groupOptions.map((g) => (
             <option key={g.grp} value={g.grp}>
               {g.label}
+            </option>
+          ))}
+        </select>
+        <select className="input" value={major} onChange={(e) => update({ major: e.target.value })} aria-label="Jurusan">
+          <option value="">Semua jurusan</option>
+          {facets?.majors.map((m) => (
+            <option key={m.major} value={m.major}>
+              {m.major} ({m.n})
             </option>
           ))}
         </select>
