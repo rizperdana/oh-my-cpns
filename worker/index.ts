@@ -13,6 +13,15 @@ import {
 import { detectFlags, flagSeverity, scoreAttempt, type AnswerEntry, type ClientSignals } from "./scoring";
 import type { Question } from "./scoring";
 import flow from "../data/flow.json";
+import {
+  formationCount,
+  formationFacets,
+  formationLabel,
+  formationSkbGroup,
+  formationView,
+  getFormation,
+  listFormations,
+} from "./formations";
 
 const app = new Hono<{ Bindings: Env; Variables: Variables }>();
 
@@ -42,10 +51,9 @@ app.get("/api/meta", (c) =>
 );
 
 
-app.get("/api/health", async (c) => {
-  const row = await c.env.DB.prepare("SELECT COUNT(*) AS n FROM formations").first<{ n: number }>();
-  return c.json({ ok: true, formations: row?.n ?? 0, ts: new Date().toISOString() });
-});
+app.get("/api/health", (c) =>
+  c.json({ ok: true, formations: formationCount(), ts: new Date().toISOString() }),
+);
 app.get("/api/flow", (c) => c.json(flow));
 
 app.put("/api/me/formation", async (c) => {
@@ -59,134 +67,30 @@ app.put("/api/me/formation", async (c) => {
 });
 
 // --- formations -------------------------------------------------------------
+// Statis: dibaca dari bundel worker (worker/formations.ts), bukan D1, supaya
+// kuota tulis D1 tidak terpakai untuk data yang tidak pernah berubah.
 
-interface FormationRow {
-  id: string;
-  agency: string;
-  agency_short: string | null;
-  title: string;
-  code: string | null;
-  education: string;
-  education_level: string | null;
-  unit: string | null;
-  location: string | null;
-  quota_umum: number;
-  quota_disabilitas: number;
-  quota_papua: number;
-  quota_cumlaude: number;
-  quota_total: number;
-  skb_group: string;
-  pdf: string | null;
-  page: number | null;
-  salary_min: number | null;
-  salary_max: number | null;
-  usia_min: number | null;
-  usia_max: number | null;
-  jenis_formasi: string | null;
-  jobdesc: string | null;
-  requirements: string | null;
-  source: string | null;
-}
-
-/** requirements disimpan sebagai JSON array teks; klien menerima array. */
-function formationView(row: FormationRow) {
-  let requirements: string[] = [];
-  if (row.requirements) {
-    try {
-      const parsed: unknown = JSON.parse(row.requirements);
-      if (Array.isArray(parsed)) requirements = parsed.filter((x): x is string => typeof x === "string");
-    } catch {
-      requirements = [];
-    }
-  }
-  return { ...row, requirements, skbGroupLabel: skbGroupLabel(row.skb_group) };
-}
-
-app.get("/api/formations", async (c) => {
-  const q = (c.req.query("q") ?? "").trim();
-  const agency = c.req.query("agency") ?? "";
-  const level = c.req.query("level") ?? "";
-  const group = c.req.query("group") ?? "";
-  const major = (c.req.query("major") ?? "").trim();
-  const sort = c.req.query("sort") ?? "quota";
+app.get("/api/formations", (c) => {
   const page = Math.max(1, Number(c.req.query("page") ?? 1) || 1);
   const limit = Math.min(100, Math.max(1, Number(c.req.query("limit") ?? 25) || 25));
-  const offset = (page - 1) * limit;
-
-  const where: string[] = ["quota_total > 0"];
-  const params: unknown[] = [];
-  if (q) {
-    where.push("(title LIKE ? OR agency LIKE ? OR education LIKE ? OR unit LIKE ? OR location LIKE ?)");
-    const like = `%${q}%`;
-    params.push(like, like, like, like, like);
-  }
-  if (agency) {
-    where.push("agency = ?");
-    params.push(agency);
-  }
-  if (level) {
-    where.push("education_level = ?");
-    params.push(level);
-  }
-  if (group) {
-    where.push("skb_group = ?");
-    params.push(group);
-  }
-  if (major) {
-    where.push("EXISTS (SELECT 1 FROM formation_majors m WHERE m.formation_id = formations.id AND m.major = ?)");
-    params.push(major);
-  }
-  const order =
-    sort === "agency"
-      ? "agency, title"
-      : sort === "title"
-        ? "title"
-        : sort === "salary"
-          ? "salary_max DESC, quota_total DESC"
-          : "quota_total DESC, agency";
-  const clause = where.join(" AND ");
-
-  const [rows, total] = await Promise.all([
-    c.env.DB.prepare(`SELECT * FROM formations WHERE ${clause} ORDER BY ${order} LIMIT ? OFFSET ?`)
-      .bind(...params, limit, offset)
-      .all<FormationRow>(),
-    c.env.DB.prepare(`SELECT COUNT(*) AS n FROM formations WHERE ${clause}`)
-      .bind(...params)
-      .first<{ n: number }>(),
-  ]);
-
-  return c.json({
-    formations: (rows.results ?? []).map(formationView),
-    total: total?.n ?? 0,
-    page,
-    limit,
-    pages: Math.max(1, Math.ceil((total?.n ?? 0) / limit)),
-  });
+  return c.json(
+    listFormations({
+      q: c.req.query("q"),
+      agency: c.req.query("agency"),
+      level: c.req.query("level"),
+      group: c.req.query("group"),
+      major: c.req.query("major"),
+      sort: c.req.query("sort"),
+      page,
+      limit,
+    }),
+  );
 });
 
-app.get("/api/formations/facets", async (c) => {
-  const [agencies, levels, groups, majors, totals] = await Promise.all([
-    c.env.DB.prepare("SELECT agency, COUNT(*) AS n, SUM(quota_total) AS quota FROM formations GROUP BY agency ORDER BY agency").all<{ agency: string; n: number; quota: number }>(),
-    c.env.DB.prepare("SELECT education_level AS level, COUNT(*) AS n FROM formations WHERE education_level IS NOT NULL GROUP BY education_level ORDER BY level").all<{ level: string; n: number }>(),
-    c.env.DB.prepare("SELECT skb_group AS grp, COUNT(*) AS n FROM formations GROUP BY skb_group").all<{ grp: string; n: number }>(),
-    c.env.DB.prepare("SELECT major, COUNT(*) AS n FROM formation_majors GROUP BY major ORDER BY major").all<{ major: string; n: number }>(),
-    c.env.DB.prepare("SELECT COUNT(*) AS formations, COALESCE(SUM(quota_total),0) AS quota FROM formations").first<{ formations: number; quota: number }>(),
-  ]);
-  return c.json({
-    agencies: agencies.results ?? [],
-    levels: levels.results ?? [],
-    groups: (groups.results ?? []).map((g) => ({ ...g, label: skbGroupLabel(g.grp) })),
-    majors: majors.results ?? [],
-    totals: totals ?? { formations: 0, quota: 0 },
-  });
-});
+app.get("/api/formations/facets", (c) => c.json(formationFacets()));
 
-app.get("/api/formations/:id", async (c) => {
-  const row = await c.env.DB.prepare(
-    "SELECT f.*, r.items AS requirements FROM formations f LEFT JOIN formation_requirements r ON r.id = f.requirements_id WHERE f.id = ?",
-  )
-    .bind(c.req.param("id"))
-    .first<FormationRow>();
+app.get("/api/formations/:id", (c) => {
+  const row = getFormation(c.req.param("id"));
   if (!row) return c.json({ error: "not_found" }, 404);
   return c.json({ formation: formationView(row) });
 });
@@ -245,13 +149,13 @@ app.post("/api/attempts", async (c) => {
   let formationId = body.formationId ?? user?.formation_id ?? null;
 
   if (mode === "skb" && !groupKey && formationId) {
-    const f = await c.env.DB.prepare("SELECT skb_group FROM formations WHERE id = ?").bind(formationId).first<{ skb_group: string }>();
-    groupKey = f?.skb_group ?? null;
-    if (!f) formationId = null;
+    const g = formationSkbGroup(formationId);
+    groupKey = g;
+    if (!g) formationId = null;
   }
   if (mode === "skb" && formationId) {
-    const f = await c.env.DB.prepare("SELECT skb_group FROM formations WHERE id = ?").bind(formationId).first<{ skb_group: string }>();
-    if (f) groupKey = f.skb_group;
+    const g = formationSkbGroup(formationId);
+    if (g) groupKey = g;
   }
 
   const id = auth.randomToken(9);
@@ -451,11 +355,10 @@ app.get("/api/leaderboard", async (c) => {
     params.push(group);
   }
   const rows = await c.env.DB.prepare(
-    `SELECT a.id, a.mode, a.group_key, a.score, a.max_score, a.duration_ms, a.flagged, a.finished_at,
-            u.username, u.display_name, f.agency, f.title
+    `SELECT a.id, a.mode, a.group_key, a.formation_id, a.score, a.max_score, a.duration_ms,
+            a.flagged, a.finished_at, u.username, u.display_name
      FROM attempts a
      JOIN users u ON u.id = a.user_id
-     LEFT JOIN formations f ON f.id = a.formation_id
      WHERE ${clause}
      ORDER BY a.flagged ASC, a.score DESC, a.duration_ms ASC
      LIMIT ?`,
@@ -465,26 +368,29 @@ app.get("/api/leaderboard", async (c) => {
       id: string;
       mode: string;
       group_key: string | null;
-      score: number;
+      formation_id: string | null;
       max_score: number;
       duration_ms: number;
       flagged: number;
       finished_at: string;
       username: string;
       display_name: string | null;
-      agency: string | null;
-      title: string | null;
     }>();
 
   return c.json({
     mode,
     group: mode === "skb" ? group : null,
     groupLabel: mode === "skb" && group ? skbGroupLabel(group) : null,
-    rows: (rows.results ?? []).map((r, i) => ({
-      rank: i + 1,
-      ...r,
-      groupLabel: r.mode === "skb" ? skbGroupLabel(r.group_key) : null,
-    })),
+    rows: (rows.results ?? []).map((r, i) => {
+      const label = formationLabel(r.formation_id);
+      return {
+        rank: i + 1,
+        agency: label?.agency ?? null,
+        title: label?.title ?? null,
+        ...r,
+        groupLabel: r.mode === "skb" ? skbGroupLabel(r.group_key) : null,
+      };
+    }),
   });
 });
 

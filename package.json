@@ -10,10 +10,7 @@
     "preview": "vite preview",
     "typecheck": "tsc -b",
     "db:local": "wrangler d1 execute oh-my-cpns --local --file=./migrations/0001_init.sql",
-    "db:seed:local": "wrangler d1 execute oh-my-cpns --local --file=./migrations/0002_seed.sql",
     "db:remote": "wrangler d1 execute oh-my-cpns --remote --file=./migrations/0001_init.sql",
-    "db:seed:remote": "wrangler d1 execute oh-my-cpns --remote --file=./migrations/0002_seed.sql",
-    "seed:build": "node scripts/build-seed.mjs",
     "deploy": "npm run build && wrangler deploy",
     "gen:tiu": "node scripts/gen-tiu.mjs"
   },

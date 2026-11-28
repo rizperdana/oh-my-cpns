@@ -44,26 +44,3 @@ CREATE TABLE IF NOT EXISTS attempts (
 );
 CREATE INDEX IF NOT EXISTS idx_attempts_user ON attempts(user_id, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_attempts_rank ON attempts(mode, submission, score DESC);
-
-CREATE TABLE IF NOT EXISTS formations (
-  id TEXT PRIMARY KEY,
-  agency TEXT NOT NULL,
-  agency_short TEXT,
-  title TEXT NOT NULL,
-  code TEXT,
-  education TEXT NOT NULL DEFAULT '',
-  education_level TEXT,
-  unit TEXT,
-  location TEXT,
-  quota_umum INTEGER NOT NULL DEFAULT 0,
-  quota_disabilitas INTEGER NOT NULL DEFAULT 0,
-  quota_papua INTEGER NOT NULL DEFAULT 0,
-  quota_cumlaude INTEGER NOT NULL DEFAULT 0,
-  quota_total INTEGER NOT NULL DEFAULT 0,
-  skb_group TEXT NOT NULL DEFAULT 'administrasi',
-  pdf TEXT,
-  page INTEGER
-);
-CREATE INDEX IF NOT EXISTS idx_formations_agency ON formations(agency);
-CREATE INDEX IF NOT EXISTS idx_formations_level ON formations(education_level);
-CREATE INDEX IF NOT EXISTS idx_formations_group ON formations(skb_group);

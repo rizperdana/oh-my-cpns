@@ -11,7 +11,7 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
   (`api-rekrutmen.bkn.go.id/portal/api/spf`): instansi, jabatan, kualifikasi pendidikan,
   unit penempatan, kuota per jenis formasi, **rentang gaji**, batas usia, uraian tugas,
   dan daftar dokumen persyaratan. Filter tersedia per instansi, jenjang, rumpun SKB, dan
-  **jurusan** (1.338 program studi, exact match lewat tabel `formation_majors`). Hasil
+  **jurusan** (1.338 program studi, exact match dari data formasi di bundel worker). Hasil
   ekstraksi PDF pengumuman instansi tetap tersimpan di `data/formations/` sebagai
   cadangan (`data/extraction-report.md`).
 - **Alur CPNS** — 10 tahap dari pengumuman sampai pengangkatan, jadwal resmi
@@ -24,25 +24,26 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
 
 ## Tumpukan
 
-Cloudflare Workers (Hono) + D1 + React 19/Vite. Autentikasi: username/password
+Cloudflare Workers (Hono) + React 19/Vite. Autentikasi: username/password
 (PBKDF2 210k, cookie sesi) atau Google OAuth.
+
+Data formasi (5.333 baris hasil scrape SSCASN) ikut bundel worker, bukan D1 — D1
+hanya menyimpan akun, sesi, percobaan, dan papan peringkat.
 
 ```
 worker/      API: auth, scoring, bank soal, routing
 src/         SPA React
-data/        bank soal, alur seleksi, hasil ekstraksi formasi
-scripts/     extract_formations.py, build-seed.mjs, ocr_pdf.sh
-migrations/  skema D1 + seed
+data/        bank soal, alur seleksi, hasil scrape formasi
+scripts/     scrape_formations.py, extract_formations.py, ocr_pdf.sh
+migrations/  skema D1 (akun, sesi, percobaan)
 ```
 
 ## Jalankan lokal
 
 ```bash
 npm install
-python3 scripts/extract_formations.py   # butuh PDF di ~/Documents/CCCPPNNSSSS
-node scripts/build-seed.mjs
 npx wrangler d1 execute oh-my-cpns --local --file=migrations/0001_init.sql
-npx wrangler d1 execute oh-my-cpns --local --file=migrations/0002_seed.sql
+python3 scripts/scrape_formations.py   # segarkan data/formations.json
 npm run dev:worker     # API di :8787
 npm run dev            # SPA di :5173
 ```
@@ -51,8 +52,6 @@ npm run dev            # SPA di :5173
 
 ```bash
 npx wrangler d1 execute oh-my-cpns --remote --file=migrations/0001_init.sql
-node scripts/build-seed.mjs
-npx wrangler d1 execute oh-my-cpns --remote --file=migrations/0002_seed.sql
 npm run deploy
 ```
 

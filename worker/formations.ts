@@ -1,0 +1,178 @@
+import rawFormations from "../data/formations.json";
+import rawRequirements from "../data/formation-requirements.json";
+import { skbGroupLabel } from "./bank";
+
+export interface Formation {
+  id: string;
+  agency: string;
+  agency_short: string | null;
+  title: string;
+  code: string | null;
+  education: string;
+  education_level: string | null;
+  unit: string | null;
+  location: string | null;
+  quota_umum: number;
+  quota_disabilitas: number;
+  quota_papua: number;
+  quota_cumlaude: number;
+  quota_total: number;
+  skb_group: string;
+  pdf: string | null;
+  page: number | null;
+  salary_min: number | null;
+  salary_max: number | null;
+  usia_min: number | null;
+  usia_max: number | null;
+  jenis_formasi: string | null;
+  jobdesc: string | null;
+  source: string | null;
+}
+
+export interface FormationRow extends Formation {
+  requirements_id: string | null;
+  /** pecahan `education` per jurusan, dipakai filter exact-match. */
+  majors: string[];
+  /** title+agency+education+unit+location huruf kecil untuk pencarian. */
+  search: string;
+}
+
+const REQ = rawRequirements as Record<string, string[]>;
+
+/**
+ * Data formasi bersifat statis (hasil scrape SSCASN, di-commit di repo) jadi
+ * disimpan di bundel worker, bukan D1. D1 hanya menampung users/sessions/attempts
+ * yang benar-benar ditulis — kuota tulis harian gratis tidak terpakai untuk membaca.
+ */
+const rows: FormationRow[] = (rawFormations as unknown as (Formation & { requirements_id?: string | null })[])
+  .filter((f) => f.quota_total > 0)
+  .map((f) => {
+    const majors = [...new Set(String(f.education ?? "").split("·").map((m) => m.trim()).filter(Boolean))];
+    return {
+      ...f,
+      requirements_id: f.requirements_id ?? null,
+      majors,
+      search: [f.title, f.agency, f.education, f.unit ?? "", f.location ?? ""].join(" ").toLowerCase(),
+    };
+  });
+
+const byId = new Map(rows.map((f) => [f.id, f]));
+
+export function formationView(f: FormationRow) {
+  const { requirements_id, search, majors, ...rest } = f;
+  void search;
+  void majors;
+  return {
+    ...rest,
+    requirements: (requirements_id && REQ[requirements_id]) || [],
+    skbGroupLabel: skbGroupLabel(f.skb_group),
+  };
+}
+
+export const formationCount = () => rows.length;
+
+export const getFormation = (id: string) => byId.get(id);
+
+export const formationSkbGroup = (id: string) => byId.get(id)?.skb_group ?? null;
+
+export const formationLabel = (id: string | null) => {
+  const f = id ? byId.get(id) : undefined;
+  return f ? { agency: f.agency, title: f.title } : null;
+};
+
+const ORDER: Record<string, (a: FormationRow, b: FormationRow) => number> = {
+  quota: (a, b) => b.quota_total - a.quota_total || a.agency.localeCompare(b.agency),
+  agency: (a, b) => a.agency.localeCompare(b.agency) || a.title.localeCompare(b.title),
+  title: (a, b) => a.title.localeCompare(b.title),
+  salary: (a, b) => (b.salary_max ?? 0) - (a.salary_max ?? 0) || b.quota_total - a.quota_total,
+};
+
+/** Daftar terurut dibangun sekali per kunci sort, bukan per request. */
+const sorted = new Map<string, FormationRow[]>();
+
+function sortedRows(sort: string) {
+  const key = sort in ORDER ? sort : "quota";
+  let list = sorted.get(key);
+  if (!list) {
+    list = [...rows].sort(ORDER[key]);
+    sorted.set(key, list);
+  }
+  return list;
+}
+
+export interface FormationQuery {
+  q?: string;
+  agency?: string;
+  level?: string;
+  group?: string;
+  major?: string;
+  sort?: string;
+  page: number;
+  limit: number;
+}
+
+export function listFormations({ q, agency, level, group, major, sort, page, limit }: FormationQuery) {
+  const needle = (q ?? "").trim().toLowerCase();
+  const filtered = sortedRows(sort ?? "quota").filter(
+    (f) =>
+      (!needle || f.search.includes(needle)) &&
+      (!agency || f.agency === agency) &&
+      (!level || f.education_level === level) &&
+      (!group || f.skb_group === group) &&
+      (!major || f.majors.includes(major)),
+  );
+  const total = filtered.length;
+  const start = (page - 1) * limit;
+  return {
+    formations: filtered.slice(start, start + limit).map(formationView),
+    total,
+    page,
+    limit,
+    pages: Math.max(1, Math.ceil(total / limit)),
+  };
+}
+
+export interface Facets {
+  agencies: { agency: string; n: number; quota: number }[];
+  levels: { level: string; n: number }[];
+  groups: { grp: string; n: number; label: string }[];
+  majors: { major: string; n: number }[];
+  totals: { formations: number; quota: number };
+}
+
+let facets: Facets | null = null;
+
+export function formationFacets(): Facets {
+  if (facets) return facets;
+  const agencies = new Map<string, { n: number; quota: number }>();
+  const levels = new Map<string, number>();
+  const groups = new Map<string, number>();
+  const majors = new Map<string, number>();
+  let quota = 0;
+
+  for (const f of rows) {
+    const a = agencies.get(f.agency) ?? { n: 0, quota: 0 };
+    a.n += 1;
+    a.quota += f.quota_total;
+    agencies.set(f.agency, a);
+    if (f.education_level) levels.set(f.education_level, (levels.get(f.education_level) ?? 0) + 1);
+    groups.set(f.skb_group, (groups.get(f.skb_group) ?? 0) + 1);
+    for (const m of f.majors) majors.set(m, (majors.get(m) ?? 0) + 1);
+    quota += f.quota_total;
+  }
+
+  facets = {
+    agencies: [...agencies]
+      .map(([agency, v]) => ({ agency, n: v.n, quota: v.quota }))
+      .sort((a, b) => a.agency.localeCompare(b.agency)),
+    levels: [...levels]
+      .map(([level, n]) => ({ level, n }))
+      .sort((a, b) => a.level.localeCompare(b.level)),
+    groups: [...groups].map(([grp, n]) => ({ grp, n, label: skbGroupLabel(grp) })),
+    majors: [...majors]
+      .map(([major, n]) => ({ major, n }))
+      .sort((a, b) => a.major.localeCompare(b.major)),
+    totals: { formations: rows.length, quota },
+  };
+  return facets;
+}
