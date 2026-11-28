@@ -78,6 +78,28 @@ interface FormationRow {
   skb_group: string;
   pdf: string | null;
   page: number | null;
+  salary_min: number | null;
+  salary_max: number | null;
+  usia_min: number | null;
+  usia_max: number | null;
+  jenis_formasi: string | null;
+  jobdesc: string | null;
+  requirements: string | null;
+  source: string | null;
+}
+
+/** requirements disimpan sebagai JSON array teks; klien menerima array. */
+function formationView(row: FormationRow) {
+  let requirements: string[] = [];
+  if (row.requirements) {
+    try {
+      const parsed: unknown = JSON.parse(row.requirements);
+      if (Array.isArray(parsed)) requirements = parsed.filter((x): x is string => typeof x === "string");
+    } catch {
+      requirements = [];
+    }
+  }
+  return { ...row, requirements, skbGroupLabel: skbGroupLabel(row.skb_group) };
 }
 
 app.get("/api/formations", async (c) => {
@@ -93,9 +115,9 @@ app.get("/api/formations", async (c) => {
   const where: string[] = ["quota_total > 0"];
   const params: unknown[] = [];
   if (q) {
-    where.push("(title LIKE ? OR agency LIKE ? OR education LIKE ? OR unit LIKE ?)");
+    where.push("(title LIKE ? OR agency LIKE ? OR education LIKE ? OR unit LIKE ? OR location LIKE ?)");
     const like = `%${q}%`;
-    params.push(like, like, like, like);
+    params.push(like, like, like, like, like);
   }
   if (agency) {
     where.push("agency = ?");
@@ -109,7 +131,14 @@ app.get("/api/formations", async (c) => {
     where.push("skb_group = ?");
     params.push(group);
   }
-  const order = sort === "agency" ? "agency, title" : sort === "title" ? "title" : "quota_total DESC, agency";
+  const order =
+    sort === "agency"
+      ? "agency, title"
+      : sort === "title"
+        ? "title"
+        : sort === "salary"
+          ? "salary_max DESC, quota_total DESC"
+          : "quota_total DESC, agency";
   const clause = where.join(" AND ");
 
   const [rows, total] = await Promise.all([
@@ -122,7 +151,7 @@ app.get("/api/formations", async (c) => {
   ]);
 
   return c.json({
-    formations: rows.results ?? [],
+    formations: (rows.results ?? []).map(formationView),
     total: total?.n ?? 0,
     page,
     limit,
@@ -146,9 +175,13 @@ app.get("/api/formations/facets", async (c) => {
 });
 
 app.get("/api/formations/:id", async (c) => {
-  const row = await c.env.DB.prepare("SELECT * FROM formations WHERE id = ?").bind(c.req.param("id")).first<FormationRow>();
+  const row = await c.env.DB.prepare(
+    "SELECT f.*, r.items AS requirements FROM formations f LEFT JOIN formation_requirements r ON r.id = f.requirements_id WHERE f.id = ?",
+  )
+    .bind(c.req.param("id"))
+    .first<FormationRow>();
   if (!row) return c.json({ error: "not_found" }, 404);
-  return c.json({ formation: { ...row, skbGroupLabel: skbGroupLabel(row.skb_group) } });
+  return c.json({ formation: formationView(row) });
 });
 
 // --- attempts ---------------------------------------------------------------

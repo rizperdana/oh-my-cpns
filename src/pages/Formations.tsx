@@ -125,6 +125,7 @@ export default function Formations() {
           <option value="quota">Kuota terbanyak</option>
           <option value="agency">Instansi A–Z</option>
           <option value="title">Jabatan A–Z</option>
+          <option value="salary">Gaji tertinggi</option>
         </select>
         <button className="btn btn-primary" type="submit">
           Cari
@@ -163,6 +164,7 @@ export default function Formations() {
                   <th>Jabatan</th>
                   <th>Jenjang</th>
                   <th>Penempatan</th>
+                  <th className="num">Gaji / bulan</th>
                   <th className="num">Umum</th>
                   <th className="num">Khusus</th>
                   <th className="num">Total</th>
@@ -187,6 +189,11 @@ export default function Formations() {
                       <td>
                         {f.unit ?? "—"}
                         {f.location ? <span className="cell-sub">{f.location}</span> : null}
+                      </td>
+                      <td className="num">
+                        {f.salary_min
+                          ? `${(f.salary_min / 1e6).toFixed(1).replace(".", ",")}–${((f.salary_max ?? f.salary_min) / 1e6).toFixed(1).replace(".", ",")} jt`
+                          : "—"}
                       </td>
                       <td className="num">{f.quota_umum}</td>
                       <td className="num">{khusus}</td>

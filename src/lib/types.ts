@@ -36,6 +36,14 @@ export interface Formation {
   quota_cumlaude: number;
   quota_total: number;
   skb_group: string;
+  salary_min: number | null;
+  salary_max: number | null;
+  usia_min: number | null;
+  usia_max: number | null;
+  jenis_formasi: string | null;
+  jobdesc: string | null;
+  requirements: string[];
+  source: string | null;
   pdf: string | null;
   page: number | null;
   skbGroupLabel?: string;

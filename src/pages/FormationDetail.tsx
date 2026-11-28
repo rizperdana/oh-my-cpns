@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { api } from "../lib/api";
+import { api, formatNumber } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import type { Formation } from "../lib/types";
 
@@ -133,6 +133,30 @@ export default function FormationDetail() {
               <dt>Rumpun SKB</dt>
               <dd>{formation.skbGroupLabel ?? formation.skb_group}</dd>
             </div>
+
+            {formation.salary_min ? (
+              <div>
+                <dt>Gaji</dt>
+                <dd>
+                  Rp{formatNumber(formation.salary_min)} – Rp
+                  {formatNumber(formation.salary_max ?? formation.salary_min)} per bulan
+                </dd>
+              </div>
+            ) : null}
+            {formation.usia_min ? (
+              <div>
+                <dt>Batas usia</dt>
+                <dd>
+                  {formation.usia_min}–{formation.usia_max} tahun
+                </dd>
+              </div>
+            ) : null}
+            {formation.jenis_formasi ? (
+              <div>
+                <dt>Jenis formasi</dt>
+                <dd>{formation.jenis_formasi}</dd>
+              </div>
+            ) : null}
             {formation.pdf ? (
               <div>
                 <dt>Sumber</dt>
@@ -145,6 +169,24 @@ export default function FormationDetail() {
           </dl>
         </article>
       </section>
+
+      {formation.jobdesc ? (
+        <section className="card">
+          <h2>Uraian tugas</h2>
+          <p>{formation.jobdesc}</p>
+        </section>
+      ) : null}
+
+      {formation.requirements.length > 0 ? (
+        <section className="card">
+          <h2>Dokumen dan persyaratan</h2>
+          <ul className="list">
+            {formation.requirements.map((req) => (
+              <li key={req}>{req}</li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <section className="callout">
         <h2>Sebelum melamar</h2>

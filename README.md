@@ -7,11 +7,11 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
 
 ## Fitur
 
-- **Formasi** — 4.559 baris formasi hasil ekstraksi PDF pengumuman resmi instansi
-  (BPK, BPKP, BSSN, Kejagung, Kemenkop, Kemenkum, Kemenham, MA, POLRI, Kemenhut).
-  Lampiran IMIPAS dan KemenKeu berupa pindai yang tidak terbaca mesin; rinciannya di
-  `data/extraction-report.md`.
-  Cari berdasarkan jabatan, instansi, jenjang pendidikan, dan kelompok SKB.
+- **Formasi** — 5.333 formasi CPNS 2026 dari API portal SSCASN
+  (`api-rekrutmen.bkn.go.id/portal/api/spf`): instansi, jabatan, kualifikasi pendidikan,
+  unit penempatan, kuota per jenis formasi, **rentang gaji**, batas usia, uraian tugas,
+  dan daftar dokumen persyaratan. Hasil ekstraksi PDF pengumuman instansi tetap tersimpan
+  di `data/formations/` sebagai cadangan (`data/extraction-report.md`).
 - **Alur CPNS** — 10 tahap dari pengumuman sampai pengangkatan, jadwal resmi
   25 Nov 2026 – 22 Mei 2027, ambang batas, dan FAQ singkat.
 - **Latihan & Ujian** — SKD (TWK 30 / TIU 35 / TKP 45, 100 menit) dan SKB 40 soal
