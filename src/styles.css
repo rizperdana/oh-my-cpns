@@ -350,6 +350,11 @@ small,
   max-width: 220px;
 }
 
+.combo {
+  flex: 1 1 10rem;
+  max-width: 18rem;
+}
+
 .grow {
   flex: 1 1 220px;
 }

@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { api, formatNumber } from "../lib/api";
+import ComboBox from "../components/ComboBox";
 import type { Facets, Formation } from "../lib/types";
 
 interface ListResponse {
@@ -59,7 +60,6 @@ export default function Formations() {
     };
   }, [q, agency, level, group, major, sort, page]);
 
-  const groupOptions = useMemo(() => facets?.groups ?? [], [facets]);
   const activeFilters = [agency, level, group, major].filter(Boolean).length;
 
   const update = (patch: Record<string, string>) => {
@@ -99,44 +99,46 @@ export default function Formations() {
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Kata kunci formasi"
         />
-        <select className="input" value={agency} onChange={(e) => update({ agency: e.target.value })} aria-label="Instansi">
-          <option value="">Semua instansi</option>
-          {facets?.agencies.map((a) => (
-            <option key={a.agency} value={a.agency}>
-              {a.agency} ({a.n})
-            </option>
-          ))}
-        </select>
-        <select className="input" value={level} onChange={(e) => update({ level: e.target.value })} aria-label="Jenjang">
-          <option value="">Semua jenjang</option>
-          {facets?.levels.map((l) => (
-            <option key={l.level} value={l.level}>
-              {l.level}
-            </option>
-          ))}
-        </select>
-        <select className="input" value={group} onChange={(e) => update({ group: e.target.value })} aria-label="Rumpun SKB">
-          <option value="">Semua rumpun SKB</option>
-          {groupOptions.map((g) => (
-            <option key={g.grp} value={g.grp}>
-              {g.label}
-            </option>
-          ))}
-        </select>
-        <select className="input" value={major} onChange={(e) => update({ major: e.target.value })} aria-label="Jurusan">
-          <option value="">Semua jurusan</option>
-          {facets?.majors.map((m) => (
-            <option key={m.major} value={m.major}>
-              {m.major} ({m.n})
-            </option>
-          ))}
-        </select>
-        <select className="input" value={sort} onChange={(e) => update({ sort: e.target.value })} aria-label="Urutkan">
-          <option value="quota">Kuota terbanyak</option>
-          <option value="agency">Instansi A–Z</option>
-          <option value="title">Jabatan A–Z</option>
-          <option value="salary">Gaji tertinggi</option>
-        </select>
+        <ComboBox
+          ariaLabel="Instansi"
+          placeholder="Semua instansi"
+          value={agency}
+          onChange={(v) => update({ agency: v })}
+          options={(facets?.agencies ?? []).map((a) => ({ value: a.agency, label: `${a.agency} (${a.n})` }))}
+        />
+        <ComboBox
+          ariaLabel="Jenjang"
+          placeholder="Semua jenjang"
+          value={level}
+          onChange={(v) => update({ level: v })}
+          options={(facets?.levels ?? []).map((l) => ({ value: l.level, label: l.level }))}
+        />
+        <ComboBox
+          ariaLabel="Rumpun SKB"
+          placeholder="Semua rumpun SKB"
+          value={group}
+          onChange={(v) => update({ group: v })}
+          options={(facets?.groups ?? []).map((g) => ({ value: g.grp, label: `${g.label} (${g.n})` }))}
+        />
+        <ComboBox
+          ariaLabel="Jurusan"
+          placeholder="Semua jurusan"
+          value={major}
+          onChange={(v) => update({ major: v })}
+          options={(facets?.majors ?? []).map((m) => ({ value: m.major, label: `${m.major} (${m.n})` }))}
+        />
+        <ComboBox
+          ariaLabel="Urutkan"
+          placeholder="Urutkan: kuota terbanyak"
+          value={sort}
+          onChange={(v) => update({ sort: v })}
+          options={[
+            { value: "quota", label: "Kuota terbanyak" },
+            { value: "agency", label: "Instansi A–Z" },
+            { value: "title", label: "Jabatan A–Z" },
+            { value: "salary", label: "Gaji tertinggi" },
+          ]}
+        />
         <button className="btn btn-primary" type="submit">
           Cari
         </button>
