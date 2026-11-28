@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "hukum",
+  "label": "Hukum",
+  "questions": [
+    {
+      "id": "skb-hukum-0001",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Dalam hierarki peraturan perundang-undangan di Indonesia, norma hukum tertinggi adalah...",
+      "options": [
+        "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+        "Undang-Undang",
+        "Peraturan Pemerintah",
+        "Ketetapan MPR"
+      ],
+      "answer": 0,
+      "explanation": "UUD 1945 merupakan hukum dasar dan norma tertinggi dalam hierarki peraturan perundang-undangan Indonesia."
+    },
+    {
+      "id": "skb-hukum-0002",
+      "topic": "Hukum Pidana",
+      "difficulty": 1,
+      "stem": "Asas yang menyatakan tidak ada perbuatan yang dapat dipidana kecuali atas kekuatan peraturan pidana yang sudah ada sebelum perbuatan dilakukan adalah asas...",
+      "options": [
+        "oportunitas",
+        "subsidiaritas",
+        "proporsionalitas",
+        "legalitas"
+      ],
+      "answer": 3,
+      "explanation": "Asas legalitas (nullum crimen sine lege) menjamin kepastian hukum dan menjadi dasar pemidanaan dalam KUHP."
+    },
+    {
+      "id": "skb-hukum-0003",
+      "topic": "Hukum Perdata",
+      "difficulty": 1,
+      "stem": "Asas bahwa perjanjian yang dibuat secara sah berlaku sebagai undang-undang bagi para pihak yang membuatnya dikenal sebagai...",
+      "options": [
+        "exceptio non adimpleti contractus",
+        "force majeure",
+        "pacta sunt servanda",
+        "rebus sic stantibus"
+      ],
+      "answer": 2,
+      "explanation": "Pacta sunt servanda mengikat para pihak untuk memenuhi prestasi yang diperjanjikan sesuai KUHPerdata."
+    },
+    {
+      "id": "skb-hukum-0004",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 1,
+      "stem": "Peradilan yang berwenang memeriksa dan memutus sengketa akibat keputusan administrasi negara adalah...",
+      "options": [
+        "Peradilan Militer",
+        "Peradilan Tata Usaha Negara",
+        "Peradilan Umum",
+        "Peradilan Agama"
+      ],
+      "answer": 1,
+      "explanation": "Peradilan Tata Usaha Negara mengadili sengketa antara badan atau pejabat tata usaha negara dan warga masyarakat."
+    },
+    {
+      "id": "skb-hukum-0005",
+      "topic": "Hukum Internasional",
+      "difficulty": 1,
+      "stem": "Sumber hukum internasional yang berupa kesepakatan tertulis antara dua atau lebih negara dan mengikat para pihak disebut...",
+      "options": [
+        "traktat",
+        "doktrin",
+        "resolusi organisasi internasional",
+        "soft law"
+      ],
+      "answer": 0,
+      "explanation": "Traktat atau perjanjian internasional adalah sumber hukum internasional utama yang mengikat negara peserta."
+    },
+    {
+      "id": "skb-hukum-0006",
+      "topic": "Etika Profesi Hukum",
+      "difficulty": 1,
+      "stem": "Kewajiban advokat untuk merahasiakan informasi yang diperoleh dari klien dalam menjalankan profesinya disebut...",
+      "options": [
+        "pro bono",
+        "legal standing",
+        "due process",
+        "kerahasiaan klien"
+      ],
+      "answer": 3,
+      "explanation": "Asas kerahasiaan melindungi komunikasi advokat dan klien agar klien dapat mengungkapkan fakta secara jujur."
+    },
+    {
+      "id": "skb-hukum-0007",
+      "topic": "Penalaran Hukum",
+      "difficulty": 1,
+      "stem": "Asas yang menganggap setiap orang mengetahui hukum setelah peraturan diundangkan disebut...",
+      "options": [
+        "praduga tak bersalah",
+        "legalitas",
+        "fiksi hukum",
+        "presumsi kesalahan"
+      ],
+      "answer": 2,
+      "explanation": "Fiksi hukum berarti ketidaktahuan hukum tidak menjadi alasan pembenar untuk tidak menaati peraturan."
+    },
+    {
+      "id": "skb-hukum-0008",
+      "topic": "Legal Drafting",
+      "difficulty": 1,
+      "stem": "Bagian peraturan perundang-undangan yang memuat dasar filosofis, sosiologis, dan yuridis pembentukan peraturan adalah...",
+      "options": [
+        "lampiran",
+        "konsiderans Menimbang",
+        "batang tubuh",
+        "penjelasan umum"
+      ],
+      "answer": 1,
+      "explanation": "Konsiderans Menimbang memuat alasan filosofis, sosiologis, dan yuridis, sedangkan Mengingat memuat dasar hukum."
+    },
+    {
+      "id": "skb-hukum-0009",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Kekuasaan kehakiman di Indonesia menurut UUD 1945 merupakan kekuasaan yang...",
+      "options": [
+        "merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan",
+        "tunduk pada perintah Presiden",
+        "dilaksanakan oleh Menteri Hukum",
+        "hanya menjalankan politik hukum pemerintah"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 24 ayat (1) UUD 1945 menegaskan kekuasaan kehakiman sebagai kekuasaan yang merdeka."
+    },
+    {
+      "id": "skb-hukum-0010",
+      "topic": "Hierarki Peraturan",
+      "difficulty": 2,
+      "stem": "Kedudukan Peraturan Pemerintah Pengganti Undang-Undang (Perppu) dalam hierarki peraturan perundang-undangan setara dengan...",
+      "options": [
+        "Peraturan Pemerintah",
+        "Peraturan Presiden",
+        "Ketetapan MPR",
+        "Undang-Undang"
+      ],
+      "answer": 3,
+      "explanation": "Perppu memiliki kekuatan hukum yang sama dengan undang-undang dan harus mendapat persetujuan DPR."
+    },
+    {
+      "id": "skb-hukum-0011",
+      "topic": "Hierarki Peraturan",
+      "difficulty": 2,
+      "stem": "Lembaga yang berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang adalah...",
+      "options": [
+        "Komisi Yudisial",
+        "Dewan Perwakilan Rakyat",
+        "Mahkamah Agung",
+        "Mahkamah Konstitusi"
+      ],
+      "answer": 2,
+      "explanation": "Mahkamah Agung menguji peraturan di bawah undang-undang, sedangkan Mahkamah Konstitusi menguji undang-undang terhadap UUD 1945."
+    },
+    {
+      "id": "skb-hukum-0012",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Salah satu jenis pidana pokok yang baru diperkenalkan dalam KUHP yang diatur dengan UU Nomor 1 Tahun 2023 adalah...",
+      "options": [
+        "pidana denda",
+        "pidana pengawasan",
+        "pidana tutupan",
+        "pidana kurungan"
+      ],
+      "answer": 1,
+      "explanation": "KUHP baru menambahkan pidana pengawasan sebagai pidana pokok di samping penjara, kurungan, denda, dan pidana mati."
+    },
+    {
+      "id": "skb-hukum-0013",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Unsur percobaan (poging) melakukan tindak pidana tidak meliputi...",
+      "options": [
+        "timbulnya kerugian materiil bagi korban",
+        "adanya niat",
+        "adanya permulaan pelaksanaan",
+        "tidak selesainya perbuatan karena kehendak sendiri"
+      ],
+      "answer": 0,
+      "explanation": "Percobaan mensyaratkan niat, permulaan pelaksanaan, dan tidak selesainya perbuatan bukan karena kehendak pelaku."
+    },
+    {
+      "id": "skb-hukum-0014",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Orang yang dengan sengaja memberikan bantuan kepada pelaku pada saat atau sebelum tindak pidana dilakukan, tanpa ikut serta sebagai pelaku, disebut...",
+      "options": [
+        "penganjur",
+        "penyuruh",
+        "pelaku tidak langsung",
+        "pembantu"
+      ],
+      "answer": 3,
+      "explanation": "Pembantu memberikan bantuan secara sengaja, berbeda dari penganjur yang menggerakkan orang lain melakukan tindak pidana."
+    },
+    {
+      "id": "skb-hukum-0015",
+      "topic": "Hukum Perdata",
+      "difficulty": 2,
+      "stem": "Syarat sahnya perjanjian menurut KUHPerdata tidak meliputi...",
+      "options": [
+        "kecakapan para pihak",
+        "suatu hal tertentu dan sebab yang halal",
+        "pembuatan akta oleh notaris untuk semua perjanjian",
+        "sepakat para pihak"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 1320 KUHPerdata mensyaratkan sepakat, cakap, hal tertentu, dan sebab yang halal; akta notaris tidak wajib untuk semua perjanjian."
+    },
+    {
+      "id": "skb-hukum-0016",
+      "topic": "Hukum Perdata",
+      "difficulty": 2,
+      "stem": "Debitur yang memenuhi prestasi tetapi terlambat dari waktu yang diperjanjikan berada dalam keadaan...",
+      "options": [
+        "novasi",
+        "wanprestasi",
+        "keadaan memaksa",
+        "subrogasi"
+      ],
+      "answer": 1,
+      "explanation": "Wanprestasi mencakup tidak berprestasi, terlambat berprestasi, berprestasi tidak semestinya, dan melakukan hal yang dilarang."
+    },
+    {
+      "id": "skb-hukum-0017",
+      "topic": "Hukum Perdata",
+      "difficulty": 2,
+      "stem": "Pengalihan piutang atas nama dari seorang kreditur kepada kreditur lain melalui akta tersendiri disebut...",
+      "options": [
+        "cessie",
+        "subrogasi",
+        "novasi",
+        "kompensasi"
+      ],
+      "answer": 0,
+      "explanation": "Cessie adalah pengalihan piutang atas nama, berbeda dari subrogasi yang terjadi karena pembayaran oleh pihak ketiga."
+    },
+    {
+      "id": "skb-hukum-0018",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 2,
+      "stem": "Salah satu unsur keputusan tata usaha negara adalah bersifat...",
+      "options": [
+        "umum dan berlaku untuk semua orang",
+        "hanya bersifat mengatur",
+        "tidak memerlukan dasar hukum",
+        "konkret, individual, dan final"
+      ],
+      "answer": 3,
+      "explanation": "KTUN bersifat konkret, individual, dan final, serta dikeluarkan pejabat tata usaha negara berdasarkan peraturan perundang-undangan."
+    },
+    {
+      "id": "skb-hukum-0019",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 2,
+      "stem": "Upaya administratif yang diajukan kepada atasan pejabat yang mengeluarkan keputusan tata usaha negara disebut...",
+      "options": [
+        "gugatan",
+        "kasasi",
+        "banding administratif",
+        "keberatan"
+      ],
+      "answer": 2,
+      "explanation": "Keberatan diajukan kepada pejabat yang mengeluarkan keputusan, sedangkan banding administratif kepada atasannya."
+    },
+    {
+      "id": "skb-hukum-0020",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 2,
+      "stem": "Tenggang waktu pengajuan gugatan ke pengadilan tata usaha negara pada umumnya adalah ... hari sejak keputusan diterima.",
+      "options": [
+        "180",
+        "90",
+        "30",
+        "14"
+      ],
+      "answer": 1,
+      "explanation": "Undang-Undang Peradilan Tata Usaha Negara menetapkan tenggang waktu 90 hari sejak KTUN diterima atau diketahui."
+    },
+    {
+      "id": "skb-hukum-0021",
+      "topic": "Hukum Internasional",
+      "difficulty": 2,
+      "stem": "Kebiasaan internasional dapat menjadi sumber hukum internasional apabila didukung oleh...",
+      "options": [
+        "praktek negara yang konsisten dan opinio juris",
+        "ratifikasi oleh semua negara",
+        "resolusi Dewan Keamanan PBB",
+        "kesepakatan para ahli hukum"
+      ],
+      "answer": 0,
+      "explanation": "Hukum kebiasaan internasional terbentuk dari praktek negara yang konsisten disertai keyakinan hukum atau opinio juris."
+    },
+    {
+      "id": "skb-hukum-0022",
+      "topic": "Hukum Internasional",
+      "difficulty": 2,
+      "stem": "Doktrin imunitas negara yang membedakan tindakan kedaulatan (acta jure imperii) dan tindakan komersial (acta jure gestionis) dikenal sebagai...",
+      "options": [
+        "imunitas negara absolut",
+        "imunitas diplomatik",
+        "imunitas parlementer",
+        "imunitas negara terbatas"
+      ],
+      "answer": 3,
+      "explanation": "Doktrin imunitas terbatas tidak memberikan imunitas untuk tindakan komersial yang dilakukan negara asing."
+    },
+    {
+      "id": "skb-hukum-0023",
+      "topic": "Penalaran Hukum",
+      "difficulty": 2,
+      "stem": "Bagian pertimbangan putusan hakim yang menjadi dasar logika dan mengikat bagi putusan disebut...",
+      "options": [
+        "dissenting opinion",
+        "amar putusan",
+        "ratio decidendi",
+        "obiter dictum"
+      ],
+      "answer": 2,
+      "explanation": "Ratio decidendi adalah pertimbangan hukum inti yang menjadi dasar putusan, sedangkan obiter dictum bersifat tambahan."
+    },
+    {
+      "id": "skb-hukum-0024",
+      "topic": "Penalaran Hukum",
+      "difficulty": 2,
+      "stem": "Penafsiran yang mencari makna norma dengan menelaah tujuan dan maksud pembentuk peraturan disebut penafsiran...",
+      "options": [
+        "sistematis",
+        "teleologis",
+        "gramatikal",
+        "historis"
+      ],
+      "answer": 1,
+      "explanation": "Penafsiran teleologis bertumpu pada tujuan sosial dan maksud dibentuknya peraturan."
+    },
+    {
+      "id": "skb-hukum-0025",
+      "topic": "Penalaran Hukum",
+      "difficulty": 2,
+      "stem": "Metode penafsiran dengan memperluas penerapan norma pada peristiwa yang tidak diatur secara eksplisit, yang dilarang dalam hukum pidana, disebut...",
+      "options": [
+        "analogi",
+        "argumentum a contrario",
+        "penafsiran gramatikal",
+        "konstruksi hukum"
+      ],
+      "answer": 0,
+      "explanation": "Analogi dilarang dalam hukum pidana karena bertentangan dengan asas legalitas."
+    },
+    {
+      "id": "skb-hukum-0026",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Dalam KUHP baru, penerapan hukum yang hidup dalam masyarakat di suatu wilayah hanya diperbolehkan sepanjang tidak bertentangan dengan...",
+      "options": [
+        "kebijakan pemerintah daerah",
+        "putusan pengadilan adat",
+        "adat istiadat setempat semata",
+        "Pancasila, UUD 1945, HAM, dan asas hukum umum"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 2 UU 1/2023 membatasi berlakunya hukum yang hidup dalam masyarakat dengan Pancasila, UUD 1945, HAM, dan asas hukum umum."
+    },
+    {
+      "id": "skb-hukum-0027",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Pidana mati dalam KUHP baru dijatuhkan dengan masa percobaan selama ... tahun.",
+      "options": [
+        "15",
+        "20",
+        "10",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 100 UU 1/2023 mengatur pidana mati dengan masa percobaan 10 tahun dan dapat diubah menjadi penjara seumur hidup bila terpidana berkelakuan baik."
+    },
+    {
+      "id": "skb-hukum-0028",
+      "topic": "Hukum Pidana",
+      "difficulty": 2,
+      "stem": "Orang yang menggerakkan orang lain untuk melakukan tindak pidana dengan memberikan sarana atau keterangan disebut...",
+      "options": [
+        "penyembunyi",
+        "penganjur",
+        "pembantu",
+        "pelaku"
+      ],
+      "answer": 1,
+      "explanation": "Penganjuran dilakukan dengan memberi kesempatan, sarana, atau keterangan untuk menggerakkan orang lain melakukan tindak pidana."
+    },
+    {
+      "id": "skb-hukum-0029",
+      "topic": "Hukum Perdata",
+      "difficulty": 2,
+      "stem": "Asas yang menyatakan bahwa pembeli tidak dapat memperoleh hak yang lebih besar daripada hak penjualnya dikenal sebagai...",
+      "options": [
+        "nemo plus iuris ad alium transferre potest quam ipse habet",
+        "pacta sunt servanda",
+        "res judicata pro veritate habetur",
+        "lex posterior derogat legi priori"
+      ],
+      "answer": 0,
+      "explanation": "Nemo plus iuris berarti seseorang tidak dapat mengalihkan hak melebihi hak yang dimilikinya."
+    },
+    {
+      "id": "skb-hukum-0030",
+      "topic": "Hukum Perdata",
+      "difficulty": 2,
+      "stem": "Penggantian kreditur lama oleh pihak ketiga yang telah membayar utang debitur disebut...",
+      "options": [
+        "cessie",
+        "novasi",
+        "daluwarsa",
+        "subrogasi"
+      ],
+      "answer": 3,
+      "explanation": "Subrogasi terjadi demi hukum atau berdasarkan persetujuan ketika pihak ketiga membayar utang debitur kepada kreditur."
+    },
+    {
+      "id": "skb-hukum-0031",
+      "topic": "Hukum Perdata",
+      "difficulty": 3,
+      "stem": "Pembaharuan utang dengan mengganti perjanjian lama menjadi perjanjian baru disebut...",
+      "options": [
+        "subrogasi",
+        "kompensasi",
+        "novasi",
+        "cessie"
+      ],
+      "answer": 2,
+      "explanation": "Novasi menghapus perikatan lama dan menggantinya dengan perikatan baru, dapat melalui perubahan pihak, objek, atau sumber perikatan."
+    },
+    {
+      "id": "skb-hukum-0032",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 3,
+      "stem": "Asas praduga rechtmatig dalam sengketa tata usaha negara berarti...",
+      "options": [
+        "pejabat tata usaha negara tidak boleh mengubah keputusannya",
+        "keputusan tata usaha negara dianggap sah dan berlaku sampai dibatalkan pengadilan",
+        "keputusan tata usaha negara otomatis batal jika digugat",
+        "pengadilan wajib membatalkan semua keputusan tata usaha negara"
+      ],
+      "answer": 1,
+      "explanation": "Asas praduga rechtmatig menganggap KTUN sah sampai ada putusan pengadilan yang membatalkannya."
+    },
+    {
+      "id": "skb-hukum-0033",
+      "topic": "Hukum Tata Usaha Negara",
+      "difficulty": 3,
+      "stem": "Putusan pengadilan tata usaha negara yang menyatakan keputusan tata usaha negara batal beserta akibat hukumnya disebut putusan...",
+      "options": [
+        "pembatalan",
+        "penolakan",
+        "declaratoir",
+        "eksekusi"
+      ],
+      "answer": 0,
+      "explanation": "Putusan pembatalan menghapus akibat hukum KTUN yang dinyatakan bertentangan dengan peraturan perundang-undangan."
+    },
+    {
+      "id": "skb-hukum-0034",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Norma hukum internasional yang tidak dapat dilanggar dan hanya dapat diubah oleh norma baru yang sama tingkatnya disebut...",
+      "options": [
+        "jus ad bellum",
+        "jus in bello",
+        "lex specialis",
+        "jus cogens"
+      ],
+      "answer": 3,
+      "explanation": "Jus cogens mencakup larangan genosida, perbudakan, dan penyiksaan; negara tidak dapat menyimpanginya melalui perjanjian."
+    },
+    {
+      "id": "skb-hukum-0035",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Asas komplementaritas dalam Statuta Roma berarti Mahkamah Pidana Internasional...",
+      "options": [
+        "hanya mengadili negara",
+        "tidak dapat mengadili individu",
+        "baru bertindak jika pengadilan nasional tidak mampu atau tidak bersedia",
+        "selalu mengalahkan yurisdiksi nasional"
+      ],
+      "answer": 2,
+      "explanation": "Komplementaritas menempatkan yurisdiksi nasional sebagai yang utama; ICC hanya melengkapi bila negara tidak mampu atau tidak bersedia."
+    },
+    {
+      "id": "skb-hukum-0036",
+      "topic": "Legal Drafting",
+      "difficulty": 3,
+      "stem": "Asas pembentukan peraturan perundang-undangan yang menuntut rumusan dapat dipahami secara tunggal dan tidak menimbulkan tafsir ganda adalah asas...",
+      "options": [
+        "kesesuaian materi muatan",
+        "kejelasan rumusan",
+        "keterbukaan",
+        "kedayagunaan"
+      ],
+      "answer": 1,
+      "explanation": "Asas kejelasan rumusan memenuhi syarat teknis penyusunan peraturan dan menghindari multitafsir."
+    },
+    {
+      "id": "skb-hukum-0037",
+      "topic": "Legal Drafting",
+      "difficulty": 3,
+      "stem": "Lampiran dalam peraturan perundang-undangan umumnya memuat...",
+      "options": [
+        "uraian materi yang bersifat rinci sebagai bagian tidak terpisahkan",
+        "dasar hukum pembentukan",
+        "naskah akademik lengkap",
+        "riwayat perubahan peraturan"
+      ],
+      "answer": 0,
+      "explanation": "Lampiran memuat rincian teknis dari materi yang diatur dan merupakan bagian tak terpisahkan dari peraturan."
+    },
+    {
+      "id": "skb-hukum-0038",
+      "topic": "Etika Profesi Hukum",
+      "difficulty": 3,
+      "stem": "Advokat wajib memberikan bantuan hukum secara cuma-cuma kepada pencari keadilan yang tidak mampu, yang dikenal sebagai...",
+      "options": [
+        "legal opinion",
+        "legal audit",
+        "class action",
+        "pro bono publico"
+      ],
+      "answer": 3,
+      "explanation": "Kewajiban pro bono merupakan tanggung jawab profesi advokat untuk menjamin akses keadilan bagi masyarakat tidak mampu."
+    },
+    {
+      "id": "skb-hukum-0039",
+      "topic": "Etika Profesi Hukum",
+      "difficulty": 3,
+      "stem": "Hakim yang memiliki hubungan keluarga dengan salah satu pihak wajib...",
+      "options": [
+        "menyerahkan perkara kepada panitera",
+        "meminta pendapat jaksa",
+        "mengundurkan diri dari pemeriksaan perkara",
+        "tetap memeriksa dengan izin ketua pengadilan"
+      ],
+      "answer": 2,
+      "explanation": "Hakim wajib mengundurkan diri bila memiliki hubungan keluarga atau kepentingan pribadi agar tetap tidak memihak."
+    },
+    {
+      "id": "skb-hukum-0040",
+      "topic": "Etika Profesi Hukum",
+      "difficulty": 3,
+      "stem": "Prinsip independensi hakim menuntut hakim...",
+      "options": [
+        "berkonsultasi dengan pihak berperkara sebelum memutus",
+        "bebas dari pengaruh pihak mana pun dan hanya tunduk pada hukum",
+        "mengikuti arahan atasan demi efisiensi",
+        "memprioritaskan kepentingan pemerintah"
+      ],
+      "answer": 1,
+      "explanation": "Independensi hakim berarti bebas dari intervensi eksekutif, legislatif, dan pihak berkepentingan dalam memutus perkara."
+    }
+  ]
+}

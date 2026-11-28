@@ -1,0 +1,845 @@
+{
+  "section": "TWK",
+  "questions": [
+    {
+      "id": "skd-twk-0001",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Pancasila sebagai dasar negara pertama kali dirumuskan dalam...",
+      "options": [
+        "Piagam Jakarta 22 Juni 1945",
+        "Proklamasi 17 Agustus 1945",
+        "UUD 1945",
+        "Dekrit Presiden 1959"
+      ],
+      "answer": 0,
+      "explanation": "Piagam Jakarta 22 Juni 1945 memuat rumusan awal Pancasila."
+    },
+    {
+      "id": "skd-twk-0002",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Sila ke-3 Pancasila berbunyi...",
+      "options": [
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang Adil dan Beradab",
+        "Persatuan Indonesia",
+        "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan"
+      ],
+      "answer": 2,
+      "explanation": "Sila ke-3 adalah Persatuan Indonesia."
+    },
+    {
+      "id": "skd-twk-0003",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Pengamalan sila ke-5 tercermin pada...",
+      "options": [
+        "Menghormati hak milik orang lain",
+        "Mengutamakan kepentingan pribadi",
+        " Memaksakan kehendak",
+        " Menolak musyawarah"
+      ],
+      "answer": 0,
+      "explanation": "Keadilan sosial: menghormati hak milik orang lain."
+    },
+    {
+      "id": "skd-twk-0004",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Yang bukan termasuk nilai dasar Pancasila adalah...",
+      "options": [
+        "Ketuhanan",
+        "Kemanusiaan",
+        "Liberalisme",
+        "Kerakyatan"
+      ],
+      "answer": 2,
+      "explanation": "Liberalisme bukan nilai dasar Pancasila."
+    },
+    {
+      "id": "skd-twk-0005",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Urutan rumusan Pancasila menurut Soekarno (Pancasila) adalah...",
+      "options": [
+        "Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan, Ketuhanan",
+        "Ketuhanan, Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan",
+        "Internasionalisme, Kebangsaan, Mufakat, Kesejahteraan, Ketuhanan",
+        "Kebangsaan, Ketuhanan, Mufakat, Internasionalisme, Kesejahteraan"
+      ],
+      "answer": 1,
+      "explanation": "Rumusan Soekarno: Ketuhanan, Kebangsaan, Internasionalisme, Mufakat, Kesejahteraan."
+    },
+    {
+      "id": "skd-twk-0006",
+      "topic": "Pancasila",
+      "difficulty": 1,
+      "stem": "Seorang ASN yang menghargai perbedaan agama rekan kerja mencerminkan sila...",
+      "options": [
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang Adil dan Beradab",
+        "Persatuan Indonesia",
+        "Kerakyatan"
+      ],
+      "answer": 0,
+      "explanation": "Menghargai perbedaan agama = sila 1."
+    },
+    {
+      "id": "skd-twk-0007",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Amandemen UUD 1945 dilakukan sebanyak...",
+      "options": [
+        "3 kali",
+        "4 kali",
+        "5 kali",
+        "6 kali"
+      ],
+      "answer": 1,
+      "explanation": "Amandemen UUD 1945 sebanyak 4 kali (1999-2002)."
+    },
+    {
+      "id": "skd-twk-0008",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Lembaga yang berwenang mengubah UUD 1945 adalah...",
+      "options": [
+        "Presiden",
+        "MPR",
+        "DPR",
+        "MA"
+      ],
+      "answer": 1,
+      "explanation": "MPR berwenang mengubah UUD."
+    },
+    {
+      "id": "skd-twk-0009",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Pasal yang mengatur tentang hak asasi manusia adalah...",
+      "options": [
+        "Pasal 27",
+        "Pasal 28",
+        "Pasal 30",
+        "Pasal 33"
+      ],
+      "answer": 1,
+      "explanation": "Pasal 28 mengatur HAM."
+    },
+    {
+      "id": "skd-twk-0010",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Lembaga negara yang melaksanakan kekuasaan kehakiman adalah...",
+      "options": [
+        "DPR",
+        "MPR",
+        "MA dan MK",
+        "Presiden"
+      ],
+      "answer": 2,
+      "explanation": "MA dan MK melaksanakan kekuasaan kehakiman."
+    },
+    {
+      "id": "skd-twk-0011",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD; ini tercantum dalam...",
+      "options": [
+        "Pasal 1 ayat 2",
+        "Pasal 2 ayat 1",
+        "Pasal 3",
+        "Pasal 4"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 1 ayat 2 UUD 1945."
+    },
+    {
+      "id": "skd-twk-0012",
+      "topic": "UUD 1945",
+      "difficulty": 1,
+      "stem": "Yang bukan lembaga negara menurut UUD 1945 adalah...",
+      "options": [
+        "DPR",
+        "MPR",
+        "KPK",
+        "MA"
+      ],
+      "answer": 2,
+      "explanation": "KPK bukan lembaga negara konstitusional."
+    },
+    {
+      "id": "skd-twk-0013",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 1,
+      "stem": "Bhinneka Tunggal Ika berasal dari kitab...",
+      "options": [
+        "Sutasoma",
+        "Negarakertagama",
+        "Pararaton",
+        "Arjunawiwaha"
+      ],
+      "answer": 0,
+      "explanation": "Dari kitab Sutasoma karya Mpu Tantular."
+    },
+    {
+      "id": "skd-twk-0014",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 1,
+      "stem": "Arti Bhinneka Tunggal Ika adalah...",
+      "options": [
+        "Berbeda-beda tetapi satu",
+        "Bersatu dalam perbedaan",
+        "Satu nusa satu bangsa",
+        "Beragam tapi sama"
+      ],
+      "answer": 0,
+      "explanation": "Berbeda-beda tetapi satu jua."
+    },
+    {
+      "id": "skd-twk-0015",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 1,
+      "stem": "Toleransi beragama ditunjukkan dengan...",
+      "options": [
+        "Memaksakan keyakinan",
+        " Menghormati ibadah orang lain",
+        " Menolak perbedaan",
+        " Memilih agama mayoritas"
+      ],
+      "answer": 1,
+      "explanation": "Menghormati ibadah orang lain."
+    },
+    {
+      "id": "skd-twk-0016",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Yang bukan contoh keberagaman adalah...",
+      "options": [
+        "Suku",
+        "Agama",
+        "Ideologi tunggal",
+        " Budaya"
+      ],
+      "answer": 2,
+      "explanation": "Ideologi tunggal bukan keberagaman."
+    },
+    {
+      "id": "skd-twk-0017",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Sikap yang paling sesuai terhadap keberagaman adalah...",
+      "options": [
+        "Asumsi negatif",
+        " Prasangka",
+        " Dialog dan penghormatan",
+        " Penolakan"
+      ],
+      "answer": 2,
+      "explanation": "Dialog dan penghormatan."
+    },
+    {
+      "id": "skd-twk-0018",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Keberagaman budaya Indonesia merupakan kekayaan yang harus...",
+      "options": [
+        "Diabaikan",
+        " Dilestarikan",
+        " Dihapus",
+        " Diperdebatkan"
+      ],
+      "answer": 1,
+      "explanation": "Dilestarikan."
+    },
+    {
+      "id": "skd-twk-0019",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Wawasan Nusantara menekankan...",
+      "options": [
+        "Kepentingan daerah",
+        " Kepentingan nasional",
+        " Kepentingan asing",
+        " Kepentingan pribadi"
+      ],
+      "answer": 1,
+      "explanation": "Kepentingan nasional."
+    },
+    {
+      "id": "skd-twk-0020",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Batas wilayah NKRI diatur dalam...",
+      "options": [
+        "UUD 1945",
+        "Konvensi PBB",
+        "Perpres",
+        "UU"
+      ],
+      "answer": 0,
+      "explanation": "UUD 1945 dan hukum internasional; pilih UUD 1945."
+    },
+    {
+      "id": "skd-twk-0021",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Prinsip kedaulatan negara berarti...",
+      "options": [
+        "Kekuasaan tertinggi di tangan rakyat",
+        " Kekuasaan asing",
+        " Kekuasaan daerah",
+        " Kekuasaan militer"
+      ],
+      "answer": 0,
+      "explanation": "Kekuasaan tertinggi di tangan rakyat."
+    },
+    {
+      "id": "skd-twk-0022",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Konsep archipelago (nusantara) menganggap laut sebagai...",
+      "options": [
+        "Pemisah",
+        " Penghubung",
+        " Batas",
+        " Sumber daya saja"
+      ],
+      "answer": 1,
+      "explanation": "Laut sebagai penghubung."
+    },
+    {
+      "id": "skd-twk-0023",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "NKRI bersifat...",
+      "options": [
+        "Serikat",
+        "Kesatuan",
+        "Federal",
+        "Konfederasi"
+      ],
+      "answer": 1,
+      "explanation": "Kesatuan."
+    },
+    {
+      "id": "skd-twk-0024",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Kedaulatan wilayah udara di atas NKRI termasuk...",
+      "options": [
+        "Ruang udara nasional",
+        " Ruang bebas",
+        " Ruang internasional",
+        " Ruang asing"
+      ],
+      "answer": 0,
+      "explanation": "Ruang udara nasional."
+    },
+    {
+      "id": "skd-twk-0025",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Bela negara adalah kewajiban...",
+      "options": [
+        "Hanya TNI",
+        " Seluruh warga negara",
+        " Pemerintah saja",
+        " ASN saja"
+      ],
+      "answer": 1,
+      "explanation": "Seluruh warga negara."
+    },
+    {
+      "id": "skd-twk-0026",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Nasionalisme ditunjukkan dengan...",
+      "options": [
+        "Mengutamakan kepentingan asing",
+        " Mencintai tanah air",
+        " Menolak perbedaan",
+        " Menyebarkan hoaks"
+      ],
+      "answer": 1,
+      "explanation": "Mencintai tanah air."
+    },
+    {
+      "id": "skd-twk-0027",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Sikap bela negara bagi ASN adalah...",
+      "options": [
+        "Menjaga rahasia negara",
+        " Menyebar informasi palsu",
+        " Menghindari tugas",
+        " Melanggar aturan"
+      ],
+      "answer": 0,
+      "explanation": "Menjaga rahasia negara."
+    },
+    {
+      "id": "skd-twk-0028",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Yang bukan bentuk bela negara adalah...",
+      "options": [
+        "Menjaga keutuhan wilayah",
+        " Menyebarkan hoaks",
+        " Membayar pajak",
+        " Menjaga ketertiban"
+      ],
+      "answer": 1,
+      "explanation": "Menyebarkan hoaks."
+    },
+    {
+      "id": "skd-twk-0029",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Kesadaran bela negara dapat ditanamkan melalui...",
+      "options": [
+        "Pendidikan kewarganegaraan",
+        " Isolasi",
+        " Diskriminasi",
+        " Penindasan"
+      ],
+      "answer": 0,
+      "explanation": "Pendidikan kewarganegaraan."
+    },
+    {
+      "id": "skd-twk-0030",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Semangat nasionalisme muncul dari...",
+      "options": [
+        "Rasa memiliki bangsa",
+        " Kepentingan pribadi",
+        " Egoisme",
+        " Ketakutan"
+      ],
+      "answer": 0,
+      "explanation": "Rasa memiliki bangsa."
+    },
+    {
+      "id": "skd-twk-0031",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Pilar negara Indonesia terdiri dari...",
+      "options": [
+        "Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika",
+        " Pancasila saja",
+        " UUD saja",
+        " NKRI saja"
+      ],
+      "answer": 0,
+      "explanation": "Empat pilar kebangsaan."
+    },
+    {
+      "id": "skd-twk-0032",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Demokrasi Pancasila menekankan...",
+      "options": [
+        "Kekuasaan mayoritas mutlak",
+        " Musyawarah mufakat",
+        " Diktator",
+        " Oligarki"
+      ],
+      "answer": 1,
+      "explanation": "Musyawarah mufakat."
+    },
+    {
+      "id": "skd-twk-0033",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Lembaga yang mewakili rakyat adalah...",
+      "options": [
+        "DPR",
+        " MA",
+        " MK",
+        " BPK"
+      ],
+      "answer": 0,
+      "explanation": "DPR mewakili rakyat."
+    },
+    {
+      "id": "skd-twk-0034",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Pemilu dilaksanakan secara...",
+      "options": [
+        "Luber dan jurdil",
+        " Rahasia saja",
+        " Bebas saja",
+        " Terbuka"
+      ],
+      "answer": 0,
+      "explanation": "Luber dan jurdil."
+    },
+    {
+      "id": "skd-twk-0035",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Kekuasaan negara dibagi menjadi...",
+      "options": [
+        "Eksekutif, legislatif, yudikatif",
+        " Eksekutif saja",
+        " Legislatif saja",
+        " Militer"
+      ],
+      "answer": 0,
+      "explanation": "Trias politika."
+    },
+    {
+      "id": "skd-twk-0036",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Hak dan kewajiban warga negara diatur dalam...",
+      "options": [
+        "UUD 1945",
+        " Peraturan desa",
+        " Surat kabar",
+        " Media sosial"
+      ],
+      "answer": 0,
+      "explanation": "UUD 1945."
+    },
+    {
+      "id": "skd-twk-0037",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Integritas ASN berarti...",
+      "options": [
+        "Konsisten antara ucapan dan perbuatan",
+        " Mengikuti arus",
+        " Menyembunyikan kesalahan",
+        " Mengutamakan diri"
+      ],
+      "answer": 0,
+      "explanation": "Konsisten ucapan dan perbuatan."
+    },
+    {
+      "id": "skd-twk-0038",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Yang termasuk korupsi adalah...",
+      "options": [
+        "Penggelapan",
+        " Gratifikasi",
+        " Nepotisme",
+        " Semua benar"
+      ],
+      "answer": 3,
+      "explanation": "Semua benar."
+    },
+    {
+      "id": "skd-twk-0039",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Gratifikasi harus dilaporkan kepada...",
+      "options": [
+        "KPK",
+        " Atasan langsung",
+        " Media",
+        " Keluarga"
+      ],
+      "answer": 0,
+      "explanation": "KPK (sesuai ketentuan)."
+    },
+    {
+      "id": "skd-twk-0040",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Whistleblower adalah...",
+      "options": [
+        "Pelapor pelanggaran",
+        " Pelaku korupsi",
+        " Saksi palsu",
+        " Penadah"
+      ],
+      "answer": 0,
+      "explanation": "Pelapor pelanggaran."
+    },
+    {
+      "id": "skd-twk-0041",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Sikap anti-korupsi ASN adalah...",
+      "options": [
+        "Menolak suap",
+        " Menerima hadiah",
+        " Menutupi pelanggaran",
+        " Memanipulasi data"
+      ],
+      "answer": 0,
+      "explanation": "Menolak suap."
+    },
+    {
+      "id": "skd-twk-0042",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Transparansi anggaran bertujuan...",
+      "options": [
+        "Menyembunyikan informasi",
+        " Akuntabilitas",
+        " Kepentingan pribadi",
+        " Korupsi"
+      ],
+      "answer": 1,
+      "explanation": "Akuntabilitas."
+    },
+    {
+      "id": "skd-twk-0043",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Proklamasi kemerdekaan Indonesia dibacakan pada...",
+      "options": [
+        "17 Agustus 1945",
+        " 1 Juni 1945",
+        " 20 Mei 1908",
+        " 28 Oktober 1928"
+      ],
+      "answer": 0,
+      "explanation": "17 Agustus 1945."
+    },
+    {
+      "id": "skd-twk-0044",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Sumpah Pemuda diperingati setiap...",
+      "options": [
+        "28 Oktober",
+        " 17 Agustus",
+        " 1 Juni",
+        " 10 November"
+      ],
+      "answer": 0,
+      "explanation": "28 Oktober."
+    },
+    {
+      "id": "skd-twk-0045",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Hari Pahlawan diperingati setiap...",
+      "options": [
+        "10 November",
+        " 17 Agustus",
+        " 28 Oktober",
+        " 1 Juni"
+      ],
+      "answer": 0,
+      "explanation": "10 November."
+    },
+    {
+      "id": "skd-twk-0046",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 3,
+      "stem": "Peristiwa Rengasdengklok terjadi pada...",
+      "options": [
+        "16 Agustus 1945",
+        " 17 Agustus 1945",
+        " 1 Juni 1945",
+        " 28 Oktober 1928"
+      ],
+      "answer": 0,
+      "explanation": "16 Agustus 1945."
+    },
+    {
+      "id": "skd-twk-0047",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 3,
+      "stem": "Tujuan pergerakan nasional adalah...",
+      "options": [
+        "Kemerdekaan",
+        " Penjajahan",
+        " Kolonialisme",
+        " Diskriminasi"
+      ],
+      "answer": 0,
+      "explanation": "Kemerdekaan."
+    },
+    {
+      "id": "skd-twk-0048",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 3,
+      "stem": "Peran pemuda dalam kemerdekaan adalah...",
+      "options": [
+        "Mobilisasi dan semangat",
+        " Penjajahan",
+        " Kolonialisme",
+        " Penindasan"
+      ],
+      "answer": 0,
+      "explanation": "Mobilisasi dan semangat."
+    },
+    {
+      "id": "skd-twk-0049",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Bahasa negara Indonesia adalah...",
+      "options": [
+        "Bahasa Indonesia",
+        " Bahasa Jawa",
+        " Bahasa Inggris",
+        " Bahasa Melayu"
+      ],
+      "answer": 0,
+      "explanation": "Bahasa Indonesia."
+    },
+    {
+      "id": "skd-twk-0050",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Lambang negara Indonesia adalah...",
+      "options": [
+        "Garuda Pancasila",
+        " Macan",
+        " Elang",
+        " Singa"
+      ],
+      "answer": 0,
+      "explanation": "Garuda Pancasila."
+    },
+    {
+      "id": "skd-twk-0051",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Lagu kebangsaan Indonesia adalah...",
+      "options": [
+        "Indonesia Raya",
+        " Garuda Pancasila",
+        " Hari Merdeka",
+        " Bagimu Negeri"
+      ],
+      "answer": 0,
+      "explanation": "Indonesia Raya."
+    },
+    {
+      "id": "skd-twk-0052",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Warna bendera merah putih melambangkan...",
+      "options": [
+        "Keberanian dan kesucian",
+        " Kemakmuran",
+        " Kekayaan",
+        " Kedamaian"
+      ],
+      "answer": 0,
+      "explanation": "Keberanian dan kesucian."
+    },
+    {
+      "id": "skd-twk-0053",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Bendera negara harus dikibarkan pada...",
+      "options": [
+        "Hari-hari tertentu dan upacara",
+        " Setiap hari sembarangan",
+        " Hanya malam hari",
+        " Tidak perlu"
+      ],
+      "answer": 0,
+      "explanation": "Hari-hari tertentu dan upacara."
+    },
+    {
+      "id": "skd-twk-0054",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 3,
+      "stem": "Motto negara Bhinneka Tunggal Ika tercantum pada...",
+      "options": [
+        "Garuda Pancasila",
+        " UUD",
+        " Bendera",
+        " Lagu"
+      ],
+      "answer": 0,
+      "explanation": "Garuda Pancasila."
+    },
+    {
+      "id": "skd-twk-0055",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Otonomi daerah adalah...",
+      "options": [
+        "Kewenangan daerah mengatur urusan sendiri",
+        " Kekuasaan pusat",
+        " Kolonialisme",
+        " Sentralisasi"
+      ],
+      "answer": 0,
+      "explanation": "Kewenangan daerah mengatur urusan sendiri."
+    },
+    {
+      "id": "skd-twk-0056",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Prinsip desentralisasi bertujuan...",
+      "options": [
+        "Mendekatkan pelayanan",
+        " Memusatkan kekuasaan",
+        " Mengurangi partisipasi",
+        " Meningkatkan birokrasi"
+      ],
+      "answer": 0,
+      "explanation": "Mendekatkan pelayanan."
+    },
+    {
+      "id": "skd-twk-0057",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Daerah otonom memiliki kewenangan...",
+      "options": [
+        "Mengatur dan mengurus sendiri",
+        " Tunduk mutlak pusat",
+        " Tanpa aturan",
+        " Bebas hukum"
+      ],
+      "answer": 0,
+      "explanation": "Mengatur dan mengurus sendiri."
+    },
+    {
+      "id": "skd-twk-0058",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Dekonsentrasi adalah...",
+      "options": [
+        "Pelimpahan wewenang dari pusat ke daerah",
+        " Pemindahan ibu kota",
+        " Privatisasi",
+        " Sentralisasi"
+      ],
+      "answer": 0,
+      "explanation": "Pelimpahan wewenang dari pusat ke daerah."
+    },
+    {
+      "id": "skd-twk-0059",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Desentralisasi fiskal mencakup...",
+      "options": [
+        "Transfer dana ke daerah",
+        " Pajak pusat saja",
+        " Tanpa dana",
+        " Utang luar negeri"
+      ],
+      "answer": 0,
+      "explanation": "Transfer dana ke daerah."
+    },
+    {
+      "id": "skd-twk-0060",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 3,
+      "stem": "Tujuan otonomi daerah adalah...",
+      "options": [
+        "Peningkatan pelayanan publik",
+        " Penindasan",
+        " Kolonialisme",
+        " Sentralisasi"
+      ],
+      "answer": 0,
+      "explanation": "Peningkatan pelayanan publik."
+    }
+  ]
+}

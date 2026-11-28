@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "hankam",
+  "label": "Hankam",
+  "questions": [
+    {
+      "id": "skb-hankam-0001",
+      "topic": "Bela Negara",
+      "difficulty": 1,
+      "stem": "Kewajiban warga negara ikut serta dalam pembelaan negara ditegaskan dalam...",
+      "options": [
+        "UUD NRI Tahun 1945",
+        "UU Cipta Kerja",
+        "Perpres tentang PNS",
+        "TAP MPR tentang GBHN"
+      ],
+      "answer": 0,
+      "explanation": "Konstitusi menegaskan hak dan kewajiban warga negara dalam upaya bela negara."
+    },
+    {
+      "id": "skb-hankam-0002",
+      "topic": "Wawasan Nusantara",
+      "difficulty": 1,
+      "stem": "Wawasan nusantara memandang Indonesia sebagai...",
+      "options": [
+        "Kumpulan pulau yang terpisah",
+        "Satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan",
+        "Wilayah udara saja",
+        "Negara kepulauan tanpa laut teritorial"
+      ],
+      "answer": 1,
+      "explanation": "Wawasan nusantara menekankan kesatuan wilayah dan bangsa dalam keberagaman."
+    },
+    {
+      "id": "skb-hankam-0003",
+      "topic": "Pertahanan Negara",
+      "difficulty": 1,
+      "stem": "Pertahanan negara bertujuan...",
+      "options": [
+        "Memperluas wilayah",
+        "Mengatur perekonomian",
+        "Menjaga kedaulatan, keutuhan wilayah, dan keselamatan bangsa",
+        "Menetapkan pajak"
+      ],
+      "answer": 2,
+      "explanation": "Pertahanan negara melindungi kepentingan nasional dari ancaman."
+    },
+    {
+      "id": "skb-hankam-0004",
+      "topic": "TNI",
+      "difficulty": 1,
+      "stem": "Tugas pokok TNI adalah...",
+      "options": [
+        "Menangani sengketa perdata",
+        "Mengelola APBN",
+        "Membuat undang-undang",
+        "Menegakkan kedaulatan negara, mempertahankan keutuhan wilayah, dan melindungi bangsa"
+      ],
+      "answer": 3,
+      "explanation": "Tugas pokok TNI diatur dalam UU tentang TNI sebagai alat pertahanan negara."
+    },
+    {
+      "id": "skb-hankam-0005",
+      "topic": "Polri",
+      "difficulty": 1,
+      "stem": "Polri bertugas memelihara keamanan dan ketertiban masyarakat serta...",
+      "options": [
+        "Menegakkan hukum dan memberikan perlindungan serta pengayoman",
+        "Menjalankan diplomasi",
+        "Mengatur perdagangan",
+        "Mengelola pendidikan tinggi"
+      ],
+      "answer": 0,
+      "explanation": "Fungsi kepolisian meliputi pemeliharaan kamtibmas, penegakan hukum, dan pengayoman."
+    },
+    {
+      "id": "skb-hankam-0006",
+      "topic": "Kamtibmas",
+      "difficulty": 1,
+      "stem": "Kamtibmas merupakan singkatan dari...",
+      "options": [
+        "Kawasan tertib administrasi",
+        "Keamanan dan ketertiban masyarakat",
+        "Kantor administrasi masyarakat",
+        "Keamanan terpadu nasional"
+      ],
+      "answer": 1,
+      "explanation": "Kamtibmas adalah kondisi aman dan tertib dalam kehidupan masyarakat."
+    },
+    {
+      "id": "skb-hankam-0007",
+      "topic": "Kebencanaan",
+      "difficulty": 1,
+      "stem": "Penanggulangan bencana pada tahap prabencana mencakup...",
+      "options": [
+        "Hanya rehabilitasi",
+        "Hanya evakuasi",
+        "Pencegahan, mitigasi, kesiapsiagaan, dan peringatan dini",
+        "Hanya rekonstruksi"
+      ],
+      "answer": 2,
+      "explanation": "Tahap prabencana berfokus pada pengurangan risiko sebelum bencana terjadi."
+    },
+    {
+      "id": "skb-hankam-0008",
+      "topic": "HAM",
+      "difficulty": 1,
+      "stem": "Hak asasi manusia pada dasarnya...",
+      "options": [
+        "Diberikan negara kepada warga tertentu",
+        "Bergantung pada status ekonomi",
+        "Hanya berlaku bagi pejabat",
+        "Melekat pada setiap manusia sejak lahir dan tidak dapat dicabut"
+      ],
+      "answer": 3,
+      "explanation": "HAM bersifat universal, melekat, dan tidak dapat dirampas oleh siapa pun."
+    },
+    {
+      "id": "skb-hankam-0009",
+      "topic": "Pertahanan Negara",
+      "difficulty": 2,
+      "stem": "Sistem pertahanan negara Indonesia bersifat semesta yang melibatkan...",
+      "options": [
+        "Seluruh warga negara, wilayah, dan sumber daya nasional",
+        "Hanya TNI",
+        "Hanya Polri",
+        "Hanya pemerintah pusat"
+      ],
+      "answer": 0,
+      "explanation": "Sishankamrata memberdayakan seluruh potensi bangsa untuk pertahanan."
+    },
+    {
+      "id": "skb-hankam-0010",
+      "topic": "Pertahanan Negara",
+      "difficulty": 2,
+      "stem": "Komponen pertahanan negara terdiri atas...",
+      "options": [
+        "TNI, Polri, dan swasta",
+        "Komponen utama, komponen cadangan, dan komponen pendukung",
+        "Angkatan darat, laut, udara",
+        "Pusat, daerah, desa"
+      ],
+      "answer": 1,
+      "explanation": "Komponen utama TNI, cadangan dari warga/sumber daya, pendukung dari sumber daya nasional."
+    },
+    {
+      "id": "skb-hankam-0011",
+      "topic": "Wawasan Nusantara",
+      "difficulty": 2,
+      "stem": "Deklarasi Djuanda 1957 menegaskan bahwa...",
+      "options": [
+        "Laut teritorial hanya 3 mil",
+        "Indonesia negara kontinental",
+        "Laut di antara dan di dalam kepulauan Indonesia bagian wilayah negara",
+        "Udara tidak termasuk wilayah"
+      ],
+      "answer": 2,
+      "explanation": "Deklarasi Djuanda menjadi dasar konsep negara kepulauan Indonesia."
+    },
+    {
+      "id": "skb-hankam-0012",
+      "topic": "Wawasan Nusantara",
+      "difficulty": 2,
+      "stem": "UNCLOS 1982 mengatur antara lain...",
+      "options": [
+        "Pajak internasional",
+        "Perdagangan senjata",
+        "Hak cipta",
+        "Zona ekonomi eksklusif dan hak negara kepulauan"
+      ],
+      "answer": 3,
+      "explanation": "UNCLOS mengatur rezim laut, ZEE, dan hak negara kepulauan."
+    },
+    {
+      "id": "skb-hankam-0013",
+      "topic": "Intelijen",
+      "difficulty": 2,
+      "stem": "Fungsi intelijen dalam pertahanan adalah...",
+      "options": [
+        "Menyediakan informasi dan peringatan dini bagi pengambilan keputusan",
+        "Membuat kebijakan fiskal",
+        "Menghukum pelanggar",
+        "Mengelola logistik pasar"
+      ],
+      "answer": 0,
+      "explanation": "Intelijen mendukung deteksi dini dan keputusan strategis."
+    },
+    {
+      "id": "skb-hankam-0014",
+      "topic": "Ancaman",
+      "difficulty": 2,
+      "stem": "Ancaman nonmiliter terhadap keamanan nasional antara lain...",
+      "options": [
+        "Invasi pasukan asing",
+        "Serangan siber terhadap infrastruktur strategis",
+        "Blokade laut",
+        "Pengeboman udara"
+      ],
+      "answer": 1,
+      "explanation": "Ancaman nonmiliter mencakup siber, ekonomi, ideologi, dan sosial budaya."
+    },
+    {
+      "id": "skb-hankam-0015",
+      "topic": "Pertahanan Negara",
+      "difficulty": 2,
+      "stem": "Sistem pertahanan keamanan rakyat semesta menempatkan rakyat sebagai...",
+      "options": [
+        "Penonton",
+        "Pihak yang dikecualikan",
+        "Kekuatan pendukung pertahanan",
+        "Pengganti TNI"
+      ],
+      "answer": 2,
+      "explanation": "Rakyat adalah kekuatan pendukung dalam sistem pertahanan semesta."
+    },
+    {
+      "id": "skb-hankam-0016",
+      "topic": "Manajemen Krisis",
+      "difficulty": 2,
+      "stem": "Manajemen krisis menekankan...",
+      "options": [
+        "Menutup semua informasi",
+        "Menunggu krisis selesai",
+        "Menghindari koordinasi",
+        "Identifikasi cepat, koordinasi lintas lembaga, dan komunikasi risiko"
+      ],
+      "answer": 3,
+      "explanation": "Respons cepat dan terkoordinasi mengurangi dampak krisis."
+    },
+    {
+      "id": "skb-hankam-0017",
+      "topic": "Kebencanaan",
+      "difficulty": 2,
+      "stem": "BNPB berfungsi...",
+      "options": [
+        "Mengoordinasikan penanggulangan bencana secara nasional",
+        "Menetapkan undang-undang",
+        "Mengatur ekspor",
+        "Mengelola perbankan"
+      ],
+      "answer": 0,
+      "explanation": "BNPB memimpin koordinasi penyelenggaraan penanggulangan bencana."
+    },
+    {
+      "id": "skb-hankam-0018",
+      "topic": "Kebencanaan",
+      "difficulty": 2,
+      "stem": "Mitigasi bencana berarti...",
+      "options": [
+        "Kegiatan pascabencana saja",
+        "Upaya mengurangi risiko dan dampak bencana",
+        "Pemberian bantuan darurat",
+        "Evakuasi korban"
+      ],
+      "answer": 1,
+      "explanation": "Mitigasi struktural dan nonstruktural menurunkan kerentanan."
+    },
+    {
+      "id": "skb-hankam-0019",
+      "topic": "Ketertiban Umum",
+      "difficulty": 2,
+      "stem": "Tindakan kepolisian mencegah gangguan ketertiban umum antara lain...",
+      "options": [
+        "Pembiaran laporan masyarakat",
+        "Pembubaran tanpa prosedur",
+        "Patroli, pengaturan keramaian, dan penegakan hukum",
+        "Pungutan liar"
+      ],
+      "answer": 2,
+      "explanation": "Pencegahan dan penegakan hukum yang sah menjaga ketertiban."
+    },
+    {
+      "id": "skb-hankam-0020",
+      "topic": "Hukum Humaniter",
+      "difficulty": 2,
+      "stem": "Prinsip hukum humaniter internasional meliputi...",
+      "options": [
+        "Hanya kemenangan militer",
+        "Balas dendam",
+        "Penghapusan kombatan",
+        "Pembedaan, proporsionalitas, dan kehati-hatian"
+      ],
+      "answer": 3,
+      "explanation": "Prinsip ini membatasi cara dan sarana berperang demi kemanusiaan."
+    },
+    {
+      "id": "skb-hankam-0021",
+      "topic": "Hukum Humaniter",
+      "difficulty": 2,
+      "stem": "Prinsip pembedaan mengharuskan pihak bertikai...",
+      "options": [
+        "Membedakan kombatan dan objek sipil dari sasaran militer",
+        "Menyerang semua warga",
+        "Mengabaikan rumah sakit",
+        "Menggunakan lambang sipil"
+      ],
+      "answer": 0,
+      "explanation": "Hanya sasaran militer yang sah; sipil dan objek sipil dilindungi."
+    },
+    {
+      "id": "skb-hankam-0022",
+      "topic": "HAM",
+      "difficulty": 2,
+      "stem": "Pelanggaran HAM berat dapat berupa...",
+      "options": [
+        "Pelanggaran lalu lintas",
+        "Kejahatan genosida dan kejahatan terhadap kemanusiaan",
+        "Sengketa tanah perdata",
+        "Kesalahan administrasi"
+      ],
+      "answer": 1,
+      "explanation": "HAM berat mencakup genosida, kejahatan kemanusiaan, dan kategori lain menurut hukum."
+    },
+    {
+      "id": "skb-hankam-0023",
+      "topic": "Polri",
+      "difficulty": 2,
+      "stem": "Fungsi kepolisian dalam sistem kamtibmas bersifat...",
+      "options": [
+        "Hanya represif",
+        "Hanya yudikatif",
+        "Preventif dan represif dengan mengutamakan pencegahan",
+        "Legislatif"
+      ],
+      "answer": 2,
+      "explanation": "Kepolisian mengutamakan pencegahan, disertai penegakan hukum bila perlu."
+    },
+    {
+      "id": "skb-hankam-0024",
+      "topic": "Bela Negara",
+      "difficulty": 2,
+      "stem": "Bela negara secara nonfisik dapat dilakukan dengan...",
+      "options": [
+        "Hanya wajib militer",
+        "Menyimpan senjata",
+        "Menghindari pajak",
+        "Meningkatkan kesadaran hukum, disiplin, dan prestasi kerja"
+      ],
+      "answer": 3,
+      "explanation": "Bela negara nonfisik berupa kontribusi positif warga pada bangsa dan negara."
+    },
+    {
+      "id": "skb-hankam-0025",
+      "topic": "Keamanan Nasional",
+      "difficulty": 2,
+      "stem": "Keamanan nasional mencakup perlindungan terhadap...",
+      "options": [
+        "Kedaulatan, keutuhan wilayah, keselamatan bangsa, dan kepentingan nasional",
+        "Hanya aset pemerintah",
+        "Hanya data pribadi",
+        "Hanya jalur laut"
+      ],
+      "answer": 0,
+      "explanation": "Keamanan nasional bersifat menyeluruh meliputi berbagai dimensi kepentingan."
+    },
+    {
+      "id": "skb-hankam-0026",
+      "topic": "Intelijen",
+      "difficulty": 2,
+      "stem": "Deteksi dini ancaman memungkinkan...",
+      "options": [
+        "Keterlambatan respons",
+        "Pencegahan sebelum ancaman berkembang menjadi krisis",
+        "Pengurangan anggaran",
+        "Penutupan akses informasi"
+      ],
+      "answer": 1,
+      "explanation": "Informasi awal memberi ruang mitigasi sebelum eskalasi."
+    },
+    {
+      "id": "skb-hankam-0027",
+      "topic": "TNI",
+      "difficulty": 2,
+      "stem": "Operasi militer selain perang oleh TNI antara lain...",
+      "options": [
+        "Menggantikan fungsi peradilan",
+        "Mengelola pemilu",
+        "Membantu penanggulangan bencana dan pengamanan perbatasan",
+        "Menjalankan monopoli dagang"
+      ],
+      "answer": 2,
+      "explanation": "OMSP mencakup tugas kemanusiaan, bantuan, dan pengamanan wilayah."
+    },
+    {
+      "id": "skb-hankam-0028",
+      "topic": "Polri",
+      "difficulty": 2,
+      "stem": "Diskresi kepolisian diperlukan untuk...",
+      "options": [
+        "Melanggar hukum sewenang-wenang",
+        "Mengubah undang-undang",
+        "Menetapkan tarif pajak",
+        "Mengambil keputusan bijak dalam situasi mendesak atau belum diatur"
+      ],
+      "answer": 3,
+      "explanation": "Diskresi harus dapat dipertanggungjawabkan dan dalam batas kewenangan."
+    },
+    {
+      "id": "skb-hankam-0029",
+      "topic": "Kebencanaan",
+      "difficulty": 2,
+      "stem": "Sistem peringatan dini bencana harus memenuhi unsur...",
+      "options": [
+        "Pengetahuan risiko, pemantauan, diseminasi informasi, dan kesiapsiagaan",
+        "Hanya sirene",
+        "Hanya media sosial",
+        "Hanya laporan tahunan"
+      ],
+      "answer": 0,
+      "explanation": "Peringatan dini efektif bila informasi sampai dan direspons masyarakat."
+    },
+    {
+      "id": "skb-hankam-0030",
+      "topic": "Pertahanan Negara",
+      "difficulty": 2,
+      "stem": "Kebijakan pertahanan negara adalah...",
+      "options": [
+        "Anggaran belanja daerah",
+        "Arahan penyelenggaraan pertahanan untuk mencapai kepentingan nasional",
+        "Program partai",
+        "Kontrak pengadaan"
+      ],
+      "answer": 1,
+      "explanation": "Kebijakan pertahanan menjadi pedoman penyelenggaraan pertahanan negara."
+    },
+    {
+      "id": "skb-hankam-0031",
+      "topic": "Wawasan Nusantara",
+      "difficulty": 3,
+      "stem": "Prinsip negara kepulauan memungkinkan Indonesia menarik garis pangkal...",
+      "options": [
+        "Garis pangkal normal sepanjang pantai",
+        "Garis batas landas kontinen",
+        "Garis pangkal lurus kepulauan yang menghubungkan titik terluar pulau",
+        "Garis pertengahan antarnegara"
+      ],
+      "answer": 2,
+      "explanation": "Garis pangkal kepulauan menghubungkan titik terluar pulau-pulau terluar."
+    },
+    {
+      "id": "skb-hankam-0032",
+      "topic": "Hukum Humaniter",
+      "difficulty": 3,
+      "stem": "Prinsip proporsionalitas melarang serangan yang...",
+      "options": [
+        "Tidak menggunakan senjata",
+        "Melibatkan tank",
+        "Dilakukan malam hari",
+        "Menimbulkan kerugian sipil berlebihan dibanding keuntungan militer"
+      ],
+      "answer": 3,
+      "explanation": "Kerugian sipil tidak boleh berlebihan relatif terhadap keuntungan militer yang diharapkan."
+    },
+    {
+      "id": "skb-hankam-0033",
+      "topic": "Pertahanan Negara",
+      "difficulty": 3,
+      "stem": "Komponen cadangan pertahanan negara dibentuk dari...",
+      "options": [
+        "Warga negara, sumber daya alam, dan sumber daya buatan yang disiapkan untuk mobilisasi",
+        "Pegawai swasta asing",
+        "Kombatan asing",
+        "Organisasi internasional"
+      ],
+      "answer": 0,
+      "explanation": "Komponen cadangan disiapkan untuk memperbesar kekuatan pertahanan."
+    },
+    {
+      "id": "skb-hankam-0034",
+      "topic": "Manajemen Krisis",
+      "difficulty": 3,
+      "stem": "Keadaan darurat nasional umumnya membutuhkan...",
+      "options": [
+        "Keputusan sepihak tanpa dasar hukum",
+        "Landasan hukum, penetapan resmi, dan mekanisme pengawasan",
+        "Persetujuan satu pihak",
+        "Kebebasan tanpa batas"
+      ],
+      "answer": 1,
+      "explanation": "Status darurat harus sah, terukur, dan diawasi agar tidak disalahgunakan."
+    },
+    {
+      "id": "skb-hankam-0035",
+      "topic": "Intelijen",
+      "difficulty": 3,
+      "stem": "Operasi intelijen klandestin bertujuan...",
+      "options": [
+        "Menyebarkan propaganda terbuka",
+        "Menegakkan hukum pidana",
+        "Mengumpulkan informasi tanpa diketahui pihak lawan",
+        "Mengelola logistik"
+      ],
+      "answer": 2,
+      "explanation": "Klandestin menekankan kerahasiaan sumber dan metode."
+    },
+    {
+      "id": "skb-hankam-0036",
+      "topic": "Ancaman",
+      "difficulty": 3,
+      "stem": "Ancaman hibrida menggabungkan...",
+      "options": [
+        "Hanya serangan siber",
+        "Hanya perang terbuka",
+        "Hanya embargo",
+        "Tekanan militer dengan instrumen nonmiliter seperti siber, ekonomi, dan informasi"
+      ],
+      "answer": 3,
+      "explanation": "Ancaman hibrida membaurkan cara militer dan nonmiliter secara terkoordinasi."
+    },
+    {
+      "id": "skb-hankam-0037",
+      "topic": "Kebencanaan",
+      "difficulty": 3,
+      "stem": "Penyelenggaraan penanggulangan bencana menganut asas...",
+      "options": [
+        "Kemanusiaan, keadilan, kesetaraan, kepastian hukum, dan kemitraan",
+        "Keuntungan, kekuasaan, dan rahasia",
+        "Efisiensi tanpa kemanusiaan",
+        "Keseragaman tanpa partisipasi"
+      ],
+      "answer": 0,
+      "explanation": "Asas ini menuntun penyelenggaraan penanggulangan bencana secara adil dan partisipatif."
+    },
+    {
+      "id": "skb-hankam-0038",
+      "topic": "Bela Negara",
+      "difficulty": 3,
+      "stem": "Program bela negara bagi ASN bertujuan...",
+      "options": [
+        "Menambah tunjangan",
+        "Memperkuat nasionalisme, disiplin, dan etika pengabdian",
+        "Mengganti pelatihan teknis",
+        "Menghindari rotasi"
+      ],
+      "answer": 1,
+      "explanation": "Pembinaan bela negara memperkuat karakter dan komitmen pengabdian ASN."
+    },
+    {
+      "id": "skb-hankam-0039",
+      "topic": "Ketertiban Umum",
+      "difficulty": 3,
+      "stem": "Ujaran kebencian yang memicu konflik sosial dapat ditindak berdasarkan...",
+      "options": [
+        "Peraturan desa",
+        "Hukum perdata",
+        "Ketentuan pidana tentang ujaran kebencian dan informasi elektronik",
+        "Kode etik olahraga"
+      ],
+      "answer": 2,
+      "explanation": "Perbuatan itu dapat dijerat ketentuan pidana dan UU ITE."
+    },
+    {
+      "id": "skb-hankam-0040",
+      "topic": "Keamanan Nasional",
+      "difficulty": 3,
+      "stem": "Ancaman siber terhadap pelayanan publik menuntut...",
+      "options": [
+        "Pemutusan total internet",
+        "Penghapusan data",
+        "Pengabaian laporan",
+        "Tata kelola keamanan informasi, deteksi, dan respons insiden"
+      ],
+      "answer": 3,
+      "explanation": "Tata kelola keamanan informasi dan respons insiden melindungi layanan publik."
+    }
+  ]
+}

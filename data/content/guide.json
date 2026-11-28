@@ -1,0 +1,690 @@
+{
+  "cycle": "CPNS 2026",
+  "updated": "2026-11-28",
+  "official_links": [
+    {
+      "label": "Portal SSCASN",
+      "url": "https://sscasn.bkn.go.id/",
+      "note": "Portal resmi informasi dan pintu masuk seleksi CASN."
+    },
+    {
+      "label": "Pendaftaran SSCASN",
+      "url": "https://daftar-sscasn.bkn.go.id/",
+      "note": "Pembuatan akun, pengisian profil, pemilihan formasi, dan unggah dokumen."
+    },
+    {
+      "label": "BKN",
+      "url": "https://bkn.go.id/",
+      "note": "Pengumuman nasional, jadwal, dan kebijakan seleksi."
+    },
+    {
+      "label": "Helpdesk SSCASN",
+      "url": "https://helpdesk-sscasn.bkn.go.id/",
+      "note": "Reset password/MFA dan pengaduan kendala teknis akun."
+    }
+  ],
+  "skd": {
+    "duration_minutes": 100,
+    "total_questions": 110,
+    "sections": [
+      {
+        "code": "TWK",
+        "name": "Tes Wawasan Kebangsaan",
+        "questions": 30,
+        "max": 150,
+        "topic": [
+          { "name": "Nasionalisme", "pct": null },
+          { "name": "Integritas", "pct": null },
+          { "name": "Bela Negara", "pct": null },
+          { "name": "Empat Konsensus Kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika)", "pct": null },
+          { "name": "Bahasa Indonesia", "pct": null }
+        ]
+      },
+      {
+        "code": "TIU",
+        "name": "Tes Intelegensia Umum",
+        "questions": 35,
+        "max": 175,
+        "topic": [
+          { "name": "Kemampuan Verbal (silogisme, penalaran induktif, penalaran analitis)", "pct": null },
+          { "name": "Kemampuan Numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita)", "pct": null },
+          { "name": "Kemampuan Figural (serial, analogi, penalaran matriks)", "pct": null }
+        ]
+      },
+      {
+        "code": "TKP",
+        "name": "Tes Karakteristik Pribadi",
+        "questions": 45,
+        "max": 225,
+        "topic": [
+          { "name": "Pelayanan Publik", "pct": null },
+          { "name": "Jejaring Kerja", "pct": null },
+          { "name": "Sosial Budaya", "pct": null },
+          { "name": "Teknologi Informasi dan Komunikasi", "pct": null },
+          { "name": "Profesionalisme", "pct": null },
+          { "name": "Anti Radikalisme", "pct": null }
+        ]
+      }
+    ],
+    "scoring": {
+      "TWK": "benar 5, salah 0",
+      "TIU": "benar 5, salah 0",
+      "TKP": "jawaban 1-5",
+      "max": "550"
+    },
+    "thresholds": [
+      {
+        "kebutuhan": "Umum",
+        "twk": 65,
+        "tiu": 80,
+        "tkp": 166,
+        "total": 311,
+        "note": "Wajib memenuhi ketiga nilai minimal; angka 311 adalah jumlah ketiganya."
+      },
+      {
+        "kebutuhan": "Cum laude",
+        "total": 311,
+        "tiu": 85,
+        "note": "Ambang kumulatif, tanpa nilai minimal TWK/TKP terpisah."
+      },
+      {
+        "kebutuhan": "Disabilitas & Putra/Putri Papua",
+        "total": 286,
+        "tiu": 60,
+        "note": "Ambang kumulatif, tanpa nilai minimal TWK/TKP terpisah."
+      }
+    ],
+    "materi": {
+      "TWK": [
+        "Nasionalisme: kecintaan dan kesetiaan pada bangsa dan negara.",
+        "Integritas: kejujuran, konsistensi, dan tanggung jawab.",
+        "Bela Negara: kesadaran dan kesiapan mempertahankan negara.",
+        "Empat konsensus kebangsaan: Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika.",
+        "Bahasa Indonesia: penggunaan bahasa negara yang baik dan benar."
+      ],
+      "TIU": [
+        "Verbal: silogisme, penalaran induktif, dan penalaran analitis.",
+        "Numerik: berhitung, deret angka, perbandingan kuantitatif, dan soal cerita.",
+        "Figural: serial, analogi, dan penalaran matriks."
+      ],
+      "TKP": [
+        "Pelayanan publik.",
+        "Jejaring kerja.",
+        "Sosial budaya.",
+        "Adaptasi terhadap teknologi informasi dan komunikasi.",
+        "Profesionalisme.",
+        "Anti radikalisme."
+      ]
+    }
+  },
+  "skb": {
+    "weight_of_final": 60,
+    "components": [
+      {
+        "name": "SKB CAT",
+        "weight_of_skb": 50,
+        "note": "Mengukur kompetensi teknis jabatan; contoh format Kemenkum: 90 menit, 100 soal, skor maksimal 500."
+      },
+      {
+        "name": "SKB Tambahan (instansi)",
+        "weight_of_skb": 50,
+        "examples": [
+          "Psikotes",
+          "Wawancara",
+          "Tes Praktik Kerja"
+        ],
+        "note": "Komposisi ditetapkan masing-masing instansi; BPKP memakai psikotes 40% dan wawancara 10%, Kejagung memakai praktik kerja 40% dan wawancara 10%."
+      }
+    ],
+    "final_formula": "Nilai akhir = 40% SKD + 60% SKB",
+    "notes": [
+      "Nilai SKB = 50% SKB CAT + 50% SKB tambahan; rincian SKB tambahan berbeda per instansi.",
+      "Peserta yang berhak ikut SKB adalah yang memenuhi ambang batas SKD dan berperingkat paling banyak 3 kali jumlah kebutuhan jabatan.",
+      "SKB umumnya tidak menggugurkan, tetapi peserta yang tidak hadir dapat diberi nilai 0/Tidak Hadir atau dinyatakan gugur sesuai ketentuan instansi.",
+      "Tes kesehatan pada SKB tambahan bersifat menggugurkan di Kejagung, meskipun nilai komponen lain memenuhi.",
+      "Hasil akhir diintegrasikan Panselnas; nilai sama di batas kelulusan diselesaikan menurut ketentuan KepmenPANRB."
+    ]
+  },
+  "stages": [
+    {
+      "id": "pengumuman",
+      "order": 1,
+      "name": "Pengumuman Seleksi",
+      "window": "25 November s.d. 09 Desember 2026",
+      "what": "BKN dan 24 instansi pusat mengumumkan formasi, kualifikasi, persyaratan, dan jadwal seleksi CPNS 2026.",
+      "prepare": [
+        "Unduh pengumuman resmi instansi yang dituju dari portal SSCASN atau laman instansi.",
+        "Cocokkan jenjang, program studi, IPK, akreditasi, dan batas usia dengan formasi.",
+        "Catat jadwal dan dokumen khusus masing-masing instansi."
+      ],
+      "watch_out": "Syarat tiap instansi berbeda; pengumuman instansi adalah acuan, bukan poster media sosial. Abaikan pihak yang menjanjikan kelulusan dengan biaya apa pun."
+    },
+    {
+      "id": "pendaftaran",
+      "order": 2,
+      "name": "Pendaftaran Seleksi",
+      "window": "27 November s.d. 21 Desember 2026",
+      "what": "Pelamar membuat akun SSCASN, melengkapi profil dan riwayat pendidikan, memilih satu formasi, mengunggah dokumen, lalu mengakhiri pendaftaran.",
+      "prepare": [
+        "Siapkan e-KTP, KK, ijazah, transkrip, pas foto, dan dokumen khusus instansi dalam format PDF/JPG.",
+        "Aktifkan MFA dan siapkan kamera untuk swafoto liveness.",
+        "Pastikan IPK, akreditasi, jurusan, dan batas usia sesuai formasi."
+      ],
+      "watch_out": "Satu NIK hanya untuk satu akun dan satu formasi. Setelah pendaftaran diakhiri, biodata, pilihan formasi, dan dokumen tidak dapat diubah."
+    },
+    {
+      "id": "seleksi-administrasi",
+      "order": 3,
+      "name": "Seleksi Administrasi",
+      "window": "27 November 2026 s.d. 04 Januari 2027",
+      "what": "Instansi memverifikasi kesesuaian data dan dokumen yang diunggah dengan syarat jabatan.",
+      "prepare": [
+        "Pastikan semua berkas terbaca jelas dan tidak tertukar.",
+        "Cek status di halaman Resume Pendaftaran SSCASN.",
+        "Simpan bukti unggah dan tangkapan layar status."
+      ],
+      "watch_out": "Salah unggah, berkas tidak terbaca, atau dokumen tidak sesuai menjadi tanggung jawab pelamar dan berisiko TMS."
+    },
+    {
+      "id": "pengumuman-administrasi",
+      "order": 4,
+      "name": "Pengumuman Hasil Seleksi Administrasi",
+      "window": "05 s.d. 08 Januari 2027",
+      "what": "Hasil verifikasi diumumkan; pelamar dinyatakan Memenuhi Syarat (MS) atau Tidak Memenuhi Syarat (TMS) beserta alasannya.",
+      "prepare": [
+        "Login SSCASN dan buka Resume Pendaftaran.",
+        "Baca catatan verifikator dan daftar syarat yang tidak terpenuhi bila TMS.",
+        "Siapkan alasan sanggah bila kesalahan bukan berasal dari pelamar."
+      ],
+      "watch_out": "Status TMS disertai masa sanggah singkat; melewati tenggat berarti dianggap menerima hasil."
+    },
+    {
+      "id": "masa-sanggah",
+      "order": 5,
+      "name": "Masa Sanggah",
+      "window": "09 s.d. 11 Januari 2027",
+      "what": "Pelamar TMS dapat mengajukan sanggah dengan alasan yang jelas dan berdasarkan dokumen yang sudah diunggah.",
+      "prepare": [
+        "Baca alasan TMS per syarat.",
+        "Tulis alasan sanggah yang faktual, bukan permintaan perbaikan berkas.",
+        "Kirim sebelum batas akhir 11 Januari 2027."
+      ],
+      "watch_out": "Sanggah bukan sarana memperbaiki, mengganti, atau melengkapi dokumen; alasan yang tidak berdasar akan ditolak."
+    },
+    {
+      "id": "jawab-sanggah",
+      "order": 6,
+      "name": "Jawab Sanggah",
+      "window": "09 s.d. 13 Januari 2027",
+      "what": "Instansi memeriksa dan menjawab sanggahan peserta.",
+      "prepare": [
+        "Pantau status sanggah di akun SSCASN.",
+        "Siapkan dokumen pendukung yang sudah diunggah bila diminta klarifikasi."
+      ],
+      "watch_out": "Tidak ada unggahan dokumen baru pada tahap ini; keputusan instansi menjadi dasar hasil pasca sanggah."
+    },
+    {
+      "id": "pengumuman-pasca-sanggah",
+      "order": 7,
+      "name": "Pengumuman Pasca Masa Sanggah",
+      "window": "14 s.d. 16 Januari 2027",
+      "what": "Hasil akhir seleksi administrasi setelah sanggah diumumkan; peserta MS berhak mengikuti SKD.",
+      "prepare": [
+        "Cek status MS/TMS final.",
+        "Cetak Kartu Peserta Ujian saat jadwal tersedia.",
+        "Simpan kartu dan KTP asli."
+      ],
+      "watch_out": "Peserta yang tetap TMS tidak dapat melanjutkan. Kartu peserta belum tentu dapat dicetak pada hari pengumuman."
+    },
+    {
+      "id": "pemetaan-lokasi-skd",
+      "order": 8,
+      "name": "Pemetaan Lokasi SKD CPNS",
+      "window": "17 s.d. 22 Januari 2027",
+      "what": "BKN memetakan lokasi titik SKD berdasarkan pilihan lokasi ujian dan kapasitas.",
+      "prepare": [
+        "Pastikan alamat domisili dan lokasi ujian di profil sudah benar.",
+        "Pantau pengumuman titik lokasi.",
+        "Siapkan rencana transportasi."
+      ],
+      "watch_out": "Lokasi final ditetapkan BKN; pilihan awal tidak menjamin titik terdekat."
+    },
+    {
+      "id": "penjadwalan-skd",
+      "order": 9,
+      "name": "Penjadwalan SKD CPNS",
+      "window": "23 s.d. 26 Januari 2027",
+      "what": "BKN menyusun jadwal sesi dan titik pelaksanaan SKD.",
+      "prepare": [
+        "Pantau akun SSCASN.",
+        "Catat tanggal, sesi, dan lokasi.",
+        "Atur akomodasi bila lokasi jauh."
+      ],
+      "watch_out": "Jadwal tidak dapat dipilih sendiri; sesi bisa berbeda dari perkiraan."
+    },
+    {
+      "id": "pengumuman-peserta-skd",
+      "order": 10,
+      "name": "Pengumuman Peserta, Waktu, dan Tempat SKD",
+      "window": "27 Januari s.d. 01 Februari 2027",
+      "what": "Daftar peserta, waktu, dan tempat SKD diumumkan; kartu peserta dapat dicetak.",
+      "prepare": [
+        "Cetak Kartu Peserta Ujian.",
+        "Bawa kartu dan KTP asli.",
+        "Datang lebih awal sesuai sesi."
+      ],
+      "watch_out": "Tanpa kartu atau KTP sesuai ketentuan, peserta dapat ditolak mengikuti ujian."
+    },
+    {
+      "id": "pelaksanaan-skd",
+      "order": 11,
+      "name": "Pelaksanaan SKD CPNS",
+      "window": "02 s.d. 21 Februari 2027",
+      "what": "SKD CAT berlangsung 100 menit dengan 110 soal TWK, TIU, dan TKP.",
+      "prepare": [
+        "Latihan CAT dengan timer 100 menit.",
+        "Baca tata tertib titik ujian.",
+        "Istirahat cukup dan bawa identitas."
+      ],
+      "watch_out": "Tidak hadir atau terlambat sesuai aturan sesi berarti gugur. Penilaian dilakukan otomatis oleh sistem CAT."
+    },
+    {
+      "id": "pengolahan-nilai-skd",
+      "order": 12,
+      "name": "Pengolahan Nilai SKD CPNS",
+      "window": "17 s.d. 28 Februari 2027",
+      "what": "BKN mengolah nilai SKD dan memeringkat peserta per jabatan dan formasi.",
+      "prepare": [
+        "Tidak ada tindakan peserta.",
+        "Gunakan waktu untuk menyiapkan SKB.",
+        "Pantau pengumuman resmi."
+      ],
+      "watch_out": "Nilai tidak dapat diganggu gugat; jangan percaya pihak yang menjanjikan perubahan nilai."
+    },
+    {
+      "id": "pengumuman-hasil-skd",
+      "order": 13,
+      "name": "Pengumuman Hasil SKD CPNS",
+      "window": "01 s.d. 07 Maret 2027",
+      "what": "Hasil SKD diumumkan; peserta yang memenuhi ambang batas dan berperingkat maksimal 3 kali kebutuhan berhak ikut SKB.",
+      "prepare": [
+        "Cek nilai TWK, TIU, TKP, dan total.",
+        "Bandingkan dengan ambang batas formasi.",
+        "Siapkan dokumen SKB bila lolos."
+      ],
+      "watch_out": "Lolos ambang batas belum tentu lolos ke SKB bila peringkat berada di luar 3 kali jumlah kebutuhan."
+    },
+    {
+      "id": "pemetaan-lokasi-skb",
+      "order": 14,
+      "name": "Pemetaan Titik Lokasi SKB CPNS dengan CAT",
+      "window": "16 s.d. 17 Maret 2027",
+      "what": "BKN memetakan titik lokasi pelaksanaan SKB CAT.",
+      "prepare": [
+        "Pantau akun SSCASN.",
+        "Siapkan pilihan lokasi.",
+        "Catat jadwal pemilihan titik."
+      ],
+      "watch_out": "Titik dan kuota terbatas; pemetaan bukan jadwal ujian."
+    },
+    {
+      "id": "pemilihan-titik-skb",
+      "order": 15,
+      "name": "Pemilihan Titik Lokasi SKB CPNS dengan CAT oleh Peserta",
+      "window": "18 s.d. 20 Maret 2027",
+      "what": "Peserta memilih titik lokasi SKB CAT dari daftar yang tersedia.",
+      "prepare": [
+        "Login tepat waktu.",
+        "Pilih titik yang realistis dijangkau.",
+        "Simpan bukti pilihan."
+      ],
+      "watch_out": "Titik dapat penuh; peserta yang tidak memilih dapat ditempatkan sesuai kebijakan BKN."
+    },
+    {
+      "id": "penjadwalan-skb",
+      "order": 16,
+      "name": "Penjadwalan SKB CPNS dengan CAT",
+      "window": "21 s.d. 23 Maret 2027",
+      "what": "BKN menjadwalkan sesi SKB CAT.",
+      "prepare": [
+        "Pantau jadwal.",
+        "Atur transportasi.",
+        "Cek tata tertib."
+      ],
+      "watch_out": "Jadwal dapat berubah; pantau pengumuman resmi."
+    },
+    {
+      "id": "pengumuman-peserta-skb",
+      "order": 17,
+      "name": "Pengumuman Peserta, Waktu, dan Tempat SKB CPNS dengan CAT",
+      "window": "24 s.d. 29 Maret 2027",
+      "what": "Daftar peserta, waktu, dan tempat SKB CAT diumumkan.",
+      "prepare": [
+        "Cetak kartu peserta SKB bila disediakan.",
+        "Bawa KTP asli.",
+        "Konfirmasi lokasi."
+      ],
+      "watch_out": "Peserta yang tidak tercantum atau tidak hadir dianggap gugur."
+    },
+    {
+      "id": "pelaksanaan-skb-cat",
+      "order": 18,
+      "name": "Pelaksanaan SKB CPNS dengan CAT",
+      "window": "30 Maret s.d. 06 April 2027",
+      "what": "SKB CAT mengukur kompetensi teknis jabatan; contoh format Kemenkum adalah 90 menit, 100 soal, skor maksimal 500.",
+      "prepare": [
+        "Pelajari materi teknis jabatan.",
+        "Latihan soal SKB.",
+        "Baca kisi-kisi instansi."
+      ],
+      "watch_out": "Format dan bobot SKB berbeda antarinstansi. Tidak hadir berarti nilai 0/Tidak Hadir atau gugur sesuai ketentuan."
+    },
+    {
+      "id": "pelaksanaan-skb-non-cat",
+      "order": 19,
+      "name": "Pelaksanaan SKB CPNS Non-CAT",
+      "window": "03 s.d. 12 April 2027",
+      "what": "SKB tambahan seperti psikotes, wawancara, tes praktik kerja, kesamaptaan, atau tes kesehatan dilaksanakan sesuai instansi.",
+      "prepare": [
+        "Baca pengumuman jadwal dan bentuk tes.",
+        "Siapkan pakaian, dokumen, dan kondisi fisik.",
+        "Latihan wawancara dan praktik kerja."
+      ],
+      "watch_out": "Tes kesehatan di beberapa instansi bersifat menggugurkan; tidak hadir pada komponen apa pun dapat menggugurkan."
+    },
+    {
+      "id": "integrasi-nilai",
+      "order": 20,
+      "name": "Integrasi Nilai SKD dan SKB CPNS",
+      "window": "13 s.d. 17 April 2027",
+      "what": "Panselnas mengintegrasikan nilai SKD 40% dan SKB 60%.",
+      "prepare": [
+        "Tidak ada tindakan peserta.",
+        "Simpan nilai SKD dan SKB.",
+        "Pantau pengumuman."
+      ],
+      "watch_out": "Nilai akhir hanya berasal dari komponen resmi; tidak ada jalur perubahan nilai."
+    },
+    {
+      "id": "pengumuman-hasil-akhir",
+      "order": 21,
+      "name": "Pengumuman Hasil CPNS",
+      "window": "15 s.d. 20 April 2027",
+      "what": "Hasil seleksi akhir CPNS diumumkan berdasarkan peringkat dan jumlah kebutuhan.",
+      "prepare": [
+        "Cek status kelulusan di SSCASN atau laman instansi.",
+        "Baca instruksi pengisian DRH.",
+        "Siapkan dokumen DRH."
+      ],
+      "watch_out": "Peserta yang lulus tetapi mengundurkan diri dapat dikenai sanksi tidak boleh melamar 2 tahun anggaran berikutnya."
+    },
+    {
+      "id": "masa-sanggah-akhir",
+      "order": 22,
+      "name": "Masa Sanggah Hasil Akhir",
+      "window": "21 s.d. 23 April 2027",
+      "what": "Peserta dapat menyanggah hasil akhir bila menemukan kesalahan prosedural yang bukan berasal dari pelamar.",
+      "prepare": [
+        "Baca hasil dan alasannya.",
+        "Siapkan bukti pendukung.",
+        "Ajukan sebelum 23 April 2027."
+      ],
+      "watch_out": "Sanggah tidak untuk mengubah jawaban atau menambah dokumen yang seharusnya sudah lengkap."
+    },
+    {
+      "id": "jawab-sanggah-akhir",
+      "order": 23,
+      "name": "Jawab Sanggah Hasil Akhir",
+      "window": "21 s.d. 24 April 2027",
+      "what": "Instansi menanggapi sanggah hasil akhir.",
+      "prepare": [
+        "Pantau akun SSCASN.",
+        "Siapkan klarifikasi bila diminta."
+      ],
+      "watch_out": "Keputusan instansi menjadi dasar pengolahan hasil sanggah."
+    },
+    {
+      "id": "pengolahan-hasil-sanggah",
+      "order": 24,
+      "name": "Pengolahan Seleksi Hasil Sanggah",
+      "window": "25 s.d. 28 April 2027",
+      "what": "Panselnas dan instansi mengolah hasil sanggah serta menyesuaikan peringkat bila sanggah diterima.",
+      "prepare": [
+        "Tidak ada tindakan peserta.",
+        "Pantau pengumuman.",
+        "Siapkan dokumen bila status berubah."
+      ],
+      "watch_out": "Perubahan peringkat hanya terjadi bila sanggah diterima sesuai ketentuan."
+    },
+    {
+      "id": "pengumuman-akhir-pasca-sanggah",
+      "order": 25,
+      "name": "Pengumuman Pasca Masa Sanggah (Hasil Akhir)",
+      "window": "29 April s.d. 02 Mei 2027",
+      "what": "Hasil definitif seleksi CPNS diumumkan.",
+      "prepare": [
+        "Cek status final.",
+        "Unduh atau cetak bukti kelulusan.",
+        "Ikuti instruksi DRH."
+      ],
+      "watch_out": "Peserta yang lulus wajib mengikuti tahapan DRH; kelalaian dapat menggugurkan kelulusan."
+    },
+    {
+      "id": "pengisian-drh",
+      "order": 26,
+      "name": "Pengisian DRH NIP CPNS",
+      "window": "03 s.d. 17 Mei 2027",
+      "what": "Peserta lulus mengisi Daftar Riwayat Hidup dan melengkapi dokumen administrasi untuk usul NIP.",
+      "prepare": [
+        "Isi DRH sesuai dokumen asli.",
+        "Unggah berkas yang diminta.",
+        "Cek kembali sebelum submit."
+      ],
+      "watch_out": "Data DRH harus konsisten dengan dokumen; perbedaan dapat menggagalkan usul NIP."
+    },
+    {
+      "id": "usul-nip",
+      "order": 27,
+      "name": "Usul Penetapan NIP CPNS",
+      "window": "08 s.d. 22 Mei 2027",
+      "what": "Instansi mengusulkan penetapan NIP CPNS ke BKN berdasarkan DRH dan dokumen peserta.",
+      "prepare": [
+        "Pantau status usul.",
+        "Lengkapi kekurangan dokumen dengan cepat.",
+        "Simpan bukti pengajuan."
+      ],
+      "watch_out": "Usul NIP bukan pengangkatan; peserta belum berstatus CPNS sampai SK pengangkatan ditetapkan."
+    }
+  ],
+  "documents": [
+    {
+      "name": "KTP/e-KTP",
+      "when": "Akun SSCASN",
+      "notes": "Scan JPG/JPEG maksimal 200 KB; data NIK, nama, jenis kelamin, dan tempat/tanggal lahir harus sama dengan Dukcapil."
+    },
+    {
+      "name": "Kartu Keluarga",
+      "when": "Akun SSCASN",
+      "notes": "Nomor KK harus sesuai dengan data kependudukan."
+    },
+    {
+      "name": "Pas foto",
+      "when": "Profil SSCASN",
+      "notes": "Foto resmi terbaru; dipakai juga pada pendaftaran formasi."
+    },
+    {
+      "name": "Ijazah asli",
+      "when": "Profil dan pendaftaran formasi",
+      "notes": "Sesuai jenjang dan kualifikasi jabatan; bukan surat keterangan lulus."
+    },
+    {
+      "name": "Transkrip nilai asli",
+      "when": "Pendaftaran formasi",
+      "notes": "Pindai berwarna; IPK harus memenuhi syarat formasi."
+    },
+    {
+      "name": "Sertifikat akreditasi perguruan tinggi dan program studi",
+      "when": "Pendaftaran formasi",
+      "notes": "Tangkapan layar status akreditasi saat kelulusan; formasi umum biasanya minimal B, cum laude A/Unggul."
+    },
+    {
+      "name": "Surat lamaran",
+      "when": "Pendaftaran formasi",
+      "notes": "Diketik, dicetak, ditandatangani tinta hitam, dan dibubuhi e-meterai atau meterai tempel Rp10.000 bila diminta."
+    },
+    {
+      "name": "Surat pernyataan pelamar",
+      "when": "Pendaftaran formasi",
+      "notes": "Format instansi atau SSCASN; tanda tangan basah dan meterai Rp10.000."
+    },
+    {
+      "name": "STR (Surat Tanda Registrasi)",
+      "when": "Formasi tenaga kesehatan",
+      "notes": "Masih berlaku dan bukan STR untuk internsip."
+    },
+    {
+      "name": "Sertifikat kemampuan bahasa Inggris",
+      "when": "Formasi yang mensyaratkan",
+      "notes": "TOEFL/IELTS/TOEIC dari lembaga resmi; contoh Kejagung: TOEFL iBT 45, IELTS 5.0, TOEIC 440 untuk S-1."
+    },
+    {
+      "name": "Surat keterangan disabilitas",
+      "when": "Formasi disabilitas",
+      "notes": "Dari dokter rumah sakit pemerintah atau Puskesmas; memuat jenis dan derajat disabilitas."
+    },
+    {
+      "name": "Video aktivitas harian",
+      "when": "Formasi disabilitas",
+      "notes": "Menunjukkan kegiatan relevan dengan jabatan; tautan diunggah pada biodata SSCASN."
+    },
+    {
+      "name": "Akta kelahiran atau surat keterangan lahir",
+      "when": "Formasi Putra/Putri Papua",
+      "notes": "Pindai berwarna."
+    },
+    {
+      "name": "Surat keterangan kepala desa atau kepala suku",
+      "when": "Formasi Putra/Putri Papua",
+      "notes": "Menerangkan keturunan Papua dari ayah dan/atau ibu asli Papua."
+    },
+    {
+      "name": "SK penyetaraan ijazah dan konversi IPK",
+      "when": "Lulusan perguruan tinggi luar negeri",
+      "notes": "Diterbitkan kementerian yang berwenang di bidang pendidikan tinggi."
+    },
+    {
+      "name": "Surat keterangan belum pernah menikah",
+      "when": "Jabatan Jaksa Ahli Pertama (contoh Kejagung)",
+      "notes": "Diterbitkan lurah atau kepala desa sesuai alamat KTP."
+    }
+  ],
+  "requirements": {
+    "umum": [
+      { "text": "Warga Negara Indonesia, bertakwa kepada Tuhan Yang Maha Esa, setia pada Pancasila, UUD 1945, dan NKRI." },
+      { "text": "Berusia paling rendah 18 tahun dan paling tinggi sesuai batas jabatan; umumnya 35 tahun, jabatan tertentu dapat 40 tahun." },
+      { "text": "Tidak pernah dipidana penjara 2 tahun atau lebih berdasarkan putusan berkekuatan hukum tetap." },
+      { "text": "Tidak pernah diberhentikan tidak dengan hormat sebagai PNS, PPPK, TNI, Polri, atau pegawai swasta." },
+      { "text": "Tidak berkedudukan sebagai CPNS, PNS, prajurit TNI, atau anggota Polri." },
+      { "text": "Tidak menjadi anggota atau pengurus partai politik dan tidak terlibat politik praktis." },
+      { "text": "Memiliki kualifikasi pendidikan sesuai jabatan dengan IPK minimal yang ditetapkan instansi, umumnya 2,75 dari skala 4,00." },
+      { "text": "Ijazah dari perguruan tinggi dan program studi terakreditasi pada saat kelulusan." },
+      { "text": "Sehat jasmani dan rohani sesuai persyaratan jabatan." },
+      { "text": "Tidak pernah melakukan atau terlibat pelanggaran seleksi dalam 3 tahun terakhir." },
+      { "text": "Tidak sedang mengikuti seleksi pengadaan ASN lain atau dalam proses usul penetapan NIP." },
+      { "text": "Bersedia ditempatkan di seluruh wilayah NKRI atau negara lain yang ditentukan instansi." }
+    ],
+    "khusus": [
+      {
+        "name": "Cum laude",
+        "text": "Jenjang paling rendah S-1/D-IV dengan predikat cum laude atau dengan pujian; lulusan dalam negeri berasal dari perguruan tinggi dan program studi terakreditasi A/Unggul saat kelulusan, sedangkan lulusan luar negeri wajib memiliki penyetaraan ijazah dan surat kesetaraan predikat cum laude."
+      },
+      {
+        "name": "Disabilitas",
+        "text": "Penyandang disabilitas yang memenuhi kualifikasi dan kompetensi jabatan, dibuktikan surat keterangan dokter rumah sakit pemerintah atau Puskesmas tentang jenis dan derajat disabilitas serta video aktivitas harian yang relevan. Beberapa instansi membatasi jenis disabilitas sesuai karakteristik jabatan."
+      },
+      {
+        "name": "Putra/Putri Papua",
+        "text": "Keturunan asli Papua berdasarkan garis keturunan ayah dan/atau ibu asli Papua, dibuktikan akta kelahiran atau surat keterangan lahir dan surat keterangan kepala desa atau kepala suku."
+      }
+    ]
+  },
+  "after_recruited": [
+    {
+      "order": 1,
+      "name": "Pengisian DRH",
+      "what": "Mengisi Daftar Riwayat Hidup dan melengkapi dokumen administrasi melalui SSCASN atau sistem instansi pada 03–17 Mei 2027.",
+      "duration": "03–17 Mei 2027",
+      "note": "Data harus konsisten dengan ijazah, KTP, dan dokumen yang diunggah saat pendaftaran."
+    },
+    {
+      "order": 2,
+      "name": "Usul Penetapan NIP CPNS",
+      "what": "Instansi mengusulkan penetapan NIP CPNS kepada BKN pada 08–22 Mei 2027; BKN menerbitkan NIP setelah verifikasi.",
+      "duration": "08–22 Mei 2027",
+      "note": "NIP adalah nomor induk, bukan bukti sudah diangkat menjadi CPNS."
+    },
+    {
+      "order": 3,
+      "name": "Pengangkatan CPNS dan SK",
+      "what": "Pejabat Pembina Kepegawaian menerbitkan SK pengangkatan CPNS; peserta mulai menjalani masa percobaan dan tugas jabatan.",
+      "duration": "Setelah NIP terbit; waktu tergantung instansi (perkiraan beberapa minggu sampai bulan).",
+      "note": "Sejak diangkat CPNS, banyak instansi menerapkan ikatan wajib kerja 5 tahun."
+    },
+    {
+      "order": 4,
+      "name": "Diklat/Latsar CPNS",
+      "what": "CPNS mengikuti Pelatihan Dasar CPNS dan pembekalan jabatan; kelulusan diklat menjadi syarat pengangkatan menjadi PNS.",
+      "duration": "Sekitar 1–2 bulan atau setara 400 jam pelajaran, bervariasi menurut instansi (perkiraan).",
+      "note": "Jadwal dan metode diklat ditetapkan instansi masing-masing."
+    },
+    {
+      "order": 5,
+      "name": "Pengangkatan PNS dan Sumpah/Janji",
+      "what": "Setelah masa percobaan paling singkat 1 tahun dan lulus Latsar, CPNS diangkat menjadi PNS, mengucapkan sumpah/janji, dan menerima SK PNS.",
+      "duration": "Sekitar 1 tahun sejak pengangkatan CPNS (perkiraan; ikuti PP dan juknis instansi).",
+      "note": "Pengangkatan PNS menetapkan golongan awal sesuai jenjang pendidikan dan ketentuan yang berlaku."
+    }
+  ],
+  "tips": [
+    {
+      "title": "Satu akun, satu NIK, satu formasi",
+      "body": "Buat akun hanya dengan NIK sendiri dan pilih satu formasi. Jangan meminjam NIK atau membuat akun ganda karena data tidak dapat digabung."
+    },
+    {
+      "title": "Baca pengumuman instansi, bukan hanya SSCASN",
+      "body": "Syarat IPK, akreditasi, dokumen khusus, dan batas usia ditetapkan instansi. Pengumuman instansi adalah acuan yang mengikat."
+    },
+    {
+      "title": "Siapkan dokumen sebelum pendaftaran dibuka",
+      "body": "Pindai KTP, KK, ijazah, transkrip, akreditasi, dan dokumen khusus dalam PDF/JPG yang terbaca. Perhatikan ukuran minimal 80 KB dan batas maksimal per jenis dokumen."
+    },
+    {
+      "title": "Jangan menunggu hari terakhir",
+      "body": "Server dan antrean bisa padat. Selesaikan akun, profil, dan unggah dokumen lebih awal agar masih ada waktu memperbaiki kesalahan sebelum pendaftaran ditutup."
+    },
+    {
+      "title": "Latihan CAT dengan timer 100 menit",
+      "body": "Biasakan mengerjakan 110 soal dalam 100 menit. Kerjakan soal mudah lebih dulu dan jangan biarkan TKP kosong karena setiap jawaban bernilai 1–5."
+    },
+    {
+      "title": "Kejar ambang batas, bukan hanya total",
+      "body": "Formasi umum mensyaratkan TWK 65, TIU 80, dan TKP 166 secara terpisah. Total tinggi tidak menolong bila salah satu nilai di bawah ambang."
+    },
+    {
+      "title": "Cek akreditasi dan IPK sejak awal",
+      "body": "Banyak instansi mensyaratkan IPK 2,75 atau 3,00 dan akreditasi minimal B. Formasi cum laude menuntut akreditasi A/Unggul serta predikat cum laude."
+    },
+    {
+      "title": "Catat semua tanggal seleksi",
+      "body": "Mulai pengumuman sampai usul NIP berlangsung hingga Mei 2027. Tidak hadir pada satu tahapan tanpa alasan yang diterima berarti gugur."
+    },
+    {
+      "title": "Abaikan calo dan janji kelulusan",
+      "body": "Seluruh tahapan seleksi tidak dipungut biaya. Pihak yang menjanjikan kelulusan dengan uang adalah penipuan dan dapat dijerat hukum."
+    },
+    {
+      "title": "Pikirkan ikatan kerja sebelum mendaftar",
+      "body": "Banyak instansi menerapkan ikatan wajib kerja 5 tahun. BPKP mengenakan ganti rugi Rp50 juta bila mengundurkan diri selama ikatan; Kejagung melarang pindah instansi minimal 5 tahun."
+    }
+  ]
+}

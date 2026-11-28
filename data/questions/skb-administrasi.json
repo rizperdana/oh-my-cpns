@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "administrasi",
+  "label": "Administrasi",
+  "questions": [
+    {
+      "id": "skb-administrasi-0001",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "Undang-Undang Nomor 20 Tahun 2023 mengatur...",
+      "options": [
+        "pelayanan publik",
+        "Aparatur Sipil Negara",
+        "keuangan negara",
+        "pengadaan barang/jasa"
+      ],
+      "answer": 1,
+      "explanation": "UU 20/2023 mengatur Aparatur Sipil Negara sebagai pilar utama birokrasi."
+    },
+    {
+      "id": "skb-administrasi-0002",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "ASN terdiri dari...",
+      "options": [
+        "PNS dan PPPK",
+        "hanya PNS",
+        "hanya PPPK",
+        "hanya pejabat eselon"
+      ],
+      "answer": 0,
+      "explanation": "ASN meliputi Pegawai Negeri Sipil dan Pegawai Pemerintah dengan Perjanjian Kerja."
+    },
+    {
+      "id": "skb-administrasi-0003",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "Prinsip manajemen ASN yang menuntut pelayanan berbasis merit dan profesionalisme disebut...",
+      "options": [
+        "patronage",
+        "nepotisme",
+        "senioritas murni",
+        "merit system"
+      ],
+      "answer": 3,
+      "explanation": "Merit system menempatkan pegawai berdasarkan kompetensi dan kinerja."
+    },
+    {
+      "id": "skb-administrasi-0004",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 1,
+      "stem": "Organisasi pemerintah yang strukturnya ditetapkan melalui peraturan perundang-undangan disebut...",
+      "options": [
+        "komunitas",
+        "jaringan",
+        "organisasi formal",
+        "organisasi informal"
+      ],
+      "answer": 2,
+      "explanation": "Organisasi formal memiliki struktur, tugas, dan wewenang yang ditetapkan peraturan."
+    },
+    {
+      "id": "skb-administrasi-0005",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 1,
+      "stem": "Tata laksana pemerintahan yang efektif menekankan...",
+      "options": [
+        "kerahasiaan prosedur",
+        "sederhana, jelas, dan efisien",
+        "birokrasi berbelit",
+        "duplikasi tugas"
+      ],
+      "answer": 1,
+      "explanation": "Tata laksana yang baik harus sederhana, jelas, dan efisien."
+    },
+    {
+      "id": "skb-administrasi-0006",
+      "topic": "Pelayanan Publik",
+      "difficulty": 1,
+      "stem": "Undang-Undang Nomor 25 Tahun 2009 mengatur...",
+      "options": [
+        "pelayanan publik",
+        "keuangan negara",
+        "ASN",
+        "kearsipan"
+      ],
+      "answer": 0,
+      "explanation": "UU 25/2009 menjadi dasar penyelenggaraan pelayanan publik."
+    },
+    {
+      "id": "skb-administrasi-0007",
+      "topic": "Pelayanan Publik",
+      "difficulty": 1,
+      "stem": "Standar pelayanan minimal (SPM) menetapkan...",
+      "options": [
+        "gaji pegawai",
+        "anggaran proyek",
+        "jumlah pejabat",
+        "jenis dan mutu pelayanan dasar yang wajib disediakan pemerintah"
+      ],
+      "answer": 3,
+      "explanation": "SPM menetapkan jenis dan mutu pelayanan dasar yang wajib disediakan pemerintah daerah."
+    },
+    {
+      "id": "skb-administrasi-0008",
+      "topic": "Kearsipan",
+      "difficulty": 1,
+      "stem": "Kearsipan bertujuan untuk...",
+      "options": [
+        "menyembunyikan informasi",
+        "menambah beban kerja",
+        "menyimpan dan mengelola arsip sebagai memori kolektif",
+        "menghapus dokumen"
+      ],
+      "answer": 2,
+      "explanation": "Kearsipan mengelola arsip sebagai sumber informasi dan memori kolektif."
+    },
+    {
+      "id": "skb-administrasi-0009",
+      "topic": "Administrasi Umum",
+      "difficulty": 2,
+      "stem": "Administrasi umum/perkantoran mencakup...",
+      "options": [
+        "perpajakan",
+        "pengelolaan surat, arsip, dan perlengkapan kantor",
+        "penetapan kebijakan nasional",
+        "pengadilan perkara"
+      ],
+      "answer": 1,
+      "explanation": "Administrasi perkantoran meliputi pengelolaan surat, arsip, dan perlengkapan."
+    },
+    {
+      "id": "skb-administrasi-0010",
+      "topic": "e-Government",
+      "difficulty": 2,
+      "stem": "SPBE (Sistem Pemerintahan Berbasis Elektronik) bertujuan...",
+      "options": [
+        "meningkatkan efisiensi dan kualitas layanan pemerintah melalui teknologi",
+        "menghapus pegawai",
+        "membatasi akses informasi",
+        "meningkatkan birokrasi manual"
+      ],
+      "answer": 0,
+      "explanation": "SPBE mengintegrasikan layanan pemerintah berbasis elektronik."
+    },
+    {
+      "id": "skb-administrasi-0011",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 2,
+      "stem": "SAKIP adalah sistem yang mengukur...",
+      "options": [
+        "keuangan pribadi",
+        "laba perusahaan",
+        "pajak individu",
+        "akuntabilitas kinerja instansi pemerintah"
+      ],
+      "answer": 3,
+      "explanation": "SAKIP mengukur dan mengevaluasi akuntabilitas kinerja instansi pemerintah."
+    },
+    {
+      "id": "skb-administrasi-0012",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 2,
+      "stem": "Indikator kinerja utama (IKU) digunakan untuk...",
+      "options": [
+        "menentukan jabatan",
+        "menghapus program",
+        "mengukur pencapaian tujuan dan sasaran instansi",
+        "menghitung gaji"
+      ],
+      "answer": 2,
+      "explanation": "IKU mengukur pencapaian tujuan dan sasaran organisasi."
+    },
+    {
+      "id": "skb-administrasi-0013",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Pengembangan kompetensi ASN dilakukan melalui...",
+      "options": [
+        "pengurangan gaji",
+        "pendidikan dan pelatihan serta pengalaman kerja",
+        "tanpa evaluasi",
+        "mutasi sewenang-wenang"
+      ],
+      "answer": 1,
+      "explanation": "Pengembangan kompetensi ASN meliputi diklat, pendidikan, dan pengalaman kerja."
+    },
+    {
+      "id": "skb-administrasi-0014",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Penilaian kinerja ASN dilakukan berdasarkan...",
+      "options": [
+        "rencana kinerja dan indikator yang disepakati",
+        "selera atasan",
+        "lama kerja saja",
+        "jumlah teman"
+      ],
+      "answer": 0,
+      "explanation": "Penilaian kinerja ASN berbasis pada rencana kinerja dan indikator yang disepakati."
+    },
+    {
+      "id": "skb-administrasi-0015",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 2,
+      "stem": "Delegasi wewenang dalam organisasi berarti...",
+      "options": [
+        "penghapusan tanggung jawab atasan",
+        "pengalihan jabatan",
+        "penurunan pangkat",
+        "penyerahan sebagian wewenang kepada bawahan dengan tetap bertanggung jawab"
+      ],
+      "answer": 3,
+      "explanation": "Delegasi menyerahkan wewenang tetapi atasan tetap bertanggung jawab."
+    },
+    {
+      "id": "skb-administrasi-0016",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 2,
+      "stem": "Koordinasi antar unit organisasi bertujuan...",
+      "options": [
+        "menciptakan konflik",
+        "mengurangi komunikasi",
+        "menyelaraskan kegiatan untuk mencapai tujuan bersama",
+        "memperpanjang proses"
+      ],
+      "answer": 2,
+      "explanation": "Koordinasi menyelaraskan kegiatan agar tujuan organisasi tercapai."
+    },
+    {
+      "id": "skb-administrasi-0017",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Maklumat pelayanan publik berisi...",
+      "options": [
+        "struktur organisasi",
+        "janji standar layanan kepada masyarakat",
+        "daftar gaji pegawai",
+        "anggaran proyek"
+      ],
+      "answer": 1,
+      "explanation": "Maklumat pelayanan memuat janji standar layanan yang dapat diakses masyarakat."
+    },
+    {
+      "id": "skb-administrasi-0018",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Pengaduan masyarakat dalam pelayanan publik harus...",
+      "options": [
+        "ditindaklanjuti dan diberi umpan balik",
+        "diabaikan",
+        "dirahasiakan dari pengadu",
+        "dihapus"
+      ],
+      "answer": 0,
+      "explanation": "Pengaduan masyarakat harus ditindaklanjuti dengan umpan balik sesuai ketentuan."
+    },
+    {
+      "id": "skb-administrasi-0019",
+      "topic": "Kearsipan",
+      "difficulty": 2,
+      "stem": "Arsip vital adalah arsip yang...",
+      "options": [
+        "tidak berguna",
+        "bersifat sementara",
+        "hanya untuk hiburan",
+        "sangat penting bagi kelangsungan organisasi dan sulit diganti"
+      ],
+      "answer": 3,
+      "explanation": "Arsip vital sangat penting bagi kelangsungan organisasi dan sulit diganti."
+    },
+    {
+      "id": "skb-administrasi-0020",
+      "topic": "Kearsipan",
+      "difficulty": 2,
+      "stem": "Penyusutan arsip dilakukan untuk...",
+      "options": [
+        "menghapus semua arsip",
+        "memperpanjang biaya",
+        "menentukan arsip yang harus dimusnahkan atau dipermanenkan",
+        "menambah arsip"
+      ],
+      "answer": 2,
+      "explanation": "Penyusutan arsip menentukan nasib arsip: musnah atau permanen."
+    },
+    {
+      "id": "skb-administrasi-0021",
+      "topic": "Administrasi Umum",
+      "difficulty": 2,
+      "stem": "Disposisi surat berarti...",
+      "options": [
+        "pengiriman surat keluar",
+        "pemberian instruksi atasan pada surat yang diterima",
+        "penghapusan surat",
+        "penyimpanan surat tanpa baca"
+      ],
+      "answer": 1,
+      "explanation": "Disposisi adalah instruksi atasan terhadap surat masuk."
+    },
+    {
+      "id": "skb-administrasi-0022",
+      "topic": "Administrasi Umum",
+      "difficulty": 2,
+      "stem": "Agenda surat masuk digunakan untuk...",
+      "options": [
+        "mencatat surat masuk secara berurutan",
+        "menghapus surat",
+        "menentukan isi surat",
+        "mengganti arsip"
+      ],
+      "answer": 0,
+      "explanation": "Agenda surat mencatat surat masuk secara kronologis."
+    },
+    {
+      "id": "skb-administrasi-0023",
+      "topic": "e-Government",
+      "difficulty": 2,
+      "stem": "Interoperabilitas dalam SPBE berarti...",
+      "options": [
+        "sistem terisolasi",
+        "data tidak dapat dibagi",
+        "akses dibatasi total",
+        "sistem dapat bertukar data dan bekerja sama"
+      ],
+      "answer": 3,
+      "explanation": "Interoperabilitas memungkinkan sistem berbeda bertukar data dan bekerja sama."
+    },
+    {
+      "id": "skb-administrasi-0024",
+      "topic": "e-Government",
+      "difficulty": 2,
+      "stem": "Keamanan informasi dalam SPBE meliputi...",
+      "options": [
+        "publikasi tanpa batas",
+        "akses anonim",
+        "kerahasiaan, integritas, dan ketersediaan data",
+        "penghapusan data"
+      ],
+      "answer": 2,
+      "explanation": "Keamanan informasi menjamin kerahasiaan, integritas, dan ketersediaan data."
+    },
+    {
+      "id": "skb-administrasi-0025",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 2,
+      "stem": "Evaluasi kinerja instansi pemerintah dilakukan untuk...",
+      "options": [
+        "mengurangi program",
+        "menilai pencapaian dan perbaikan kinerja",
+        "menghukum pegawai",
+        "menambah anggaran"
+      ],
+      "answer": 1,
+      "explanation": "Evaluasi kinerja menilai pencapaian dan mendorong perbaikan."
+    },
+    {
+      "id": "skb-administrasi-0026",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 2,
+      "stem": "Laporan kinerja instansi pemerintah disusun untuk...",
+      "options": [
+        "pertanggungjawaban pelaksanaan program dan anggaran",
+        "promosi pegawai",
+        "penghapusan arsip",
+        "pembuatan undang-undang"
+      ],
+      "answer": 0,
+      "explanation": "Laporan kinerja mempertanggungjawabkan pelaksanaan program dan anggaran."
+    },
+    {
+      "id": "skb-administrasi-0027",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Disiplin ASN yang melanggar peraturan dapat dikenai...",
+      "options": [
+        "penghargaan",
+        "kenaikan pangkat",
+        "cuti tambahan",
+        "sanksi disiplin sesuai tingkat pelanggaran"
+      ],
+      "answer": 3,
+      "explanation": "Pelanggaran disiplin ASN dikenai sanksi sesuai tingkat pelanggaran."
+    },
+    {
+      "id": "skb-administrasi-0028",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Mutasi ASN harus didasarkan pada...",
+      "options": [
+        "hubungan keluarga",
+        "senioritas tanpa evaluasi",
+        "kebutuhan organisasi dan kompetensi pegawai",
+        "keinginan pribadi"
+      ],
+      "answer": 2,
+      "explanation": "Mutasi ASN didasarkan pada kebutuhan organisasi dan kompetensi pegawai."
+    },
+    {
+      "id": "skb-administrasi-0029",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 2,
+      "stem": "Reengineering proses bisnis dalam pemerintahan bertujuan...",
+      "options": [
+        "menghapus teknologi",
+        "merancang ulang proses untuk meningkatkan kinerja",
+        "menambah birokrasi",
+        "memperlambat layanan"
+      ],
+      "answer": 1,
+      "explanation": "Business process reengineering merancang ulang proses untuk efisiensi dan efektivitas."
+    },
+    {
+      "id": "skb-administrasi-0030",
+      "topic": "Organisasi & Tata Laksana",
+      "difficulty": 2,
+      "stem": "Span of control yang terlalu lebar dapat menyebabkan...",
+      "options": [
+        "pengawasan kurang efektif",
+        "efisiensi maksimal",
+        "komunikasi cepat",
+        "biaya rendah"
+      ],
+      "answer": 0,
+      "explanation": "Span of control terlalu lebar menyulitkan pengawasan efektif."
+    },
+    {
+      "id": "skb-administrasi-0031",
+      "topic": "Pelayanan Publik",
+      "difficulty": 3,
+      "stem": "Transparansi pelayanan publik memungkinkan masyarakat...",
+      "options": [
+        "menyembunyikan informasi",
+        "membayar di luar ketentuan",
+        "melewati prosedur",
+        "mengetahui standar, biaya, dan prosedur layanan"
+      ],
+      "answer": 3,
+      "explanation": "Transparansi memberi masyarakat akses informasi standar, biaya, dan prosedur."
+    },
+    {
+      "id": "skb-administrasi-0032",
+      "topic": "Pelayanan Publik",
+      "difficulty": 3,
+      "stem": "Inovasi pelayanan publik bertujuan...",
+      "options": [
+        "mempersulit akses",
+        "mengurangi partisipasi",
+        "meningkatkan kualitas dan kecepatan layanan",
+        "menambah biaya"
+      ],
+      "answer": 2,
+      "explanation": "Inovasi pelayanan meningkatkan kualitas, kecepatan, dan akses layanan."
+    },
+    {
+      "id": "skb-administrasi-0033",
+      "topic": "Kearsipan",
+      "difficulty": 3,
+      "stem": "Arsip statis adalah arsip yang...",
+      "options": [
+        "tidak bernilai",
+        "tidak digunakan lagi secara rutin tetapi memiliki nilai guna kesejarahan",
+        "digunakan setiap hari",
+        "bersifat sementara"
+      ],
+      "answer": 1,
+      "explanation": "Arsip statis memiliki nilai kesejarahan dan disimpan permanen."
+    },
+    {
+      "id": "skb-administrasi-0034",
+      "topic": "Kearsipan",
+      "difficulty": 3,
+      "stem": "Pengelolaan arsip elektronik menuntut...",
+      "options": [
+        "keamanan, autentikasi, dan preservasi digital",
+        "penghapusan metadata",
+        "akses tanpa kontrol",
+        "penyimpanan fisik saja"
+      ],
+      "answer": 0,
+      "explanation": "Arsip elektronik memerlukan keamanan, autentikasi, dan preservasi digital."
+    },
+    {
+      "id": "skb-administrasi-0035",
+      "topic": "Administrasi Umum",
+      "difficulty": 3,
+      "stem": "Efisiensi administrasi perkantoran dapat dicapai melalui...",
+      "options": [
+        "penambahan formulir",
+        "duplikasi tugas",
+        "birokrasi berbelit",
+        "digitalisasi dan standarisasi prosedur"
+      ],
+      "answer": 3,
+      "explanation": "Digitalisasi dan standarisasi meningkatkan efisiensi administrasi perkantoran."
+    },
+    {
+      "id": "skb-administrasi-0036",
+      "topic": "e-Government",
+      "difficulty": 3,
+      "stem": "Keterbukaan data pemerintah (open data) bertujuan...",
+      "options": [
+        "membatasi akses",
+        "menambah biaya",
+        "meningkatkan transparansi dan inovasi publik",
+        "menyembunyikan informasi"
+      ],
+      "answer": 2,
+      "explanation": "Open data meningkatkan transparansi dan mendorong inovasi publik."
+    },
+    {
+      "id": "skb-administrasi-0037",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 3,
+      "stem": "Pengukuran kinerja yang baik harus...",
+      "options": [
+        "tanpa target",
+        "spesifik, terukur, dapat dicapai, relevan, dan tepat waktu",
+        "samar dan tidak terukur",
+        "tidak terkait tujuan"
+      ],
+      "answer": 1,
+      "explanation": "Pengukuran kinerja yang baik mengikuti kriteria SMART."
+    },
+    {
+      "id": "skb-administrasi-0038",
+      "topic": "Akuntabilitas Kinerja",
+      "difficulty": 3,
+      "stem": "Tindak lanjut hasil evaluasi kinerja bertujuan...",
+      "options": [
+        "memperbaiki kinerja dan meningkatkan akuntabilitas",
+        "mengabaikan temuan",
+        "menghapus program",
+        "menutup instansi"
+      ],
+      "answer": 0,
+      "explanation": "Tindak lanjut evaluasi memperbaiki kinerja dan meningkatkan akuntabilitas."
+    },
+    {
+      "id": "skb-administrasi-0039",
+      "topic": "Manajemen ASN",
+      "difficulty": 3,
+      "stem": "Pengembangan karier ASN mencakup...",
+      "options": [
+        "pengurangan hak",
+        "penghapusan jabatan",
+        "penundaan gaji",
+        "promosi, mutasi, dan pengembangan kompetensi"
+      ],
+      "answer": 3,
+      "explanation": "Pengembangan karier ASN meliputi promosi, mutasi, dan pengembangan kompetensi."
+    },
+    {
+      "id": "skb-administrasi-0040",
+      "topic": "Pelayanan Publik",
+      "difficulty": 3,
+      "stem": "Kualitas pelayanan publik diukur dari...",
+      "options": [
+        "anggaran terbesar",
+        "bangunan termegah",
+        "kepuasan pengguna dan kesesuaian standar",
+        "jumlah pegawai"
+      ],
+      "answer": 2,
+      "explanation": "Kualitas pelayanan diukur dari kepuasan pengguna dan kesesuaian standar."
+    }
+  ]
+}

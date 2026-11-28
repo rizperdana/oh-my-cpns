@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "keuangan",
+  "label": "Keuangan",
+  "questions": [
+    {
+      "id": "skb-keuangan-0001",
+      "topic": "Akuntansi",
+      "difficulty": 1,
+      "stem": "Persamaan dasar akuntansi adalah...",
+      "options": [
+        "Liabilitas = Aset + Ekuitas",
+        "Ekuitas = Aset + Liabilitas",
+        "Aset = Liabilitas + Ekuitas",
+        "Aset = Pendapatan - Beban"
+      ],
+      "answer": 2,
+      "explanation": "Persamaan dasar akuntansi menyatakan bahwa aset sama dengan liabilitas ditambah ekuitas."
+    },
+    {
+      "id": "skb-keuangan-0002",
+      "topic": "Akuntansi",
+      "difficulty": 1,
+      "stem": "Jurnal yang mencatat transaksi berdasarkan urutan waktu terjadinya disebut...",
+      "options": [
+        "laporan laba rugi",
+        "jurnal umum",
+        "buku besar",
+        "neraca saldo"
+      ],
+      "answer": 1,
+      "explanation": "Jurnal umum mencatat transaksi secara kronologis sebelum diposting ke buku besar."
+    },
+    {
+      "id": "skb-keuangan-0003",
+      "topic": "Akuntansi",
+      "difficulty": 1,
+      "stem": "Laporan keuangan yang menunjukkan posisi keuangan entitas pada tanggal tertentu adalah...",
+      "options": [
+        "neraca",
+        "laporan laba rugi",
+        "laporan arus kas",
+        "laporan perubahan ekuitas"
+      ],
+      "answer": 0,
+      "explanation": "Neraca menyajikan aset, liabilitas, dan ekuitas pada tanggal tertentu."
+    },
+    {
+      "id": "skb-keuangan-0004",
+      "topic": "Akuntansi",
+      "difficulty": 1,
+      "stem": "Prinsip akrual dalam akuntansi berarti pendapatan dan beban diakui...",
+      "options": [
+        "hanya saat kas diterima",
+        "hanya saat kas dibayar",
+        "saat laporan disusun",
+        "saat terjadinya, bukan saat kas diterima atau dibayar"
+      ],
+      "answer": 3,
+      "explanation": "Basis akrual mengakui pendapatan/beban ketika terjadi, bukan ketika kas berpindah."
+    },
+    {
+      "id": "skb-keuangan-0005",
+      "topic": "Audit",
+      "difficulty": 1,
+      "stem": "Tujuan utama audit laporan keuangan adalah memberikan...",
+      "options": [
+        "penilaian kinerja manajemen",
+        "penentuan pajak",
+        "keyakinan memadai bahwa laporan bebas dari salah saji material",
+        "jaminan absolut kebenaran laporan"
+      ],
+      "answer": 2,
+      "explanation": "Audit memberikan keyakinan memadai, bukan jaminan absolut, atas kewajaran laporan keuangan."
+    },
+    {
+      "id": "skb-keuangan-0006",
+      "topic": "Audit",
+      "difficulty": 1,
+      "stem": "Bukti audit yang diperoleh langsung dari pihak ketiga dianggap lebih andal daripada...",
+      "options": [
+        "bukti perkiraan",
+        "bukti dari internal auditan",
+        "bukti yang dibuat auditan sendiri",
+        "bukti lisan"
+      ],
+      "answer": 1,
+      "explanation": "Bukti eksternal lebih andal karena berasal dari pihak independen."
+    },
+    {
+      "id": "skb-keuangan-0007",
+      "topic": "Perpajakan",
+      "difficulty": 1,
+      "stem": "PPh 21 dipotong atas penghasilan yang dibayarkan kepada...",
+      "options": [
+        "orang pribadi dalam negeri",
+        "badan usaha",
+        "subjek pajak luar negeri",
+        "instansi pemerintah"
+      ],
+      "answer": 0,
+      "explanation": "PPh 21 mengatur pemotongan pajak atas penghasilan orang pribadi dalam negeri."
+    },
+    {
+      "id": "skb-keuangan-0008",
+      "topic": "Perpajakan",
+      "difficulty": 1,
+      "stem": "PPN dikenakan atas...",
+      "options": [
+        "penghasilan dari gaji",
+        "dividen",
+        "bunga deposito",
+        "penyerahan barang dan jasa kena pajak di dalam daerah pabean"
+      ],
+      "answer": 3,
+      "explanation": "PPN merupakan pajak konsumsi atas penyerahan BKP/JKP di dalam daerah pabean."
+    },
+    {
+      "id": "skb-keuangan-0009",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 2,
+      "stem": "Undang-Undang Nomor 17 Tahun 2003 mengatur...",
+      "options": [
+        "pengadaan barang/jasa",
+        "akuntansi sektor publik",
+        "keuangan negara",
+        "perpajakan"
+      ],
+      "answer": 2,
+      "explanation": "UU 17/2003 menjadi dasar pengelolaan keuangan negara di Indonesia."
+    },
+    {
+      "id": "skb-keuangan-0010",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 2,
+      "stem": "Dokumen anggaran tahunan negara yang disetujui DPR disebut...",
+      "options": [
+        "DIPA",
+        "APBN",
+        "LPJ",
+        "RKAKL"
+      ],
+      "answer": 1,
+      "explanation": "APBN adalah rencana keuangan tahunan negara yang disahkan DPR."
+    },
+    {
+      "id": "skb-keuangan-0011",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 2,
+      "stem": "Prinsip pengadaan barang/jasa yang menuntut persaingan sehat dan terbuka disebut...",
+      "options": [
+        "kompetitif",
+        "rahasia",
+        "diskriminatif",
+        "monopoli"
+      ],
+      "answer": 0,
+      "explanation": "Pengadaan harus kompetitif, transparan, dan adil agar diperoleh harga terbaik."
+    },
+    {
+      "id": "skb-keuangan-0012",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 2,
+      "stem": "Metode pengadaan yang dilakukan dengan membandingkan penawaran dari beberapa penyedia disebut...",
+      "options": [
+        "pengadaan langsung",
+        "penunjukan langsung",
+        "e-purchasing",
+        "tender/seleksi"
+      ],
+      "answer": 3,
+      "explanation": "Tender/seleksi dilakukan melalui evaluasi penawaran dari beberapa penyedia."
+    },
+    {
+      "id": "skb-keuangan-0013",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Saldo normal akun kas adalah...",
+      "options": [
+        "nol",
+        "tergantung transaksi",
+        "debit",
+        "kredit"
+      ],
+      "answer": 2,
+      "explanation": "Kas merupakan aset dengan saldo normal debit."
+    },
+    {
+      "id": "skb-keuangan-0014",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Penyesuaian akhir periode untuk beban yang sudah terjadi tetapi belum dibayar disebut...",
+      "options": [
+        "persediaan",
+        "akrual beban",
+        "pendapatan diterima di muka",
+        "penyusutan"
+      ],
+      "answer": 1,
+      "explanation": "Akrual beban mencatat beban yang terjadi meskipun kas belum dibayar."
+    },
+    {
+      "id": "skb-keuangan-0015",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Laporan arus kas menyajikan aktivitas...",
+      "options": [
+        "operasi, investasi, dan pendanaan",
+        "penjualan dan pembelian",
+        "aset dan liabilitas",
+        "pendapatan dan beban"
+      ],
+      "answer": 0,
+      "explanation": "Arus kas diklasifikasikan ke aktivitas operasi, investasi, dan pendanaan."
+    },
+    {
+      "id": "skb-keuangan-0016",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Standar Akuntansi Pemerintahan (SAP) akrual mensyaratkan pengakuan aset tetap...",
+      "options": [
+        "tanpa penyusutan",
+        "pada nilai historis saja",
+        "hanya saat dijual",
+        "dengan penyusutan sesuai masa manfaat"
+      ],
+      "answer": 3,
+      "explanation": "SAP akrual mengakui depresiasi aset tetap selama masa manfaat."
+    },
+    {
+      "id": "skb-keuangan-0017",
+      "topic": "Audit",
+      "difficulty": 2,
+      "stem": "Materialitas dalam audit ditentukan berdasarkan...",
+      "options": [
+        "selalu 10% dari aset",
+        "keinginan klien",
+        "pertimbangan profesional auditor atas besaran salah saji yang memengaruhi keputusan",
+        "angka tetap 5% dari laba"
+      ],
+      "answer": 2,
+      "explanation": "Materialitas ditentukan profesional berdasarkan konteks entitas dan pengguna laporan."
+    },
+    {
+      "id": "skb-keuangan-0018",
+      "topic": "Audit",
+      "difficulty": 2,
+      "stem": "Risiko audit yang terdiri dari risiko salah saji material dan risiko deteksi disebut...",
+      "options": [
+        "risiko pasar",
+        "risiko audit",
+        "risiko kecurangan",
+        "risiko likuiditas"
+      ],
+      "answer": 1,
+      "explanation": "Risiko audit mencakup risiko salah saji material dan risiko deteksi."
+    },
+    {
+      "id": "skb-keuangan-0019",
+      "topic": "Audit",
+      "difficulty": 2,
+      "stem": "Prosedur analitik dalam audit berguna untuk...",
+      "options": [
+        "mengidentifikasi fluktuasi tidak wajar dan area berisiko",
+        "mengganti konfirmasi eksternal",
+        "menghapus pengujian substantif",
+        "menetapkan opini"
+      ],
+      "answer": 0,
+      "explanation": "Prosedur analitik membantu auditor menemukan anomali dan area yang perlu pengujian lebih lanjut."
+    },
+    {
+      "id": "skb-keuangan-0020",
+      "topic": "Perpajakan",
+      "difficulty": 2,
+      "stem": "PPh 23 dipotong atas pembayaran kepada...",
+      "options": [
+        "karyawan tetap",
+        "konsumen akhir",
+        "eksportir",
+        "badan dan orang pribadi atas dividen, bunga, royalti, dan jasa tertentu"
+      ],
+      "answer": 3,
+      "explanation": "PPh 23 mengatur pemotongan pajak atas pembayaran dividen, bunga, royalti, dan jasa tertentu."
+    },
+    {
+      "id": "skb-keuangan-0021",
+      "topic": "Perpajakan",
+      "difficulty": 2,
+      "stem": "PPh badan dikenakan atas...",
+      "options": [
+        "aset perusahaan",
+        "modal disetor",
+        "penghasilan kena pajak badan",
+        "omzet bruto saja"
+      ],
+      "answer": 2,
+      "explanation": "PPh badan dihitung dari penghasilan kena pajak setelah dikurangi biaya yang dapat dibebankan."
+    },
+    {
+      "id": "skb-keuangan-0022",
+      "topic": "Perpajakan",
+      "difficulty": 2,
+      "stem": "NPWP wajib dimiliki oleh...",
+      "options": [
+        "hanya eksportir",
+        "wajib pajak orang pribadi dan badan yang memenuhi syarat",
+        "hanya pegawai negeri",
+        "hanya perusahaan besar"
+      ],
+      "answer": 1,
+      "explanation": "NPWP wajib bagi wajib pajak yang memenuhi kriteria sesuai ketentuan perpajakan."
+    },
+    {
+      "id": "skb-keuangan-0023",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 2,
+      "stem": "LPJ pemerintah pusat disampaikan kepada...",
+      "options": [
+        "DPR dan BPK",
+        "Presiden saja",
+        "MA",
+        "KPK"
+      ],
+      "answer": 0,
+      "explanation": "LPJ disampaikan ke DPR dan diaudit BPK sebagai pertanggungjawaban pelaksanaan APBN."
+    },
+    {
+      "id": "skb-keuangan-0024",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 2,
+      "stem": "BPK berwenang melakukan...",
+      "options": [
+        "penyusunan APBN",
+        "penetapan pajak",
+        "penunjukan pejabat",
+        "pemeriksaan pengelolaan dan tanggung jawab keuangan negara"
+      ],
+      "answer": 3,
+      "explanation": "BPK memeriksa pengelolaan dan tanggung jawab keuangan negara/daerah."
+    },
+    {
+      "id": "skb-keuangan-0025",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 2,
+      "stem": "Sistem perbendaharaan negara yang terintegrasi dan berbasis akrual dikenal sebagai...",
+      "options": [
+        "SAP",
+        "SIAK",
+        "SPAN",
+        "SIMAK"
+      ],
+      "answer": 2,
+      "explanation": "SPAN mengelola perbendaharaan negara secara terintegrasi dan berbasis akrual."
+    },
+    {
+      "id": "skb-keuangan-0026",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 2,
+      "stem": "Komitmen anggaran dalam pengadaan dicatat melalui...",
+      "options": [
+        "media sosial",
+        "DIPA/RKAKL sesuai anggaran",
+        "surat pribadi",
+        "notulen rapat"
+      ],
+      "answer": 1,
+      "explanation": "Pengadaan dilakukan berdasarkan DIPA/RKAKL yang telah disahkan."
+    },
+    {
+      "id": "skb-keuangan-0027",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 2,
+      "stem": "Penyedia yang terbukti melakukan kolusi dalam tender dapat dikenai...",
+      "options": [
+        "sanksi administratif dan daftar hitam",
+        "bonus",
+        "penghargaan",
+        "perpanjangan kontrak"
+      ],
+      "answer": 0,
+      "explanation": "Pelanggaran etika pengadaan dapat mengakibatkan daftar hitam dan sanksi administratif."
+    },
+    {
+      "id": "skb-keuangan-0028",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Rekonsiliasi bank bertujuan untuk...",
+      "options": [
+        "menghapus piutang",
+        "menambah utang",
+        "mengubah modal",
+        "menyesuaikan saldo kas menurut buku dengan saldo menurut bank"
+      ],
+      "answer": 3,
+      "explanation": "Rekonsiliasi bank mengidentifikasi perbedaan antara catatan perusahaan dan bank."
+    },
+    {
+      "id": "skb-keuangan-0029",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Metode penilaian persediaan yang mengasumsikan barang terakhir masuk dijual lebih dahulu disebut...",
+      "options": [
+        "rata-rata tertimbang",
+        "metode standar",
+        "LIFO",
+        "FIFO"
+      ],
+      "answer": 2,
+      "explanation": "LIFO (last in, first out) menjual persediaan terakhir masuk lebih dahulu."
+    },
+    {
+      "id": "skb-keuangan-0030",
+      "topic": "Akuntansi",
+      "difficulty": 2,
+      "stem": "Penyusutan aset tetap metode garis lurus menghasilkan...",
+      "options": [
+        "beban nol",
+        "beban penyusutan sama setiap periode",
+        "beban menurun",
+        "beban meningkat"
+      ],
+      "answer": 1,
+      "explanation": "Metode garis lurus membagi biaya perolehan dikurangi nilai residu secara merata."
+    },
+    {
+      "id": "skb-keuangan-0031",
+      "topic": "Audit",
+      "difficulty": 3,
+      "stem": "Independensi auditor dalam fakta dan penampilan diperlukan agar...",
+      "options": [
+        "opini audit dipercaya oleh pengguna laporan",
+        "auditor bebas dari peraturan",
+        "klien dapat memilih opini",
+        "audit lebih cepat"
+      ],
+      "answer": 0,
+      "explanation": "Independensi menjamin kredibilitas opini audit bagi pengguna laporan."
+    },
+    {
+      "id": "skb-keuangan-0032",
+      "topic": "Audit",
+      "difficulty": 3,
+      "stem": "Dokumentasi audit harus cukup dan tepat untuk...",
+      "options": [
+        "menggantikan bukti",
+        "menyembunyikan temuan",
+        "mengurangi biaya",
+        "memungkinkan auditor berpengalaman lain memahami prosedur dan kesimpulan"
+      ],
+      "answer": 3,
+      "explanation": "Dokumentasi audit memungkinkan peninjauan kembali prosedur dan kesimpulan auditor."
+    },
+    {
+      "id": "skb-keuangan-0033",
+      "topic": "Perpajakan",
+      "difficulty": 3,
+      "stem": "Kredit pajak PPN (PM) dapat dikreditkan terhadap...",
+      "options": [
+        "PPh 21",
+        "biaya operasional",
+        "PPN yang terutang atas penyerahan (PK)",
+        "PPh badan"
+      ],
+      "answer": 2,
+      "explanation": "Pajak masukan dikreditkan terhadap pajak keluaran untuk menghitung PPN terutang."
+    },
+    {
+      "id": "skb-keuangan-0034",
+      "topic": "Perpajakan",
+      "difficulty": 3,
+      "stem": "SPT tahunan badan harus dilaporkan paling lambat...",
+      "options": [
+        "1 bulan",
+        "4 bulan setelah tahun pajak berakhir",
+        "3 bulan",
+        "6 bulan"
+      ],
+      "answer": 1,
+      "explanation": "SPT tahunan badan dilaporkan paling lambat 4 bulan setelah tahun pajak berakhir."
+    },
+    {
+      "id": "skb-keuangan-0035",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 3,
+      "stem": "Prinsip transparansi pengelolaan keuangan negara menuntut...",
+      "options": [
+        "informasi keuangan dapat diakses publik sesuai ketentuan",
+        "kerahasiaan total",
+        "pembatasan laporan",
+        "penghapusan audit"
+      ],
+      "answer": 0,
+      "explanation": "Transparansi memastikan informasi keuangan negara tersedia dan dapat diakses publik."
+    },
+    {
+      "id": "skb-keuangan-0036",
+      "topic": "Pengelolaan Keuangan Negara",
+      "difficulty": 3,
+      "stem": "Nilai uang dalam APBN yang belum terserap sampai akhir tahun...",
+      "options": [
+        "otomatis menjadi surplus",
+        "diberikan ke daerah",
+        "dihapus tanpa prosedur",
+        "dapat dibawa ke tahun berikutnya sesuai ketentuan atau hangus"
+      ],
+      "answer": 3,
+      "explanation": "Sisa anggaran tahun berjalan dapat dibawa ke tahun berikutnya sesuai ketentuan atau hangus."
+    },
+    {
+      "id": "skb-keuangan-0037",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 3,
+      "stem": "E-purchasing dalam pengadaan dilakukan melalui...",
+      "options": [
+        "penunjukan langsung",
+        "surat menyurat",
+        "katalog elektronik",
+        "negosiasi tertutup"
+      ],
+      "answer": 2,
+      "explanation": "E-purchasing memanfaatkan katalog elektronik untuk pembelian barang/jasa standar."
+    },
+    {
+      "id": "skb-keuangan-0038",
+      "topic": "Pengadaan Barang/Jasa",
+      "difficulty": 3,
+      "stem": "Pejabat pembuat komitmen (PPK) bertanggung jawab atas...",
+      "options": [
+        "pengangkatan hakim",
+        "pelaksanaan pengadaan dan pertanggungjawaban anggaran",
+        "pembuatan undang-undang",
+        "penetapan pajak"
+      ],
+      "answer": 1,
+      "explanation": "PPK bertanggung jawab atas pelaksanaan pengadaan dan pertanggungjawaban anggaran."
+    },
+    {
+      "id": "skb-keuangan-0039",
+      "topic": "Akuntansi",
+      "difficulty": 3,
+      "stem": "Akrual pendapatan yang sudah diterima kas tetapi belum diakui sebagai pendapatan disebut...",
+      "options": [
+        "pendapatan diterima di muka",
+        "piutang",
+        "utang",
+        "modal"
+      ],
+      "answer": 0,
+      "explanation": "Pendapatan diterima di muka adalah kewajiban sampai jasa/ barang diserahkan."
+    },
+    {
+      "id": "skb-keuangan-0040",
+      "topic": "Audit",
+      "difficulty": 3,
+      "stem": "Opini audit wajar tanpa pengecualian (WTP) menunjukkan...",
+      "options": [
+        "laporan keuangan salah saji material",
+        "auditor menolak opini",
+        "laporan tidak lengkap",
+        "laporan keuangan disajikan secara wajar"
+      ],
+      "answer": 3,
+      "explanation": "WTP berarti laporan keuangan disajikan secara wajar dalam semua hal material."
+    }
+  ]
+}

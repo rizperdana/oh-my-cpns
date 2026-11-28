@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "pertanian",
+  "label": "Pertanian",
+  "questions": [
+    {
+      "id": "skb-pertanian-0001",
+      "topic": "Budidaya Pangan",
+      "difficulty": 1,
+      "stem": "Tanaman pangan utama yang dibudidayakan di lahan sawah irigasi adalah...",
+      "options": [
+        "Padi",
+        "Tebu",
+        "Kelapa sawit",
+        "Karet"
+      ],
+      "answer": 0,
+      "explanation": "Padi merupakan tanaman pangan pokok yang dominan di lahan sawah irigasi."
+    },
+    {
+      "id": "skb-pertanian-0002",
+      "topic": "PHT",
+      "difficulty": 1,
+      "stem": "Prinsip utama Pengendalian Hama Terpadu adalah...",
+      "options": [
+        "Menyemprot pestisida setiap minggu",
+        "Mengutamakan pengendalian alami dan ambang ekonomi, pestisida pilihan terakhir",
+        "Membasmi seluruh serangga",
+        "Menanam satu varietas terus-menerus"
+      ],
+      "answer": 1,
+      "explanation": "PHT memadukan teknik pengendalian dan hanya memakai pestisida bila ambang ekonomi terlampaui."
+    },
+    {
+      "id": "skb-pertanian-0003",
+      "topic": "Pupuk",
+      "difficulty": 1,
+      "stem": "Pupuk urea merupakan sumber utama unsur...",
+      "options": [
+        "Fosfor",
+        "Kalium",
+        "Nitrogen",
+        "Kalsium"
+      ],
+      "answer": 2,
+      "explanation": "Urea mengandung nitrogen tinggi dan mudah larut untuk kebutuhan vegetatif."
+    },
+    {
+      "id": "skb-pertanian-0004",
+      "topic": "Pupuk",
+      "difficulty": 1,
+      "stem": "Pupuk KCl terutama menyediakan unsur...",
+      "options": [
+        "Nitrogen",
+        "Fosfor",
+        "Magnesium",
+        "Kalium"
+      ],
+      "answer": 3,
+      "explanation": "KCl adalah sumber kalium yang umum untuk memperkuat tanaman dan mutu hasil."
+    },
+    {
+      "id": "skb-pertanian-0005",
+      "topic": "Pascapanen",
+      "difficulty": 1,
+      "stem": "Kadar air gabah yang aman untuk penyimpanan jangka panjang sekitar...",
+      "options": [
+        "13-14%",
+        "25-30%",
+        "5-6%",
+        "20-22%"
+      ],
+      "answer": 0,
+      "explanation": "Kadar air sekitar 13-14% menekan pertumbuhan jamur dan serangga gudang."
+    },
+    {
+      "id": "skb-pertanian-0006",
+      "topic": "Penyuluhan",
+      "difficulty": 1,
+      "stem": "Tujuan utama penyuluhan pertanian adalah...",
+      "options": [
+        "Menjual saprotan kepada petani",
+        "Meningkatkan kapasitas petani melalui pembelajaran dan adopsi inovasi",
+        "Mengatur harga gabah",
+        "Melakukan ekspor hasil tani"
+      ],
+      "answer": 1,
+      "explanation": "Penyuluhan memfasilitasi belajar dan perubahan perilaku petani menuju usahatani lebih baik."
+    },
+    {
+      "id": "skb-pertanian-0007",
+      "topic": "Agribisnis",
+      "difficulty": 1,
+      "stem": "Konsep agribisnis mencakup...",
+      "options": [
+        "Hanya kegiatan bercocok tanam",
+        "Hanya perdagangan komoditas",
+        "Seluruh subsistem dari penyediaan input hingga pemasaran hasil",
+        "Hanya penyuluhan"
+      ],
+      "answer": 2,
+      "explanation": "Agribisnis mencakup hulu (input), on-farm, hilir (pengolahan), dan jasa penunjang."
+    },
+    {
+      "id": "skb-pertanian-0008",
+      "topic": "Karantina",
+      "difficulty": 1,
+      "stem": "Tujuan karantina tumbuhan adalah...",
+      "options": [
+        "Meningkatkan harga komoditas",
+        "Mengatur tata niaga pupuk",
+        "Menyediakan benih gratis",
+        "Mencegah masuk dan tersebarnya hama/penyakit tanaman karantina"
+      ],
+      "answer": 3,
+      "explanation": "Karantina melindungi kelestarian sumber daya tanaman dari OPTK."
+    },
+    {
+      "id": "skb-pertanian-0009",
+      "topic": "Budidaya Pangan",
+      "difficulty": 2,
+      "stem": "Benih padi yang baik untuk persemaian adalah...",
+      "options": [
+        "Bernas, daya tumbuh tinggi, dan bebas hama penyakit",
+        "Ringan dan mengapung di air",
+        "Berwarna kehitaman dan berjamur",
+        "Bercampur gabah hampa"
+      ],
+      "answer": 0,
+      "explanation": "Benih bernas dan sehat menghasilkan bibit vigor yang tumbuh seragam."
+    },
+    {
+      "id": "skb-pertanian-0010",
+      "topic": "Budidaya Pangan",
+      "difficulty": 2,
+      "stem": "Pengaturan jarak tanam padi berpengaruh terhadap...",
+      "options": [
+        "Kadar air tanah saja",
+        "Populasi tanaman dan efisiensi pemanfaatan cahaya serta hara",
+        "Warna gabah",
+        "Jenis tanah"
+      ],
+      "answer": 1,
+      "explanation": "Jarak tanam menentukan populasi dan kompetisi antar tanaman."
+    },
+    {
+      "id": "skb-pertanian-0011",
+      "topic": "Kesuburan Tanah",
+      "difficulty": 2,
+      "stem": "Pemupukan berimbang berarti...",
+      "options": [
+        "Memberi pupuk sebanyak mungkin",
+        "Hanya memakai pupuk organik",
+        "Pemberian hara sesuai kebutuhan tanaman dan ketersediaan hara tanah",
+        "Memberi satu jenis pupuk sepanjang musim"
+      ],
+      "answer": 2,
+      "explanation": "Dosis disesuaikan hasil uji tanah dan kebutuhan tanaman agar efisien."
+    },
+    {
+      "id": "skb-pertanian-0012",
+      "topic": "Pupuk",
+      "difficulty": 2,
+      "stem": "Pemberian urea pada tanah tergenang sebaiknya dibenamkan untuk...",
+      "options": [
+        "Meningkatkan kadar air",
+        "Membunuh gulma",
+        "Mempercepat panen",
+        "Mengurangi kehilangan nitrogen melalui volatilisasi"
+      ],
+      "answer": 3,
+      "explanation": "Pembenaman mengurangi penguapan amonia dan meningkatkan efisiensi nitrogen."
+    },
+    {
+      "id": "skb-pertanian-0013",
+      "topic": "Kesuburan Tanah",
+      "difficulty": 2,
+      "stem": "Gejala kekurangan nitrogen pada tanaman umumnya...",
+      "options": [
+        "Daun tua menguning dan pertumbuhan terhambat",
+        "Daun muda hijau tua",
+        "Bercak ungu pada daun",
+        "Akar membusuk"
+      ],
+      "answer": 0,
+      "explanation": "Nitrogen bersifat mobil; tanaman memindahkannya dari daun tua ke daun muda."
+    },
+    {
+      "id": "skb-pertanian-0014",
+      "topic": "Hama Penyakit",
+      "difficulty": 2,
+      "stem": "Wereng batang coklat menyerang padi dengan cara...",
+      "options": [
+        "Menggerek buah",
+        "Menghisap cairan batang dan dapat menularkan virus",
+        "Memakan daun dari tepi",
+        "Menyerang akar dalam tanah"
+      ],
+      "answer": 1,
+      "explanation": "Wereng menghisap cairan dan menjadi vektor penyakit seperti tungro."
+    },
+    {
+      "id": "skb-pertanian-0015",
+      "topic": "Hama Penyakit",
+      "difficulty": 2,
+      "stem": "Penyakit blas pada padi disebabkan oleh...",
+      "options": [
+        "Bakteri Xanthomonas",
+        "Virus tungro",
+        "Cendawan Pyricularia oryzae",
+        "Nematoda"
+      ],
+      "answer": 2,
+      "explanation": "Blas menimbulkan bercak belah ketupat pada daun dan dapat mengurangi hasil."
+    },
+    {
+      "id": "skb-pertanian-0016",
+      "topic": "Hama Penyakit",
+      "difficulty": 2,
+      "stem": "Penyakit tungro ditularkan oleh...",
+      "options": [
+        "Kumbang tanah",
+        "Lalat buah",
+        "Ulat grayak",
+        "Wereng hijau"
+      ],
+      "answer": 3,
+      "explanation": "Wereng hijau adalah vektor utama virus tungro pada padi."
+    },
+    {
+      "id": "skb-pertanian-0017",
+      "topic": "PHT",
+      "difficulty": 2,
+      "stem": "Pengendalian gulma secara terpadu mencakup...",
+      "options": [
+        "Mekanis, kultur teknis, biologis, dan kimiawi secara bijak",
+        "Hanya herbisida dosis tinggi",
+        "Hanya penyiangan manual",
+        "Pembakaran lahan"
+      ],
+      "answer": 0,
+      "explanation": "Kombinasi metode menekan gulma tanpa ketergantungan herbisida."
+    },
+    {
+      "id": "skb-pertanian-0018",
+      "topic": "PHT",
+      "difficulty": 2,
+      "stem": "Penggunaan insektisida bahan aktif sama terus-menerus berisiko...",
+      "options": [
+        "Meningkatkan populasi predator",
+        "Menimbulkan resistensi hama",
+        "Menurunkan hasil panen karena hara",
+        "Memperbaiki struktur tanah"
+      ],
+      "answer": 1,
+      "explanation": "Tekanan seleksi terus-menerus membuat populasi hama menjadi resisten."
+    },
+    {
+      "id": "skb-pertanian-0019",
+      "topic": "Hortikultura",
+      "difficulty": 2,
+      "stem": "Sayuran daun seperti sawi umumnya dipanen pada bagian...",
+      "options": [
+        "Umbi akar",
+        "Biji kering",
+        "Daun dan batang muda",
+        "Kulit buah"
+      ],
+      "answer": 2,
+      "explanation": "Sawi dikonsumsi bagian daun dan tangkai muda pada fase vegetatif."
+    },
+    {
+      "id": "skb-pertanian-0020",
+      "topic": "Hortikultura",
+      "difficulty": 2,
+      "stem": "Sambung (grafting) pada tanaman buah bertujuan antara lain...",
+      "options": [
+        "Mempercepat berbunga dengan bahan kimia",
+        "Menghindari pemupukan",
+        "Mengubah jenis tanah",
+        "Menggabungkan sifat unggul batang atas dan perakaran bawah"
+      ],
+      "answer": 3,
+      "explanation": "Batang bawah memberi perakaran kuat; batang atas membawa sifat buah unggul."
+    },
+    {
+      "id": "skb-pertanian-0021",
+      "topic": "Pascapanen",
+      "difficulty": 2,
+      "stem": "Curing pada umbi bawang bertujuan...",
+      "options": [
+        "Mempercepat penyembuhan luka dan mengurangi susut simpan",
+        "Meningkatkan kadar air",
+        "Merangsang perkecambahan",
+        "Menurunkan mutu"
+      ],
+      "answer": 0,
+      "explanation": "Pengeringan terkendali mengeringkan kulit dan menutup luka umbi."
+    },
+    {
+      "id": "skb-pertanian-0022",
+      "topic": "Pascapanen",
+      "difficulty": 2,
+      "stem": "Penyimpanan suhu rendah pada hortikultura terutama berfungsi...",
+      "options": [
+        "Meningkatkan kadar gula",
+        "Menekan laju respirasi dan pembusukan",
+        "Mempercepat pematangan",
+        "Membunuh semua mikroba"
+      ],
+      "answer": 1,
+      "explanation": "Suhu rendah memperlambat metabolisme sehingga masa simpan lebih panjang."
+    },
+    {
+      "id": "skb-pertanian-0023",
+      "topic": "Benih",
+      "difficulty": 2,
+      "stem": "Label benih bersertifikat mencantumkan...",
+      "options": [
+        "Harga eceran dan nama toko",
+        "Berat bersih saja",
+        "Varietas, kelas benih, nomor lot, dan masa berlaku",
+        "Alamat konsumen"
+      ],
+      "answer": 2,
+      "explanation": "Label resmi menjamin identitas varietas dan mutu benih."
+    },
+    {
+      "id": "skb-pertanian-0024",
+      "topic": "Kesuburan Tanah",
+      "difficulty": 2,
+      "stem": "Pupuk organik bermanfaat terutama untuk...",
+      "options": [
+        "Menaikkan pH secara instan",
+        "Membunuh nematoda",
+        "Menggantikan semua hara",
+        "Memperbaiki struktur dan kesuburan biologis tanah"
+      ],
+      "answer": 3,
+      "explanation": "Bahan organik memperbaiki agregat, menahan air, dan menopang mikroba tanah."
+    },
+    {
+      "id": "skb-pertanian-0025",
+      "topic": "Kesuburan Tanah",
+      "difficulty": 2,
+      "stem": "Kemasaman tanah (pH) memengaruhi...",
+      "options": [
+        "Ketersediaan hara dan aktivitas mikroba",
+        "Warna daun saja",
+        "Harga jual",
+        "Umur panen"
+      ],
+      "answer": 0,
+      "explanation": "pH menentukan kelarutan hara; banyak hara optimal pada kisaran mendekati netral."
+    },
+    {
+      "id": "skb-pertanian-0026",
+      "topic": "Penyuluhan",
+      "difficulty": 2,
+      "stem": "Metode penyuluhan partisipatif menekankan...",
+      "options": [
+        "Ceramah satu arah",
+        "Keterlibatan petani dalam identifikasi masalah dan solusi",
+        "Pemberian instruksi tanpa diskusi",
+        "Penyebaran leaflet saja"
+      ],
+      "answer": 1,
+      "explanation": "Partisipasi membuat rekomendasi lebih relevan dan mudah diadopsi."
+    },
+    {
+      "id": "skb-pertanian-0027",
+      "topic": "Penyuluhan",
+      "difficulty": 2,
+      "stem": "Kelembagaan kelompok tani berfungsi antara lain sebagai...",
+      "options": [
+        "Pengganti penyuluh",
+        "Penentu harga nasional",
+        "Wadah belajar, kerjasama, dan akses input/pasar",
+        "Lembaga peminjaman uang ilegal"
+      ],
+      "answer": 2,
+      "explanation": "Kelompok tani memfasilitasi pembelajaran, gotong royong, dan akses layanan."
+    },
+    {
+      "id": "skb-pertanian-0028",
+      "topic": "Agribisnis",
+      "difficulty": 2,
+      "stem": "Peningkatan nilai tambah produk pertanian dilakukan melalui...",
+      "options": [
+        "Penjualan curah tanpa sortir",
+        "Penurunan harga",
+        "Pengurangan produksi",
+        "Pengolahan, pengemasan, dan sertifikasi mutu"
+      ],
+      "answer": 3,
+      "explanation": "Diversifikasi produk dan standar mutu menaikkan nilai jual komoditas."
+    },
+    {
+      "id": "skb-pertanian-0029",
+      "topic": "Karantina",
+      "difficulty": 2,
+      "stem": "Tindakan karantina terhadap komoditas terinfeksi OPTK dapat berupa...",
+      "options": [
+        "Penahanan, perlakuan, penolakan, atau pemusnahan",
+        "Langsung dilalulintaskan",
+        "Diberi subsidi",
+        "Dijual bebas"
+      ],
+      "answer": 0,
+      "explanation": "Tindakan dipilih berdasarkan tingkat risiko dan ketentuan karantina."
+    },
+    {
+      "id": "skb-pertanian-0030",
+      "topic": "LP2B",
+      "difficulty": 2,
+      "stem": "Perlindungan lahan pertanian pangan berkelanjutan bertujuan...",
+      "options": [
+        "Membuka lahan hutan baru",
+        "Mencegah alih fungsi lahan pangan produktif",
+        "Menaikkan pajak tanah",
+        "Memperluas permukiman"
+      ],
+      "answer": 1,
+      "explanation": "LP2B menjaga ketersediaan lahan pangan dan ketahanan pangan nasional."
+    },
+    {
+      "id": "skb-pertanian-0031",
+      "topic": "PHT",
+      "difficulty": 3,
+      "stem": "Ambang ekonomi dalam PHT adalah...",
+      "options": [
+        "Jumlah hama maksimum yang boleh ada",
+        "Harga pestisida di pasar",
+        "Tingkat populasi hama saat biaya pengendalian setara nilai kerugian yang dicegah",
+        "Batas residu pestisida"
+      ],
+      "answer": 2,
+      "explanation": "Pengendalian dilakukan bila populasi melampaui ambang agar secara ekonomi menguntungkan."
+    },
+    {
+      "id": "skb-pertanian-0032",
+      "topic": "Resistensi Varietas",
+      "difficulty": 3,
+      "stem": "Penanaman varietas tahan secara bergilir bertujuan...",
+      "options": [
+        "Menurunkan harga benih",
+        "Mengurangi kebutuhan air",
+        "Mempercepat panen",
+        "Menghindari pematahan resistensi oleh patogen"
+      ],
+      "answer": 3,
+      "explanation": "Patogen dapat beradaptasi; rotasi varietas memperpanjang umur efektivitas gen tahan."
+    },
+    {
+      "id": "skb-pertanian-0033",
+      "topic": "PHT",
+      "difficulty": 3,
+      "stem": "Herbisida selektif bekerja dengan...",
+      "options": [
+        "Mematikan gulma sasaran tanpa merusak tanaman pokok pada dosis tepat",
+        "Mematikan semua tumbuhan",
+        "Hanya membunuh serangga",
+        "Memupuk tanaman"
+      ],
+      "answer": 0,
+      "explanation": "Selektivitas berasal dari perbedaan fisiologi dan posisi tumbuh antara gulma dan tanaman."
+    },
+    {
+      "id": "skb-pertanian-0034",
+      "topic": "Kesuburan Tanah",
+      "difficulty": 3,
+      "stem": "Pupuk organik dengan nisbah C/N tinggi bila diberikan langsung dapat...",
+      "options": [
+        "Langsung menyediakan N berlebih",
+        "Mengimobilisasi nitrogen sementara",
+        "Menaikkan pH drastis",
+        "Membunuh mikroba tanah"
+      ],
+      "answer": 1,
+      "explanation": "Mikroba mengikat N tanah untuk mengurai bahan organik berkarbon tinggi."
+    },
+    {
+      "id": "skb-pertanian-0035",
+      "topic": "Pascapanen",
+      "difficulty": 3,
+      "stem": "Gabah berkadar air tinggi bila disimpan berisiko...",
+      "options": [
+        "Tetap awet",
+        "Kadar protein naik",
+        "Tumbuh jamur dan serangan serangga gudang",
+        "Tidak berbau"
+      ],
+      "answer": 2,
+      "explanation": "Kadar air tinggi memicu jamur, panas, dan serangga yang merusak mutu."
+    },
+    {
+      "id": "skb-pertanian-0036",
+      "topic": "Pascapanen",
+      "difficulty": 3,
+      "stem": "Perbaikan penanganan pascapanen terutama menurunkan...",
+      "options": [
+        "Biaya pupuk",
+        "Kebutuhan benih",
+        "Jumlah hama di lapang",
+        "Susut kuantitas dan mutu hasil"
+      ],
+      "answer": 3,
+      "explanation": "Panen dan perontokan yang tepat mengurangi butir hilang dan kerusakan mutu."
+    },
+    {
+      "id": "skb-pertanian-0037",
+      "topic": "Agribisnis",
+      "difficulty": 3,
+      "stem": "Pendapatan usahatani dihitung dari...",
+      "options": [
+        "Penerimaan dikurangi total biaya produksi",
+        "Penerimaan ditambah biaya",
+        "Produksi dikali harga input",
+        "Biaya tetap dibagi luas"
+      ],
+      "answer": 0,
+      "explanation": "Pendapatan bersih = total penerimaan - total biaya produksi."
+    },
+    {
+      "id": "skb-pertanian-0038",
+      "topic": "Agribisnis",
+      "difficulty": 3,
+      "stem": "Nilai B/C ratio lebih dari 1 menunjukkan...",
+      "options": [
+        "Usahatani rugi",
+        "Usahatani layak karena manfaat melebihi biaya",
+        "Tidak ada kesimpulan",
+        "Biaya melebihi manfaat"
+      ],
+      "answer": 1,
+      "explanation": "B/C > 1 berarti penerimaan manfaat lebih besar dari biaya yang dikeluarkan."
+    },
+    {
+      "id": "skb-pertanian-0039",
+      "topic": "Karantina",
+      "difficulty": 3,
+      "stem": "Analisis risiko OPTK diperlukan sebelum...",
+      "options": [
+        "Penetapan harga eceran",
+        "Pemberian pupuk",
+        "Pemasukan komoditas impor untuk menilai kemungkinan masuknya hama karantina",
+        "Penentuan pola tanam"
+      ],
+      "answer": 2,
+      "explanation": "Analisis risiko menjadi dasar keputusan izin pemasukan dan tindakan mitigasi."
+    },
+    {
+      "id": "skb-pertanian-0040",
+      "topic": "LP2B",
+      "difficulty": 3,
+      "stem": "Alih fungsi lahan sawah yang dilindungi memerlukan...",
+      "options": [
+        "Persetujuan pedagang",
+        "Cukup pemberitahuan lisan",
+        "Tidak ada prosedur",
+        "Izin/kajian sesuai ketentuan dan kompensasi lahan pengganti"
+      ],
+      "answer": 3,
+      "explanation": "Ketentuan LP2B mengatur syarat alih fungsi dan kewajiban penyediaan lahan pengganti."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+export type Mode = "skd" | "skb";
+
+export interface User {
+  id: number;
+  username: string;
+  displayName: string | null;
+  provider: string;
+  formationId: string | null;
+}
+
+export interface SkbGroup {
+  key: string;
+  label: string;
+  count?: number;
+}
+
+export interface Meta {
+  banks: { twk: number; tiu: number; tkp: number; skb: SkbGroup[]; total: number };
+  skbGroups: SkbGroup[];
+  user: User | null;
+}
+
+export interface Formation {
+  id: string;
+  agency: string;
+  agency_short: string | null;
+  title: string;
+  code: string | null;
+  education: string;
+  education_level: string | null;
+  unit: string | null;
+  location: string | null;
+  quota_umum: number;
+  quota_disabilitas: number;
+  quota_papua: number;
+  quota_cumlaude: number;
+  quota_total: number;
+  skb_group: string;
+  pdf: string | null;
+  page: number | null;
+  skbGroupLabel?: string;
+}
+
+export interface Facets {
+  agencies: { agency: string; n: number; quota: number }[];
+  levels: { level: string; n: number }[];
+  groups: { grp: string; n: number; label: string }[];
+  totals: { formations: number; quota: number };
+}
+
+export interface ClientQuestion {
+  id: string;
+  section: "TWK" | "TIU" | "TKP" | "SKB";
+  topic: string;
+  difficulty: number;
+  stem: string;
+  stem_svg: string | null;
+  option_type: string | null;
+  options: string[];
+}
+
+export interface CreatedAttempt {
+  id: string;
+  mode: Mode;
+  groupKey: string | null;
+  groupLabel: string | null;
+  formationId: string | null;
+  startedAt: string;
+  deadlineAt: string;
+  minutes: number;
+  remainingMs: number;
+  questions: ClientQuestion[];
+}
+
+export interface Flag {
+  code: string;
+  label: string;
+  severity: "info" | "warn" | "cheat";
+  detail?: string;
+}
+
+export interface SkdBreakdown {
+  kind: "skd";
+  total: number;
+  max: number;
+  sections: Record<
+    "TWK" | "TIU" | "TKP",
+    { correct: number; answered: number; total: number; points: number; max: number }
+  >;
+  threshold: { twk: number; tiu: number; tkp: number; total: number };
+  passed: { twk: boolean; tiu: boolean; tkp: boolean; total: boolean; all: boolean };
+}
+
+export interface SkbBreakdown {
+  kind: "skb";
+  total: number;
+  max: number;
+  correct: number;
+  answered: number;
+  questions: number;
+}
+
+export type Breakdown = SkdBreakdown | SkbBreakdown;
+
+export type Submission = "pending" | "rank" | "casual";
+
+export interface Result {
+  attemptId: string;
+  mode: Mode;
+  groupKey: string | null;
+  groupLabel: string | null;
+  total: number;
+  max: number;
+  breakdown: Breakdown;
+  detail?: { id: string; correct: boolean; points: number; chosen: number | null }[];
+  flags: Flag[];
+  severity: "cheat" | "warn" | "info" | "clean";
+  durationMs: number;
+  deadlineExceeded: boolean;
+  submission: Submission;
+  acceptedAsRank: boolean;
+  needsAccount: boolean;
+}
+
+export interface AttemptDetail {
+  id: string;
+  mode: Mode;
+  groupKey: string | null;
+  groupLabel: string | null;
+  formationId: string | null;
+  startedAt: string;
+  deadlineAt: string;
+  finishedAt: string | null;
+  score: number | null;
+  maxScore: number | null;
+  durationMs: number | null;
+  breakdown: Breakdown | null;
+  flags: Flag[];
+  flagged: number;
+  submission: Submission;
+  remainingMs: number;
+  minutes: number;
+  questions: ClientQuestion[];
+  answers: Record<string, { choice: number | null; ms?: number }> | null;
+}
+
+export interface AttemptSummary {
+  id: string;
+  mode: Mode;
+  groupKey: string | null;
+  groupLabel: string | null;
+  formationId: string | null;
+  startedAt: string;
+  finishedAt: string | null;
+  score: number | null;
+  maxScore: number | null;
+  durationMs: number | null;
+  flagged: number;
+  submission: Submission;
+  flags: Flag[];
+}
+
+export interface LeaderRow {
+  rank: number;
+  id: string;
+  mode: Mode;
+  group_key: string | null;
+  groupLabel: string | null;
+  score: number;
+  max_score: number;
+  duration_ms: number;
+  flagged: number;
+  finished_at: string;
+  username: string;
+  display_name: string | null;
+  agency: string | null;
+  title: string | null;
+}
+
+export interface FlowStage {
+  n: number;
+  key: string;
+  title: string;
+  window: string;
+  what: string;
+  tips: string[];
+  docs: string[];
+}
+
+export interface FlowData {
+  year: number;
+  source: string;
+  portal: string;
+  summary: string;
+  stages: FlowStage[];
+  rules: {
+    weights: { skd: number; skb: number };
+    thresholds: Record<string, Record<string, number>>;
+    skdFormat: { questions: number; minutes: number; twk: number; tiu: number; tkp: number };
+    rankingRule: string;
+    requirements: string[];
+  };
+  faq: { q: string; a: string }[];
+}

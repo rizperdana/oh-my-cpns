@@ -1,0 +1,160 @@
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { api } from "../lib/api";
+import { useAuth } from "../lib/auth";
+import type { Formation } from "../lib/types";
+
+export default function FormationDetail() {
+  const { id } = useParams();
+  const navigate = useNavigate();
+  const { user, setUser } = useAuth();
+  const [formation, setFormation] = useState<Formation | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    if (!id) return;
+    let alive = true;
+    api<{ formation: Formation }>(`/api/formations/${id}`)
+      .then((res) => alive && setFormation(res.formation))
+      .catch((err: Error) => alive && setError(err.message));
+    return () => {
+      alive = false;
+    };
+  }, [id]);
+
+  const markAsTarget = async () => {
+    if (!user || !formation) return;
+    setSaving(true);
+    try {
+      await api("/api/me/formation", {
+        method: "PUT",
+        body: JSON.stringify({ formationId: formation.id }),
+      });
+      setUser({ ...user, formationId: formation.id });
+    } catch (err) {
+      setError((err as Error).message);
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  if (error) return <p className="error">{error}</p>;
+  if (!formation) return <p className="muted">Memuat formasi…</p>;
+
+  const isTarget = user?.formationId === formation.id;
+
+  return (
+    <div className="stack-lg">
+      <nav className="crumbs small muted">
+        <Link to="/formasi" className="link">
+          Formasi
+        </Link>{" "}
+        / {formation.agency_short ?? formation.agency}
+      </nav>
+
+      <header className="page-head">
+        <div>
+          <span className="pill">{formation.agency_short ?? formation.agency}</span>
+          <h1>{formation.title}</h1>
+          <p className="muted">
+            {formation.code ? `Kode ${formation.code} · ` : ""}
+            {formation.education_level ?? "Jenjang tidak dicantumkan"}
+            {formation.unit ? ` · ${formation.unit}` : ""}
+          </p>
+        </div>
+        <div className="page-head-actions">
+          <button
+            type="button"
+            className="btn btn-primary"
+            onClick={() => navigate(`/latihan?mode=skb&formationId=${formation.id}`)}
+          >
+            Latihan SKB formasi ini
+          </button>
+          {user ? (
+            <button type="button" className="btn" onClick={markAsTarget} disabled={saving || isTarget}>
+              {isTarget ? "Sudah jadi formasi target" : saving ? "Menyimpan…" : "Jadikan formasi target"}
+            </button>
+          ) : (
+            <Link to="/masuk" className="btn btn-ghost">
+              Masuk untuk menyimpan
+            </Link>
+          )}
+        </div>
+      </header>
+
+      <section className="grid-2">
+        <article className="card">
+          <h2>Kuota</h2>
+          <dl className="kv">
+            <div>
+              <dt>Umum</dt>
+              <dd>{formation.quota_umum}</dd>
+            </div>
+            <div>
+              <dt>Disabilitas</dt>
+              <dd>{formation.quota_disabilitas}</dd>
+            </div>
+            <div>
+              <dt>Putra/putri Papua</dt>
+              <dd>{formation.quota_papua}</dd>
+            </div>
+            <div>
+              <dt>Cum laude</dt>
+              <dd>{formation.quota_cumlaude}</dd>
+            </div>
+            <div className="kv-total">
+              <dt>Total kebutuhan</dt>
+              <dd>{formation.quota_total}</dd>
+            </div>
+          </dl>
+        </article>
+
+        <article className="card">
+          <h2>Rincian</h2>
+          <dl className="kv">
+            <div>
+              <dt>Instansi</dt>
+              <dd>{formation.agency}</dd>
+            </div>
+            <div>
+              <dt>Kualifikasi pendidikan</dt>
+              <dd>{formation.education || "—"}</dd>
+            </div>
+            <div>
+              <dt>Unit penempatan</dt>
+              <dd>{formation.unit ?? "—"}</dd>
+            </div>
+            <div>
+              <dt>Lokasi</dt>
+              <dd>{formation.location ?? "—"}</dd>
+            </div>
+            <div>
+              <dt>Rumpun SKB</dt>
+              <dd>{formation.skbGroupLabel ?? formation.skb_group}</dd>
+            </div>
+            {formation.pdf ? (
+              <div>
+                <dt>Sumber</dt>
+                <dd className="small">
+                  {formation.pdf}
+                  {formation.page ? `, hal. ${formation.page}` : ""}
+                </dd>
+              </div>
+            ) : null}
+          </dl>
+        </article>
+      </section>
+
+      <section className="callout">
+        <h2>Sebelum melamar</h2>
+        <ul className="list">
+          <li>Cocokkan jurusan Anda dengan daftar kualifikasi pendidikan di pengumuman resmi instansi — bukan hanya nama jenjang.</li>
+          <li>Formasi cum laude mensyaratkan predikat pujian dan akreditasi program studi A/unggul.</li>
+          <li>Formasi khusus punya dokumen tambahan: surat keterangan dokter, video aktivitas, atau surat keterangan kepala daerah.</li>
+          <li>Latihan SKB di sini memakai rumpun <strong>{formation.skbGroupLabel ?? formation.skb_group}</strong>, bukan soal resmi instansi.</li>
+        </ul>
+      </section>
+    </div>
+  );
+}

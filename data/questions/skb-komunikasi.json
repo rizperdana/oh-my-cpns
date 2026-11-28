@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "komunikasi",
+  "label": "Komunikasi",
+  "questions": [
+    {
+      "id": "skb-komunikasi-0001",
+      "topic": "Komunikasi Publik",
+      "difficulty": 1,
+      "stem": "Komunikasi publik yang efektif harus...",
+      "options": [
+        "Jelas, ringkas, dan sesuai audiens",
+        "Panjang dan teknis",
+        "Penuh istilah asing",
+        "Tanpa pesan utama"
+      ],
+      "answer": 0,
+      "explanation": "Pesan disesuaikan dengan audiens agar mudah dipahami dan diingat."
+    },
+    {
+      "id": "skb-komunikasi-0002",
+      "topic": "Siaran Pers",
+      "difficulty": 1,
+      "stem": "Siaran pers sebaiknya memuat...",
+      "options": [
+        "Hanya opini",
+        "Judul, teras berita (5W1H), kutipan, dan informasi kontak",
+        "Daftar harga",
+        "Puisi"
+      ],
+      "answer": 1,
+      "explanation": "Struktur siaran pers memudahkan media mengolah informasi."
+    },
+    {
+      "id": "skb-komunikasi-0003",
+      "topic": "Media Relations",
+      "difficulty": 1,
+      "stem": "Tujuan media relations adalah...",
+      "options": [
+        "Mengendalikan isi berita",
+        "Menyensor media",
+        "Membangun hubungan saling menguntungkan dengan media",
+        "Menghindari wartawan"
+      ],
+      "answer": 2,
+      "explanation": "Hubungan baik memudahkan penyampaian informasi yang akurat."
+    },
+    {
+      "id": "skb-komunikasi-0004",
+      "topic": "Protokol",
+      "difficulty": 1,
+      "stem": "Fungsi protokol dalam acara resmi adalah...",
+      "options": [
+        "Mengatur anggaran",
+        "Menyusun pidato",
+        "Mendesain panggung",
+        "Mengatur tata urutan, tata tempat, dan tata upacara"
+      ],
+      "answer": 3,
+      "explanation": "Protokol menjamin kelancaran dan penghormatan sesuai tata krama resmi."
+    },
+    {
+      "id": "skb-komunikasi-0005",
+      "topic": "Literasi Digital",
+      "difficulty": 1,
+      "stem": "Ciri berita hoaks antara lain...",
+      "options": [
+        "Judul provokatif dan sumber tidak jelas",
+        "Sumber resmi",
+        "Data lengkap",
+        "Verifikasi berlapis"
+      ],
+      "answer": 0,
+      "explanation": "Hoaks sering memancing emosi dan mengabaikan verifikasi."
+    },
+    {
+      "id": "skb-komunikasi-0006",
+      "topic": "Literasi Digital",
+      "difficulty": 1,
+      "stem": "Literasi digital mencakup kemampuan...",
+      "options": [
+        "Menghafal konten",
+        "Mengakses, mengevaluasi, dan memproduksi informasi secara etis",
+        "Mengunduh tanpa batas",
+        "Menyebar tanpa cek"
+      ],
+      "answer": 1,
+      "explanation": "Literasi digital mencakup keterampilan teknis, kritis, dan etis."
+    },
+    {
+      "id": "skb-komunikasi-0007",
+      "topic": "UU Pers",
+      "difficulty": 1,
+      "stem": "Kemerdekaan pers di Indonesia dijamin oleh...",
+      "options": [
+        "UU Pajak",
+        "Perpres pengadaan",
+        "UUD 1945 dan UU Nomor 40 Tahun 1999 tentang Pers",
+        "Perda"
+      ],
+      "answer": 2,
+      "explanation": "Kemerdekaan pers dijamin konstitusi dan UU Pers."
+    },
+    {
+      "id": "skb-komunikasi-0008",
+      "topic": "KIP",
+      "difficulty": 1,
+      "stem": "Tujuan UU Keterbukaan Informasi Publik adalah...",
+      "options": [
+        "Menyembunyikan informasi",
+        "Membatasi pers",
+        "Mengatur pajak",
+        "Menjamin hak publik atas informasi dan mendorong transparansi"
+      ],
+      "answer": 3,
+      "explanation": "KIP mendorong tata kelola pemerintahan yang transparan dan akuntabel."
+    },
+    {
+      "id": "skb-komunikasi-0009",
+      "topic": "Komunikasi Krisis",
+      "difficulty": 2,
+      "stem": "Komunikasi krisis yang baik mengutamakan...",
+      "options": [
+        "Keterbukaan, kecepatan, dan empati",
+        "Diam menunggu",
+        "Menyalahkan pihak lain",
+        "Menghindari media"
+      ],
+      "answer": 0,
+      "explanation": "Respon cepat dan jujur menjaga kepercayaan publik."
+    },
+    {
+      "id": "skb-komunikasi-0010",
+      "topic": "Komunikasi Krisis",
+      "difficulty": 2,
+      "stem": "Holding statement dalam krisis berfungsi...",
+      "options": [
+        "Menutup kasus",
+        "Memberi pernyataan awal sementara sambil verifikasi",
+        "Mengakhiri krisis",
+        "Menyalahkan"
+      ],
+      "answer": 1,
+      "explanation": "Pernyataan awal menunjukkan organisasi merespons dan sedang mendalami."
+    },
+    {
+      "id": "skb-komunikasi-0011",
+      "topic": "Komunikasi Krisis",
+      "difficulty": 2,
+      "stem": "Juru bicara organisasi sebaiknya...",
+      "options": [
+        "Berbicara tanpa data",
+        "Menjawab di luar kewenangan",
+        "Terlatih, konsisten, dan memiliki kewenangan menyampaikan pesan",
+        "Menghindari pertanyaan"
+      ],
+      "answer": 2,
+      "explanation": "Satu suara resmi mencegah simpang siur informasi."
+    },
+    {
+      "id": "skb-komunikasi-0012",
+      "topic": "Komunikasi Publik",
+      "difficulty": 2,
+      "stem": "Pesan kunci komunikasi publik harus...",
+      "options": [
+        "Berbeda tiap media",
+        "Panjang dan teknis",
+        "Rahasia",
+        "Konsisten dan mudah diingat di seluruh kanal"
+      ],
+      "answer": 3,
+      "explanation": "Konsistensi pesan memperkuat pemahaman audiens."
+    },
+    {
+      "id": "skb-komunikasi-0013",
+      "topic": "Media Relations",
+      "difficulty": 2,
+      "stem": "Konferensi pers efektif membutuhkan...",
+      "options": [
+        "Pernyataan pembuka, data pendukung, dan sesi tanya jawab",
+        "Hanya foto",
+        "Hanya undangan",
+        "Tanpa batas waktu"
+      ],
+      "answer": 0,
+      "explanation": "Data dan sesi tanya jawab memenuhi kebutuhan media."
+    },
+    {
+      "id": "skb-komunikasi-0014",
+      "topic": "Media Relations",
+      "difficulty": 2,
+      "stem": "Embargo dalam pemberitaan adalah...",
+      "options": [
+        "Larangan selamanya",
+        "Kesepakatan menunda publikasi sampai waktu tertentu",
+        "Pengaturan biaya",
+        "Pembatasan jumlah wartawan"
+      ],
+      "answer": 1,
+      "explanation": "Embargo memungkinkan media menyiapkan berita tanpa mendahului pengumuman."
+    },
+    {
+      "id": "skb-komunikasi-0015",
+      "topic": "Media Relations",
+      "difficulty": 2,
+      "stem": "Pemantauan media membantu organisasi...",
+      "options": [
+        "Menghapus berita",
+        "Menekan media",
+        "Mengetahui opini publik dan mengevaluasi efektivitas komunikasi",
+        "Menambah konten"
+      ],
+      "answer": 2,
+      "explanation": "Media monitoring menjadi dasar evaluasi dan penyesuaian strategi."
+    },
+    {
+      "id": "skb-komunikasi-0016",
+      "topic": "Reputasi",
+      "difficulty": 2,
+      "stem": "Reputasi organisasi terutama dibangun oleh...",
+      "options": [
+        "Iklan berbayar saja",
+        "Jumlah pegawai",
+        "Lokasi kantor",
+        "Konsistensi tindakan dan komunikasi dengan pemangku kepentingan"
+      ],
+      "answer": 3,
+      "explanation": "Reputasi lahir dari konsistensi antara janji dan kinerja nyata."
+    },
+    {
+      "id": "skb-komunikasi-0017",
+      "topic": "Komunikasi Organisasi",
+      "difficulty": 2,
+      "stem": "Arus komunikasi ke bawah berfungsi...",
+      "options": [
+        "Menyampaikan kebijakan dan arahan kepada pegawai",
+        "Menyampaikan keluhan ke manajemen",
+        "Menyebarkan rumor",
+        "Mengurangi koordinasi"
+      ],
+      "answer": 0,
+      "explanation": "Komunikasi ke bawah menyebarkan kebijakan, arahan, dan informasi kerja."
+    },
+    {
+      "id": "skb-komunikasi-0018",
+      "topic": "Komunikasi Organisasi",
+      "difficulty": 2,
+      "stem": "Komunikasi ke atas penting untuk...",
+      "options": [
+        "Mengurangi transparansi",
+        "Menyampaikan masukan dan masalah kepada manajemen",
+        "Menambah konflik",
+        "Memperlambat kerja"
+      ],
+      "answer": 1,
+      "explanation": "Umpan balik bawahan membantu pengambilan keputusan."
+    },
+    {
+      "id": "skb-komunikasi-0019",
+      "topic": "Komunikasi Organisasi",
+      "difficulty": 2,
+      "stem": "Jaringan komunikasi informal dalam organisasi...",
+      "options": [
+        "Selalu benar",
+        "Harus dilarang total",
+        "Dapat mempercepat informasi namun perlu dikelola agar tidak menjadi rumor",
+        "Tidak berpengaruh"
+      ],
+      "answer": 2,
+      "explanation": "Jaringan informal nyata; arahkan agar mendukung, bukan mendistorsi informasi."
+    },
+    {
+      "id": "skb-komunikasi-0020",
+      "topic": "Komunikasi Organisasi",
+      "difficulty": 2,
+      "stem": "Mendengar aktif melibatkan...",
+      "options": [
+        "Menyela pembicara",
+        "Menyiapkan jawaban sambil mengabaikan",
+        "Mengalihkan topik",
+        "Perhatian penuh, parafrase, dan pertanyaan klarifikasi"
+      ],
+      "answer": 3,
+      "explanation": "Mendengar aktif memastikan pesan dipahami dengan benar."
+    },
+    {
+      "id": "skb-komunikasi-0021",
+      "topic": "Kehumasan Pemerintah",
+      "difficulty": 2,
+      "stem": "Fungsi kehumasan pemerintah adalah...",
+      "options": [
+        "Menyebarluaskan informasi kebijakan dan membangun hubungan dengan publik",
+        "Membela pejabat",
+        "Mengelola pajak",
+        "Mengatur partai"
+      ],
+      "answer": 0,
+      "explanation": "Humas pemerintah menjembatani kebijakan dan pemahaman publik."
+    },
+    {
+      "id": "skb-komunikasi-0022",
+      "topic": "KIP",
+      "difficulty": 2,
+      "stem": "Setiap badan publik wajib...",
+      "options": [
+        "Menolak semua permintaan",
+        "Menyediakan dan mengumumkan informasi publik secara berkala",
+        "Menyembunyikan anggaran",
+        "Menghapus dokumen"
+      ],
+      "answer": 1,
+      "explanation": "Kewajiban informasi mencakup informasi berkala, serta-merta, dan setiap saat."
+    },
+    {
+      "id": "skb-komunikasi-0023",
+      "topic": "KIP",
+      "difficulty": 2,
+      "stem": "Informasi publik yang dikecualikan antara lain...",
+      "options": [
+        "Semua anggaran",
+        "Semua kebijakan",
+        "Informasi yang dapat membahayakan pertahanan/keamanan atau data pribadi",
+        "Semua dokumen"
+      ],
+      "answer": 2,
+      "explanation": "Pengecualian bersifat terbatas dan harus melalui uji konsekuensi."
+    },
+    {
+      "id": "skb-komunikasi-0024",
+      "topic": "Siaran Pers",
+      "difficulty": 2,
+      "stem": "Judul siaran pers yang baik...",
+      "options": [
+        "Panjang dan berbelit",
+        "Tanpa kata kerja",
+        "Berisi opini pribadi",
+        "Ringkas, informatif, dan memuat inti pesan"
+      ],
+      "answer": 3,
+      "explanation": "Judul membantu jurnalis menangkap inti berita."
+    },
+    {
+      "id": "skb-komunikasi-0025",
+      "topic": "Siaran Pers",
+      "difficulty": 2,
+      "stem": "Struktur piramida terbalik menempatkan...",
+      "options": [
+        "Informasi terpenting di awal",
+        "Informasi terpenting di akhir",
+        "Kronologi di awal",
+        "Opini di awal"
+      ],
+      "answer": 0,
+      "explanation": "Pembaca dan editor dapat berhenti kapan saja; inti harus di depan."
+    },
+    {
+      "id": "skb-komunikasi-0026",
+      "topic": "Protokol",
+      "difficulty": 2,
+      "stem": "Protokol kunjungan kerja pejabat meliputi...",
+      "options": [
+        "Hanya transportasi",
+        "Penjadwalan, penyambutan, tata tempat, dan dokumentasi",
+        "Hanya konsumsi",
+        "Hanya penginapan"
+      ],
+      "answer": 1,
+      "explanation": "Protokol mengatur keseluruhan rangkaian kunjungan resmi."
+    },
+    {
+      "id": "skb-komunikasi-0027",
+      "topic": "Etika Komunikasi",
+      "difficulty": 2,
+      "stem": "Praktik humas yang etis menghindarkan...",
+      "options": [
+        "Transparansi",
+        "Data akurat",
+        "Hoaks dan manipulasi informasi",
+        "Klarifikasi"
+      ],
+      "answer": 2,
+      "explanation": "Etika profesi menuntut kejujuran dan akurasi informasi."
+    },
+    {
+      "id": "skb-komunikasi-0028",
+      "topic": "Media Sosial",
+      "difficulty": 2,
+      "stem": "Pengelolaan media sosial pemerintah harus...",
+      "options": [
+        "Penuh opini pribadi",
+        "Tanpa moderasi",
+        "Bebas hoaks",
+        "Akurat, responsif, dan sesuai kode etik ASN"
+      ],
+      "answer": 3,
+      "explanation": "Akun pemerintah adalah kanal resmi yang merepresentasikan institusi."
+    },
+    {
+      "id": "skb-komunikasi-0029",
+      "topic": "Literasi Digital",
+      "difficulty": 2,
+      "stem": "Langkah verifikasi informasi sebelum disebar antara lain...",
+      "options": [
+        "Cek sumber, tanggal, konteks, dan situs pemeriksa fakta",
+        "Percaya judul",
+        "Sebar dahulu",
+        "Tanya teman"
+      ],
+      "answer": 0,
+      "explanation": "Verifikasi berlapis mencegah penyebaran hoaks."
+    },
+    {
+      "id": "skb-komunikasi-0030",
+      "topic": "Komunikasi Publik",
+      "difficulty": 2,
+      "stem": "Struktur pidato yang efektif...",
+      "options": [
+        "Tanpa pembuka",
+        "Pembuka menarik, isi terorganisasi, penutup berkesan",
+        "Hanya data",
+        "Hanya cerita"
+      ],
+      "answer": 1,
+      "explanation": "Struktur membantu audiens mengikuti dan mengingat pesan."
+    },
+    {
+      "id": "skb-komunikasi-0031",
+      "topic": "Komunikasi Publik",
+      "difficulty": 3,
+      "stem": "Framing dalam komunikasi publik bertujuan...",
+      "options": [
+        "Memalsukan data",
+        "Menghilangkan fakta",
+        "Menonjolkan aspek tertentu agar audiens memahami isu dengan cara tertentu",
+        "Menutup dialog"
+      ],
+      "answer": 2,
+      "explanation": "Frame memengaruhi interpretasi tanpa harus memalsukan fakta."
+    },
+    {
+      "id": "skb-komunikasi-0032",
+      "topic": "Komunikasi Massa",
+      "difficulty": 3,
+      "stem": "Teori agenda setting menyatakan media...",
+      "options": [
+        "Memaksa perilaku",
+        "Menghapus opini",
+        "Mengatur harga",
+        "Memengaruhi apa yang dianggap penting oleh publik"
+      ],
+      "answer": 3,
+      "explanation": "Media memengaruhi prioritas isu di benak publik."
+    },
+    {
+      "id": "skb-komunikasi-0033",
+      "topic": "Komunikasi Massa",
+      "difficulty": 3,
+      "stem": "Disonansi kognitif dapat dimanfaatkan komunikasi publik untuk...",
+      "options": [
+        "Mendorong perubahan sikap melalui ketidaksesuaian keyakinan dan perilaku",
+        "Meningkatkan kebingungan permanen",
+        "Menghindari pesan",
+        "Mengurangi audiens"
+      ],
+      "answer": 0,
+      "explanation": "Ketidaknyamanan psikologis mendorong audiens menyesuaikan keyakinan/perilaku."
+    },
+    {
+      "id": "skb-komunikasi-0034",
+      "topic": "Manajemen Reputasi",
+      "difficulty": 3,
+      "stem": "Manajemen risiko reputasi memetakan isu berdasarkan...",
+      "options": [
+        "Warna logo",
+        "Probabilitas dan dampak terhadap kepercayaan publik",
+        "Anggaran iklan",
+        "Jumlah pegawai"
+      ],
+      "answer": 1,
+      "explanation": "Prioritas isu ditentukan oleh kemungkinan dan besarnya dampak reputasi."
+    },
+    {
+      "id": "skb-komunikasi-0035",
+      "topic": "Komunikasi Krisis",
+      "difficulty": 3,
+      "stem": "Saat krisis, organisasi sebaiknya...",
+      "options": [
+        "Menghindari media",
+        "Menghapus komentar",
+        "Proaktif memberi informasi terverifikasi dan mengoreksi misinformasi",
+        "Menyalahkan publik"
+      ],
+      "answer": 2,
+      "explanation": "Kehadiran aktif dan koreksi cepat membatasi ruang misinformasi."
+    },
+    {
+      "id": "skb-komunikasi-0036",
+      "topic": "KIP",
+      "difficulty": 3,
+      "stem": "Sengketa informasi publik diselesaikan melalui...",
+      "options": [
+        "Pengadilan pidana",
+        "Mediasi partai",
+        "Sanksi adat",
+        "Majelis Komisioner Komisi Informasi"
+      ],
+      "answer": 3,
+      "explanation": "Komisi Informasi berwenang menyelesaikan sengketa melalui mediasi atau adjudikasi."
+    },
+    {
+      "id": "skb-komunikasi-0037",
+      "topic": "UU Pers",
+      "difficulty": 3,
+      "stem": "Dewan Pers berfungsi...",
+      "options": [
+        "Melindungi kemerdekaan pers dan menetapkan kode etik jurnalis",
+        "Menetapkan pajak media",
+        "Mengatur iklan",
+        "Menunjuk pemimpin redaksi"
+      ],
+      "answer": 0,
+      "explanation": "Dewan Pers menjaga kemerdekaan pers dan etika profesi."
+    },
+    {
+      "id": "skb-komunikasi-0038",
+      "topic": "Komunikasi Publik",
+      "difficulty": 3,
+      "stem": "Evaluasi kampanye komunikasi publik diukur antara lain dengan...",
+      "options": [
+        "Jumlah spanduk",
+        "Jangkauan, pemahaman pesan, dan perubahan sikap/perilaku",
+        "Biaya iklan",
+        "Jumlah panitia"
+      ],
+      "answer": 1,
+      "explanation": "Efektivitas diukur dari outcome komunikasi, bukan sekadar output."
+    },
+    {
+      "id": "skb-komunikasi-0039",
+      "topic": "Etika Komunikasi",
+      "difficulty": 3,
+      "stem": "ASN dalam bermedia sosial harus...",
+      "options": [
+        "Bebas beropini partisan",
+        "Membagikan data internal",
+        "Menjaga netralitas, etika, dan kerahasiaan jabatan",
+        "Mengkritik tanpa fakta"
+      ],
+      "answer": 2,
+      "explanation": "Kode etik ASN berlaku juga di ruang digital."
+    },
+    {
+      "id": "skb-komunikasi-0040",
+      "topic": "Manajemen Isu",
+      "difficulty": 3,
+      "stem": "Isu publik berkembang menjadi krisis ketika...",
+      "options": [
+        "Segera dijawab",
+        "Ada data akurat",
+        "Media diam",
+        "Tidak dikelola, meluas, dan mendapat tekanan pemangku kepentingan"
+      ],
+      "answer": 3,
+      "explanation": "Eskalasi terjadi saat isu menyebar dan menekan reputasi."
+    }
+  ]
+}

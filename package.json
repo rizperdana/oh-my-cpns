@@ -1,0 +1,34 @@
+{
+  "name": "oh-my-cpns",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:worker": "wrangler dev",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b",
+    "db:local": "wrangler d1 execute oh-my-cpns --local --file=./migrations/0001_init.sql",
+    "db:seed:local": "wrangler d1 execute oh-my-cpns --local --file=./migrations/0002_seed.sql",
+    "db:remote": "wrangler d1 execute oh-my-cpns --remote --file=./migrations/0001_init.sql",
+    "db:seed:remote": "wrangler d1 execute oh-my-cpns --remote --file=./migrations/0002_seed.sql",
+    "seed:build": "node scripts/build-seed.mjs",
+    "deploy": "npm run build && wrangler deploy",
+    "gen:tiu": "node scripts/gen-tiu.mjs"
+  },
+  "dependencies": {
+    "hono": "^4.9.7",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@cloudflare/workers-types": "^5.20261127.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "wrangler": "^4.169.0"
+  }
+}

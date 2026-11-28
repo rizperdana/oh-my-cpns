@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "koperasi-ekonomi",
+  "label": "Koperasi & Ekonomi",
+  "questions": [
+    {
+      "id": "skb-koperasi-ekonomi-0001",
+      "topic": "Koperasi",
+      "difficulty": 1,
+      "stem": "Undang-Undang Nomor 25 Tahun 1992 mengatur...",
+      "options": [
+        "perkoperasian",
+        "perbankan",
+        "pasar modal",
+        "perasuransian"
+      ],
+      "answer": 0,
+      "explanation": "UU 25/1992 menjadi dasar hukum perkoperasian di Indonesia."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0002",
+      "topic": "Koperasi",
+      "difficulty": 1,
+      "stem": "Prinsip koperasi yang menyatakan setiap anggota memiliki hak suara yang sama disebut...",
+      "options": [
+        "volunter",
+        "otonomi",
+        "pendidikan",
+        "demokrasi"
+      ],
+      "answer": 3,
+      "explanation": "Prinsip demokrasi memberikan hak suara yang sama kepada setiap anggota koperasi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0003",
+      "topic": "Koperasi",
+      "difficulty": 1,
+      "stem": "Rapat Anggota Tahunan (RAT) koperasi berfungsi sebagai...",
+      "options": [
+        "pengelola usaha",
+        "penasihat hukum",
+        "pengambil keputusan tertinggi",
+        "pengawas harian"
+      ],
+      "answer": 2,
+      "explanation": "RAT adalah pengambil keputusan tertinggi dalam koperasi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0004",
+      "topic": "Koperasi",
+      "difficulty": 1,
+      "stem": "Simpan pinjam koperasi memberikan pinjaman kepada...",
+      "options": [
+        "bank sentral",
+        "anggota koperasi",
+        "masyarakat umum tanpa keanggotaan",
+        "pemerintah"
+      ],
+      "answer": 1,
+      "explanation": "Simpan pinjam koperasi melayani kebutuhan anggota, bukan publik umum."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0005",
+      "topic": "Koperasi",
+      "difficulty": 1,
+      "stem": "SHU (Sisa Hasil Usaha) koperasi dibagikan berdasarkan...",
+      "options": [
+        "partisipasi anggota dalam usaha koperasi",
+        "modal semata",
+        "lama keanggotaan saja",
+        "jabatan pengurus"
+      ],
+      "answer": 0,
+      "explanation": "SHU dibagikan berdasarkan partisipasi anggota dalam usaha koperasi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0006",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 1,
+      "stem": "Hukum permintaan menyatakan bahwa ketika harga barang naik, jumlah yang diminta...",
+      "options": [
+        "bertambah",
+        "tetap",
+        "menjadi nol",
+        "berkurang"
+      ],
+      "answer": 3,
+      "explanation": "Hukum permintaan: harga naik, jumlah diminta turun, ceteris paribus."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0007",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 1,
+      "stem": "Elastisitas harga permintaan mengukur...",
+      "options": [
+        "biaya produksi",
+        "jumlah penawaran",
+        "respons jumlah diminta terhadap perubahan harga",
+        "total pendapatan"
+      ],
+      "answer": 2,
+      "explanation": "Elastisitas harga permintaan mengukur sensitivitas jumlah diminta terhadap harga."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0008",
+      "topic": "Ekonomi Makro",
+      "difficulty": 1,
+      "stem": "Produk Domestik Bruto (PDB) mengukur...",
+      "options": [
+        "pengeluaran pemerintah saja",
+        "nilai barang dan jasa yang diproduksi dalam negeri dalam periode tertentu",
+        "nilai aset negara",
+        "jumlah penduduk"
+      ],
+      "answer": 1,
+      "explanation": "PDB mengukur total nilai barang dan jasa yang diproduksi di dalam negeri."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0009",
+      "topic": "Ekonomi Makro",
+      "difficulty": 2,
+      "stem": "Inflasi adalah kenaikan...",
+      "options": [
+        "tingkat harga umum secara terus-menerus",
+        "nilai tukar mata uang",
+        "suku bunga",
+        "upah minimum"
+      ],
+      "answer": 0,
+      "explanation": "Inflasi adalah kenaikan tingkat harga umum yang berkelanjutan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0010",
+      "topic": "Manajemen Keuangan",
+      "difficulty": 2,
+      "stem": "Arus kas (cash flow) yang positif berarti...",
+      "options": [
+        "pengeluaran lebih besar",
+        "laba nol",
+        "aset tetap bertambah",
+        "penerimaan kas lebih besar dari pengeluaran kas"
+      ],
+      "answer": 3,
+      "explanation": "Arus kas positif menunjukkan penerimaan kas melebihi pengeluaran."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0011",
+      "topic": "UMKM",
+      "difficulty": 2,
+      "stem": "UMKM merupakan sektor yang...",
+      "options": [
+        "hanya untuk pemerintah",
+        "tidak berkontribusi",
+        "menciptakan lapangan kerja dan mendorong perekonomian",
+        "hanya untuk ekspor"
+      ],
+      "answer": 2,
+      "explanation": "UMKM berperan penting dalam penciptaan lapangan kerja dan pertumbuhan ekonomi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0012",
+      "topic": "Statistik Ekonomi",
+      "difficulty": 2,
+      "stem": "Rata-rata (mean) dari data 2,4,6 adalah...",
+      "options": [
+        "12",
+        "4",
+        "2",
+        "6"
+      ],
+      "answer": 1,
+      "explanation": "Mean = (2+4+6)/3 = 4."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0013",
+      "topic": "Kebijakan Fiskal",
+      "difficulty": 2,
+      "stem": "Kebijakan fiskal dilakukan oleh...",
+      "options": [
+        "pemerintah melalui pengeluaran dan pajak",
+        "bank sentral",
+        "pengadilan",
+        "DPR saja"
+      ],
+      "answer": 0,
+      "explanation": "Kebijakan fiskal dijalankan pemerintah melalui pengeluaran dan perpajakan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0014",
+      "topic": "Kebijakan Moneter",
+      "difficulty": 2,
+      "stem": "Bank Indonesia bertanggung jawab atas...",
+      "options": [
+        "pengelolaan APBN",
+        "penetapan pajak",
+        "pengadaan barang/jasa",
+        "kebijakan moneter dan stabilitas nilai rupiah"
+      ],
+      "answer": 3,
+      "explanation": "Bank Indonesia bertanggung jawab atas kebijakan moneter dan stabilitas rupiah."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0015",
+      "topic": "Koperasi",
+      "difficulty": 2,
+      "stem": "Koperasi harus memiliki modal sendiri minimal...",
+      "options": [
+        "tanpa batas",
+        "sama dengan bank",
+        "sesuai ketentuan pendirian dan anggaran dasar",
+        "nol"
+      ],
+      "answer": 2,
+      "explanation": "Modal sendiri koperasi ditetapkan sesuai ketentuan pendirian dan anggaran dasar."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0016",
+      "topic": "Koperasi",
+      "difficulty": 2,
+      "stem": "Pengawas koperasi bertugas...",
+      "options": [
+        "mengangkat anggota",
+        "mengawasi pengurus dan pengelolaan koperasi",
+        "mengelola usaha harian",
+        "menentukan harga jual"
+      ],
+      "answer": 1,
+      "explanation": "Pengawas mengawasi pengurus dan pengelolaan koperasi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0017",
+      "topic": "Koperasi",
+      "difficulty": 2,
+      "stem": "Penyertaan modal pemerintah dalam koperasi harus...",
+      "options": [
+        "disetujui RAT dan sesuai ketentuan",
+        "dilakukan sepihak",
+        "tanpa transparansi",
+        "tanpa laporan"
+      ],
+      "answer": 0,
+      "explanation": "Penyertaan modal pemerintah dalam koperasi memerlukan persetujuan RAT."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0018",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 2,
+      "stem": "Biaya marginal adalah...",
+      "options": [
+        "total biaya",
+        "biaya tetap",
+        "biaya rata-rata",
+        "tambahan biaya untuk satu unit output tambahan"
+      ],
+      "answer": 3,
+      "explanation": "Biaya marginal adalah perubahan total biaya akibat satu unit output tambahan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0019",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 2,
+      "stem": "Perusahaan memaksimalkan laba ketika...",
+      "options": [
+        "pendapatan total maksimum",
+        "harga jual nol",
+        "biaya marginal sama dengan pendapatan marginal",
+        "biaya total nol"
+      ],
+      "answer": 2,
+      "explanation": "Laba maksimum tercapai ketika biaya marginal sama dengan pendapatan marginal."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0020",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 2,
+      "stem": "Struktur pasar dengan banyak penjual dan produk homogen disebut...",
+      "options": [
+        "monopsoni",
+        "persaingan sempurna",
+        "monopoli",
+        "oligopoli"
+      ],
+      "answer": 1,
+      "explanation": "Persaingan sempurna ditandai banyak penjual, produk homogen, dan informasi sempurna."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0021",
+      "topic": "Ekonomi Makro",
+      "difficulty": 2,
+      "stem": "Pengangguran yang terjadi karena perubahan struktur ekonomi disebut pengangguran...",
+      "options": [
+        "struktural",
+        "friksional",
+        "siklikal",
+        "musiman"
+      ],
+      "answer": 0,
+      "explanation": "Pengangguran struktural muncul akibat perubahan struktur ekonomi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0022",
+      "topic": "Ekonomi Makro",
+      "difficulty": 2,
+      "stem": "Defisit anggaran terjadi ketika...",
+      "options": [
+        "pendapatan melebihi pengeluaran",
+        "ekspor melebihi impor",
+        "tabungan melebihi investasi",
+        "pengeluaran pemerintah melebihi pendapatan"
+      ],
+      "answer": 3,
+      "explanation": "Defisit anggaran muncul ketika pengeluaran pemerintah lebih besar dari pendapatan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0023",
+      "topic": "Manajemen Keuangan",
+      "difficulty": 2,
+      "stem": "Likuiditas perusahaan mengukur...",
+      "options": [
+        "nilai pasar saham",
+        "pengembalian modal",
+        "kemampuan memenuhi kewajiban jangka pendek",
+        "laba jangka panjang"
+      ],
+      "answer": 2,
+      "explanation": "Likuiditas menunjukkan kemampuan perusahaan memenuhi kewajiban jangka pendek."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0024",
+      "topic": "Manajemen Keuangan",
+      "difficulty": 2,
+      "stem": "Leverage keuangan menunjukkan penggunaan...",
+      "options": [
+        "persediaan",
+        "utang untuk membiayai aset",
+        "kas untuk operasional",
+        "ekuitas saja"
+      ],
+      "answer": 1,
+      "explanation": "Leverage menunjukkan proporsi utang dalam struktur modal."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0025",
+      "topic": "UMKM",
+      "difficulty": 2,
+      "stem": "Kredit usaha rakyat (KUR) bertujuan...",
+      "options": [
+        "meningkatkan akses pembiayaan UMKM",
+        "membatasi usaha kecil",
+        "mengurangi produksi",
+        "menambah pajak"
+      ],
+      "answer": 0,
+      "explanation": "KUR memberikan akses pembiayaan bagi UMKM dengan bunga terjangkau."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0026",
+      "topic": "UMKM",
+      "difficulty": 2,
+      "stem": "Inkubator bisnis membantu UMKM melalui...",
+      "options": [
+        "penghapusan pajak",
+        "penutupan usaha",
+        "pengurangan modal",
+        "pendampingan, pelatihan, dan akses pasar"
+      ],
+      "answer": 3,
+      "explanation": "Inkubator bisnis mendampingi UMKM agar tumbuh dan berkembang."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0027",
+      "topic": "Statistik Ekonomi",
+      "difficulty": 2,
+      "stem": "Median adalah nilai tengah data yang telah...",
+      "options": [
+        "dijumlahkan",
+        "dirata-ratakan",
+        "diurutkan",
+        "diacak"
+      ],
+      "answer": 2,
+      "explanation": "Median adalah nilai tengah setelah data diurutkan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0028",
+      "topic": "Statistik Ekonomi",
+      "difficulty": 2,
+      "stem": "Modus dari data 1,2,2,3 adalah...",
+      "options": [
+        "2.5",
+        "2",
+        "1",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Modus adalah nilai yang paling sering muncul, yaitu 2."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0029",
+      "topic": "Kebijakan Fiskal",
+      "difficulty": 2,
+      "stem": "Pajak progresif berarti...",
+      "options": [
+        "tarif pajak meningkat seiring penghasilan",
+        "tarif tetap",
+        "tarif menurun",
+        "tidak ada pajak"
+      ],
+      "answer": 0,
+      "explanation": "Pajak progresif menerapkan tarif yang meningkat sesuai tingkat penghasilan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0030",
+      "topic": "Kebijakan Fiskal",
+      "difficulty": 2,
+      "stem": "Subsidi pemerintah bertujuan...",
+      "options": [
+        "menambah pajak",
+        "mengurangi produksi",
+        "menaikkan harga",
+        "mengurangi beban masyarakat dan menjaga stabilitas harga"
+      ],
+      "answer": 3,
+      "explanation": "Subsidi pemerintah membantu masyarakat dan menjaga stabilitas harga."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0031",
+      "topic": "Kebijakan Moneter",
+      "difficulty": 3,
+      "stem": "Suku bunga kebijakan (policy rate) Bank Indonesia disebut...",
+      "options": [
+        "suku bunga kredit",
+        "suku bunga obligasi",
+        "BI Rate/BI7DRR",
+        "suku bunga deposito"
+      ],
+      "answer": 2,
+      "explanation": "Bank Indonesia menggunakan BI7DRR sebagai suku bunga kebijakan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0032",
+      "topic": "Kebijakan Moneter",
+      "difficulty": 3,
+      "stem": "Operasi pasar terbuka (OPT) bertujuan...",
+      "options": [
+        "menetapkan gaji",
+        "mengatur likuiditas perbankan",
+        "menetapkan pajak",
+        "mengatur anggaran"
+      ],
+      "answer": 1,
+      "explanation": "OPT dilakukan untuk mengatur likuiditas perbankan dan suku bunga."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0033",
+      "topic": "Koperasi",
+      "difficulty": 3,
+      "stem": "Koperasi simpan pinjam harus memenuhi ketentuan permodalan dan...",
+      "options": [
+        "pengawasan sesuai peraturan perkoperasian",
+        "tanpa laporan",
+        "tanpa audit",
+        "tanpa RAT"
+      ],
+      "answer": 0,
+      "explanation": "Koperasi simpan pinjam wajib memenuhi permodalan dan pengawasan sesuai ketentuan."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0034",
+      "topic": "Koperasi",
+      "difficulty": 3,
+      "stem": "Pengurus koperasi bertanggung jawab kepada...",
+      "options": [
+        "bank sentral",
+        "pemerintah",
+        "pengadilan",
+        "RAT dan anggota"
+      ],
+      "answer": 3,
+      "explanation": "Pengurus koperasi bertanggung jawab kepada RAT dan anggota."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0035",
+      "topic": "Ekonomi Mikro",
+      "difficulty": 3,
+      "stem": "Kegagalan pasar (market failure) dapat disebabkan oleh...",
+      "options": [
+        "transparansi penuh",
+        "efisiensi pasar",
+        "eksternalitas dan informasi asimetris",
+        "persaingan sempurna"
+      ],
+      "answer": 2,
+      "explanation": "Market failure muncul karena eksternalitas, informasi asimetris, dan monopoli."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0036",
+      "topic": "Ekonomi Makro",
+      "difficulty": 3,
+      "stem": "Stagflasi adalah kondisi...",
+      "options": [
+        "deflasi dan resesi",
+        "inflasi tinggi disertai pertumbuhan rendah",
+        "deflasi dan pertumbuhan tinggi",
+        "inflasi rendah dan pertumbuhan tinggi"
+      ],
+      "answer": 1,
+      "explanation": "Stagflasi ditandai inflasi tinggi dan pertumbuhan ekonomi rendah."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0037",
+      "topic": "Manajemen Keuangan",
+      "difficulty": 3,
+      "stem": "Nilai waktu uang (time value of money) menyatakan...",
+      "options": [
+        "uang sekarang lebih bernilai daripada uang masa depan",
+        "uang masa depan lebih bernilai",
+        "nilai uang tidak berubah",
+        "bunga tidak relevan"
+      ],
+      "answer": 0,
+      "explanation": "Time value of money: uang sekarang lebih bernilai karena potensi pengembangannya."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0038",
+      "topic": "UMKM",
+      "difficulty": 3,
+      "stem": "Digitalisasi UMKM bertujuan...",
+      "options": [
+        "mengurangi produksi",
+        "menambah biaya",
+        "menutup usaha",
+        "memperluas pasar dan meningkatkan efisiensi"
+      ],
+      "answer": 3,
+      "explanation": "Digitalisasi membantu UMKM memperluas pasar dan meningkatkan efisiensi."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0039",
+      "topic": "Statistik Ekonomi",
+      "difficulty": 3,
+      "stem": "Indeks harga konsumen (IHK) digunakan untuk mengukur...",
+      "options": [
+        "pengangguran",
+        "ekspor",
+        "inflasi",
+        "PDB"
+      ],
+      "answer": 2,
+      "explanation": "IHK digunakan untuk mengukur inflasi dan perubahan harga konsumen."
+    },
+    {
+      "id": "skb-koperasi-ekonomi-0040",
+      "topic": "Kebijakan Moneter",
+      "difficulty": 3,
+      "stem": "Cadangan wajib minimum (reserve requirement) bank bertujuan...",
+      "options": [
+        "menurunkan kredit",
+        "menjaga stabilitas perbankan dan mengendalikan likuiditas",
+        "menghapus bank",
+        "menambah utang"
+      ],
+      "answer": 1,
+      "explanation": "Reserve requirement mengatur likuiditas bank dan mendukung stabilitas sistem."
+    }
+  ]
+}

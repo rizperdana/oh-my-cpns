@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "teknik",
+  "label": "Teknik",
+  "questions": [
+    {
+      "id": "skb-teknik-0001",
+      "topic": "Konstruksi",
+      "difficulty": 1,
+      "stem": "Satuan kuat tekan beton dalam SNI beton struktural adalah...",
+      "options": [
+        "MPa",
+        "kg/m³",
+        "kN/m",
+        "%"
+      ],
+      "answer": 0,
+      "explanation": "Kuat tekan beton dinyatakan dalam MPa (N/mm²), misalnya f'c 25 MPa."
+    },
+    {
+      "id": "skb-teknik-0002",
+      "topic": "Konstruksi",
+      "difficulty": 1,
+      "stem": "Mutu beton K-250 pada sistem mutu lama kira-kira setara dengan...",
+      "options": [
+        "f'c 30 MPa",
+        "f'c 20 MPa",
+        "f'c 35 MPa",
+        "f'c 40 MPa"
+      ],
+      "answer": 1,
+      "explanation": "K-250 setara sekitar f'c 20-21 MPa karena perbedaan benda uji kubus dan silinder."
+    },
+    {
+      "id": "skb-teknik-0003",
+      "topic": "Manajemen Proyek",
+      "difficulty": 1,
+      "stem": "RAB dalam proyek konstruksi adalah singkatan dari...",
+      "options": [
+        "Rincian Analisis Beban",
+        "Rekapitulasi Aset Bangunan",
+        "Rencana Anggaran Biaya",
+        "Rencana Acuan Bangunan"
+      ],
+      "answer": 2,
+      "explanation": "RAB memuat perhitungan volume, harga satuan, dan jumlah biaya pekerjaan."
+    },
+    {
+      "id": "skb-teknik-0004",
+      "topic": "Gambar Teknik",
+      "difficulty": 1,
+      "stem": "Skala gambar 1:100 berarti...",
+      "options": [
+        "100 cm pada gambar mewakili 1 cm sebenarnya",
+        "gambar diperbesar 100 kali",
+        "semua ukuran dibagi 100",
+        "1 cm pada gambar mewakili 100 cm ukuran sebenarnya"
+      ],
+      "answer": 3,
+      "explanation": "Skala 1:100 memperkecil objek 100 kali; 1 cm gambar sama dengan 1 m nyata."
+    },
+    {
+      "id": "skb-teknik-0005",
+      "topic": "K3 Konstruksi",
+      "difficulty": 1,
+      "stem": "APD wajib saat memasuki area proyek dengan risiko benda jatuh adalah...",
+      "options": [
+        "Helm proyek",
+        "Masker kain",
+        "Sarung tangan katun",
+        "Sandal jepit"
+      ],
+      "answer": 0,
+      "explanation": "Helm proyek melindungi kepala dari benturan dan benda jatuh di area kerja."
+    },
+    {
+      "id": "skb-teknik-0006",
+      "topic": "Geoteknik",
+      "difficulty": 1,
+      "stem": "Tanah lempung umumnya memiliki sifat...",
+      "options": [
+        "Plastisitas rendah dan permeabilitas tinggi",
+        "Plastisitas tinggi dan permeabilitas rendah",
+        "Butiran kasar dan tidak kohesif",
+        "Kadar air selalu nol"
+      ],
+      "answer": 1,
+      "explanation": "Lempung berbutir halus, kohesif, plastis, dan sulit meloloskan air."
+    },
+    {
+      "id": "skb-teknik-0007",
+      "topic": "Jalan",
+      "difficulty": 1,
+      "stem": "Jalan arteri primer menghubungkan...",
+      "options": [
+        "Hanya antarkampung dalam satu desa",
+        "Jalan di dalam kawasan pelabuhan",
+        "Antar ibu kota provinsi atau antarpusat kegiatan utama",
+        "Jalan khusus kendaraan tidak bermotor"
+      ],
+      "answer": 2,
+      "explanation": "Arteri primer melayani pergerakan jarak jauh dengan volume dan kecepatan tinggi."
+    },
+    {
+      "id": "skb-teknik-0008",
+      "topic": "Mekanika Teknik",
+      "difficulty": 1,
+      "stem": "Momen akibat gaya F terhadap suatu titik dihitung sebagai...",
+      "options": [
+        "Gaya dibagi jarak",
+        "Gaya dikali luas penampang",
+        "Gaya dikali waktu",
+        "Gaya dikali jarak tegak lurus ke garis kerja gaya"
+      ],
+      "answer": 3,
+      "explanation": "M = F × d, dengan d jarak tegak lurus titik ke garis kerja gaya."
+    },
+    {
+      "id": "skb-teknik-0009",
+      "topic": "Manajemen Proyek",
+      "difficulty": 2,
+      "stem": "Dalam CPM, jalur kritis ditandai oleh...",
+      "options": [
+        "Total float sama dengan nol",
+        "Durasi terpendek jaringan",
+        "Jumlah aktivitas terbanyak",
+        "Biaya terendah"
+      ],
+      "answer": 0,
+      "explanation": "Jalur kritis adalah lintasan terpanjang; aktivitasnya tidak punya kelonggaran waktu."
+    },
+    {
+      "id": "skb-teknik-0010",
+      "topic": "Manajemen Proyek",
+      "difficulty": 2,
+      "stem": "Total float suatu aktivitas dihitung dari...",
+      "options": [
+        "ES - LS",
+        "LS - ES atau LF - EF",
+        "EF - LS",
+        "durasi - ES"
+      ],
+      "answer": 1,
+      "explanation": "Total float = waktu mulai paling lambat dikurangi mulai paling awal (atau LF - EF)."
+    },
+    {
+      "id": "skb-teknik-0011",
+      "topic": "Manajemen Proyek",
+      "difficulty": 2,
+      "stem": "Kurva S pada pengendalian proyek menggambarkan...",
+      "options": [
+        "Hubungan biaya dan mutu",
+        "Distribusi curah hujan",
+        "Akumulasi realisasi progres atau biaya terhadap waktu",
+        "Rekrutmen tenaga kerja"
+      ],
+      "answer": 2,
+      "explanation": "Kurva S membandingkan rencana dan realisasi kumulatif progres/biaya sepanjang waktu."
+    },
+    {
+      "id": "skb-teknik-0012",
+      "topic": "Manajemen Proyek",
+      "difficulty": 2,
+      "stem": "AHSP digunakan dalam penyusunan RAB sebagai...",
+      "options": [
+        "Daftar upah minimum provinsi",
+        "Neraca keuangan konsultan",
+        "Jadwal pengiriman material",
+        "Dasar perhitungan harga satuan pekerjaan"
+      ],
+      "answer": 3,
+      "explanation": "AHSP memuat koefisien bahan, tenaga kerja, dan alat per satuan pekerjaan."
+    },
+    {
+      "id": "skb-teknik-0013",
+      "topic": "Konstruksi",
+      "difficulty": 2,
+      "stem": "Uji slump pada beton segar bertujuan mengukur...",
+      "options": [
+        "Kemudahan pengerjaan (workability)",
+        "Kuat tekan akhir",
+        "Kadar air bebas hidrasi",
+        "Modulus elastisitas"
+      ],
+      "answer": 0,
+      "explanation": "Slump mengukur konsistensi campuran sebagai indikator workability beton segar."
+    },
+    {
+      "id": "skb-teknik-0014",
+      "topic": "Konstruksi",
+      "difficulty": 2,
+      "stem": "Kuat tekan beton acuan ditetapkan dari benda uji silinder pada umur...",
+      "options": [
+        "7 hari",
+        "28 hari",
+        "3 hari",
+        "90 hari"
+      ],
+      "answer": 1,
+      "explanation": "Umur 28 hari adalah umur acuan; umur 7 hari hanya untuk pengendalian awal."
+    },
+    {
+      "id": "skb-teknik-0015",
+      "topic": "Konstruksi",
+      "difficulty": 2,
+      "stem": "Penurunan faktor air semen umumnya...",
+      "options": [
+        "Selalu menurunkan kuat tekan",
+        "Tidak berpengaruh pada kuat tekan",
+        "Meningkatkan kuat tekan bila kadar semen dan pengerjaan memadai",
+        "Menambah udara terperangkap"
+      ],
+      "answer": 2,
+      "explanation": "FAS rendah mengurangi porositas sehingga kuat tekan naik, dengan batas workability."
+    },
+    {
+      "id": "skb-teknik-0016",
+      "topic": "Konstruksi",
+      "difficulty": 2,
+      "stem": "Kode BjTS 420 menyatakan...",
+      "options": [
+        "Baja tulangan polos 420 kg",
+        "Baja profil dengan berat 420 kg/m",
+        "Beton mutu 420 MPa",
+        "Baja tulangan sirip dengan tegangan leleh 420 MPa"
+      ],
+      "answer": 3,
+      "explanation": "BjTS = baja tulangan sirip; angka 420 adalah tegangan leleh dalam MPa."
+    },
+    {
+      "id": "skb-teknik-0017",
+      "topic": "Gambar Teknik",
+      "difficulty": 2,
+      "stem": "Pada proyeksi Eropa (sudut pertama), pandangan atas diletakkan...",
+      "options": [
+        "Di bawah pandangan depan",
+        "Di atas pandangan depan",
+        "Di kanan pandangan depan",
+        "Berimpit dengan pandangan depan"
+      ],
+      "answer": 0,
+      "explanation": "Proyeksi Eropa menempatkan pandangan atas di bawah pandangan depan; proyeksi Amerika sebaliknya."
+    },
+    {
+      "id": "skb-teknik-0018",
+      "topic": "K3 Konstruksi",
+      "difficulty": 2,
+      "stem": "Urutan prioritas pengendalian risiko yang benar adalah...",
+      "options": [
+        "APD, administratif, rekayasa, substitusi, eliminasi",
+        "Eliminasi, substitusi, rekayasa, administratif, APD",
+        "Administratif, APD, eliminasi, substitusi, rekayasa",
+        "Substitusi, APD, eliminasi, rekayasa, administratif"
+      ],
+      "answer": 1,
+      "explanation": "Hierarki pengendalian menempatkan eliminasi sebagai prioritas tertinggi dan APD sebagai terakhir."
+    },
+    {
+      "id": "skb-teknik-0019",
+      "topic": "K3 Konstruksi",
+      "difficulty": 2,
+      "stem": "Perancah harus diperiksa sebelum digunakan oleh...",
+      "options": [
+        "Pekerja pertama yang naik",
+        "Vendor material saja",
+        "Orang kompeten yang ditunjuk",
+        "Petugas kebersihan"
+      ],
+      "answer": 2,
+      "explanation": "Pemeriksaan perancah oleh orang kompeten memastikan stabilitas dan keamanan."
+    },
+    {
+      "id": "skb-teknik-0020",
+      "topic": "Geoteknik",
+      "difficulty": 2,
+      "stem": "Uji sondir menghasilkan parameter...",
+      "options": [
+        "Nilai SPT dan kadar air",
+        "Berat volume dan batas plastis",
+        "Kohesi dan sudut geser triaksial",
+        "Tahanan konus dan hambatan lekat"
+      ],
+      "answer": 3,
+      "explanation": "Sondir menekan konus ke tanah; qc dan friction ratio dipakai menilai daya dukung."
+    },
+    {
+      "id": "skb-teknik-0021",
+      "topic": "Geoteknik",
+      "difficulty": 2,
+      "stem": "Uji SPT dilakukan dengan menghitung...",
+      "options": [
+        "Jumlah pukulan untuk penetrasi 30 cm di dasar lubang bor",
+        "Waktu pengeboran satu meter",
+        "Tekanan air pori",
+        "Volume tanah terangkut"
+      ],
+      "answer": 0,
+      "explanation": "Nilai N adalah jumlah pukulan memasukkan split spoon sedalam 30 cm."
+    },
+    {
+      "id": "skb-teknik-0022",
+      "topic": "Jalan",
+      "difficulty": 2,
+      "stem": "Nilai CBR laboratorium digunakan untuk...",
+      "options": [
+        "Mengukur kekerasan agregat",
+        "Menilai daya dukung tanah dasar dan kebutuhan tebal perkerasan",
+        "Menentukan kadar aspal",
+        "Menghitung debit drainase"
+      ],
+      "answer": 1,
+      "explanation": "CBR membandingkan penetrasi tanah terhadap bahan standar untuk desain perkerasan."
+    },
+    {
+      "id": "skb-teknik-0023",
+      "topic": "Jembatan",
+      "difficulty": 2,
+      "stem": "Beban hidup pada jembatan meliputi...",
+      "options": [
+        "Berat sendiri gelagar",
+        "Berat aspal dan trotoar",
+        "Beban kendaraan dan pejalan kaki",
+        "Gaya angin dan gempa"
+      ],
+      "answer": 2,
+      "explanation": "Beban hidup adalah beban kendaraan/pejalan; berat sendiri termasuk beban mati."
+    },
+    {
+      "id": "skb-teknik-0024",
+      "topic": "Jembatan",
+      "difficulty": 2,
+      "stem": "Berat sendiri struktur dan lapisan permukaan jembatan termasuk...",
+      "options": [
+        "Beban hidup",
+        "Beban angin",
+        "Beban gempa",
+        "Beban mati"
+      ],
+      "answer": 3,
+      "explanation": "Beban mati mencakup berat seluruh komponen permanen struktur."
+    },
+    {
+      "id": "skb-teknik-0025",
+      "topic": "Mekanika Teknik",
+      "difficulty": 2,
+      "stem": "Tegangan normal aksial pada batang dihitung dengan...",
+      "options": [
+        "σ = P/A",
+        "σ = P × A",
+        "σ = A/P",
+        "σ = P/E"
+      ],
+      "answer": 0,
+      "explanation": "Tegangan normal sama dengan gaya aksial dibagi luas penampang."
+    },
+    {
+      "id": "skb-teknik-0026",
+      "topic": "Mekanika Teknik",
+      "difficulty": 2,
+      "stem": "Hukum Hooke menyatakan bahwa dalam batas elastis, tegangan sebanding dengan...",
+      "options": [
+        "Waktu pembebanan",
+        "Regangan",
+        "Volume benda",
+        "Suhu"
+      ],
+      "answer": 1,
+      "explanation": "σ = E·ε; perbandingan tegangan dan regangan adalah modulus elastisitas."
+    },
+    {
+      "id": "skb-teknik-0027",
+      "topic": "Mekanika Teknik",
+      "difficulty": 2,
+      "stem": "Balok sederhana dengan beban terpusat P di tengah bentang L memiliki momen maksimum...",
+      "options": [
+        "P·L/2",
+        "P·L/8",
+        "P·L/4",
+        "P·L"
+      ],
+      "answer": 2,
+      "explanation": "Reaksi tiap tumpuan P/2, momen maksimum di tengah sebesar (P/2)(L/2)."
+    },
+    {
+      "id": "skb-teknik-0028",
+      "topic": "Pengawasan Mutu",
+      "difficulty": 2,
+      "stem": "Pengawasan mutu beton di lapangan dilakukan antara lain dengan...",
+      "options": [
+        "Menimbang bekisting",
+        "Mengukur suhu udara saja",
+        "Menghitung jumlah pekerja",
+        "Pengambilan benda uji dan uji slump sesuai frekuensi rencana"
+      ],
+      "answer": 3,
+      "explanation": "Benda uji dan slump memverifikasi mutu campuran terhadap spesifikasi."
+    },
+    {
+      "id": "skb-teknik-0029",
+      "topic": "Konstruksi",
+      "difficulty": 2,
+      "stem": "SNI 1726 mengatur...",
+      "options": [
+        "Ketahanan bangunan gedung terhadap gempa",
+        "Mutu beton struktural",
+        "Beban salju",
+        "Kualitas air minum"
+      ],
+      "answer": 0,
+      "explanation": "SNI 1726 memuat tata cara perencanaan ketahanan gempa struktur bangunan."
+    },
+    {
+      "id": "skb-teknik-0030",
+      "topic": "Geoteknik",
+      "difficulty": 2,
+      "stem": "Pondasi tiang pancang dipilih ketika...",
+      "options": [
+        "Beban sangat ringan dan tanah permukaan sangat keras",
+        "Lapisan tanah pendukung berada jauh di bawah permukaan",
+        "Tidak tersedia alat berat",
+        "Bangunan hanya satu lantai"
+      ],
+      "answer": 1,
+      "explanation": "Pondasi dalam meneruskan beban ke lapisan keras yang dalam melalui tahanan ujung dan gesek."
+    },
+    {
+      "id": "skb-teknik-0031",
+      "topic": "Manajemen Proyek",
+      "difficulty": 3,
+      "stem": "Aktivitas dengan ES=5, durasi=4, dan LF=12 memiliki total float...",
+      "options": [
+        "4",
+        "7",
+        "3",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "EF = 5+4 = 9; TF = LF - EF = 12 - 9 = 3."
+    },
+    {
+      "id": "skb-teknik-0032",
+      "topic": "Mekanika Teknik",
+      "difficulty": 3,
+      "stem": "Kantilever 3 m dengan beban terpusat 10 kN di ujung memiliki momen di tumpuan...",
+      "options": [
+        "3,3 kN·m",
+        "13 kN·m",
+        "0",
+        "30 kN·m"
+      ],
+      "answer": 3,
+      "explanation": "M = P × L = 10 × 3 = 30 kN·m."
+    },
+    {
+      "id": "skb-teknik-0033",
+      "topic": "Konstruksi",
+      "difficulty": 3,
+      "stem": "Modulus elastisitas beton normal menurut pendekatan SNI kira-kira...",
+      "options": [
+        "4700√f'c MPa",
+        "470 f'c MPa",
+        "0,47 f'c MPa",
+        "f'c/4700 MPa"
+      ],
+      "answer": 0,
+      "explanation": "Ec ≈ 4700√f'c MPa untuk beton normal dengan berat volume biasa."
+    },
+    {
+      "id": "skb-teknik-0034",
+      "topic": "Konstruksi",
+      "difficulty": 3,
+      "stem": "Silinder beton diameter 150 mm gagal pada beban 353 kN. Kuat tekannya sekitar...",
+      "options": [
+        "10 MPa",
+        "20 MPa",
+        "2 MPa",
+        "200 MPa"
+      ],
+      "answer": 1,
+      "explanation": "Luas = π×75² ≈ 17.671 mm²; 353.000/17.671 ≈ 20 MPa."
+    },
+    {
+      "id": "skb-teknik-0035",
+      "topic": "Geoteknik",
+      "difficulty": 3,
+      "stem": "Peningkatan sudut geser dalam tanah umumnya...",
+      "options": [
+        "Menurunkan daya dukung",
+        "Tidak memengaruhi daya dukung",
+        "Meningkatkan faktor daya dukung Nq dan Nγ",
+        "Hanya memengaruhi penurunan"
+      ],
+      "answer": 2,
+      "explanation": "Sudut geser lebih besar memperbesar faktor kapasitas dukung pada analisis daya dukung."
+    },
+    {
+      "id": "skb-teknik-0036",
+      "topic": "Jalan",
+      "difficulty": 3,
+      "stem": "Beban sumbu ekivalen (ESA) dalam perencanaan perkerasan digunakan untuk...",
+      "options": [
+        "Menghitung volume galian",
+        "Menentukan mutu aspal",
+        "Mengukur drainase",
+        "Mengonversi berbagai beban sumbu menjadi beban sumbu standar"
+      ],
+      "answer": 3,
+      "explanation": "ESA menyetarakan beragam beban kendaraan terhadap beban sumbu standar selama umur rencana."
+    },
+    {
+      "id": "skb-teknik-0037",
+      "topic": "Jembatan",
+      "difficulty": 3,
+      "stem": "Sambungan siar muai pada jembatan berfungsi mengakomodasi...",
+      "options": [
+        "Perubahan panjang akibat suhu dan beban",
+        "Kenaikan muka air",
+        "Penurunan tanah",
+        "Getaran lalu lintas saja"
+      ],
+      "answer": 0,
+      "explanation": "Expansion joint menjaga kenyamanan dan mencegah kerusakan akibat muai-susut struktur."
+    },
+    {
+      "id": "skb-teknik-0038",
+      "topic": "Manajemen Proyek",
+      "difficulty": 3,
+      "stem": "Crash program pada jaringan CPM berarti...",
+      "options": [
+        "Menghentikan aktivitas kritis",
+        "Memperpendek durasi dengan menambah sumber daya dan biaya",
+        "Menambah float total",
+        "Menghapus jalur kritis"
+      ],
+      "answer": 1,
+      "explanation": "Crashing menambah tenaga/alat atau lembur pada aktivitas kritis untuk mempercepat penyelesaian."
+    },
+    {
+      "id": "skb-teknik-0039",
+      "topic": "K3 Konstruksi",
+      "difficulty": 3,
+      "stem": "Pekerjaan di ruang terbatas wajib didahului...",
+      "options": [
+        "Pembersihan dengan bensin",
+        "Penerangan terbuka",
+        "Uji atmosfer, izin kerja, dan pengawasan",
+        "Pengurangan ventilasi"
+      ],
+      "answer": 2,
+      "explanation": "Ruang terbatas berisiko gas beracun/kekurangan oksigen sehingga perlu uji udara dan izin kerja."
+    },
+    {
+      "id": "skb-teknik-0040",
+      "topic": "Pengawasan Mutu",
+      "difficulty": 3,
+      "stem": "Rencana penerimaan beton berdasarkan hasil uji mempertimbangkan...",
+      "options": [
+        "Hanya satu hasil terbaik",
+        "Warna permukaan",
+        "Berat bekisting",
+        "Rata-rata dan simpangan baku hasil uji"
+      ],
+      "answer": 3,
+      "explanation": "Kriteria penerimaan memakai statistik hasil uji, bukan satu nilai tunggal."
+    }
+  ]
+}

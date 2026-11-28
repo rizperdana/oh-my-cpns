@@ -1,0 +1,165 @@
+{
+  "year": 2026,
+  "source": "KepmenPANRB 613/2026, KepmenPANRB 674/2026, Surat BKN 7758/B-KS.04.01/SD/K/2026, pengumuman instansi (PDF resmi)",
+  "portal": "https://sscasn.bkn.go.id/",
+  "summary": "CPNS 2026 dibuka untuk 24 instansi pusat. Alurnya: buat akun SSCASN, pilih formasi, seleksi administrasi, SKD dengan CAT, SKB, integrasi nilai, pengisian DRH, lalu penetapan NIP. Nilai akhir = 40% SKD + 60% SKB.",
+  "stages": [
+    {
+      "n": 1,
+      "key": "akun",
+      "title": "Buat akun SSCASN",
+      "window": "27 Nov – 21 Des 2026",
+      "what": "Daftar di daftar-sscasn.bkn.go.id memakai NIK, verifikasi Dukcapil, unggah e-KTP, swafoto formal, atur kata sandi. Satu NIK hanya boleh punya satu akun.",
+      "tips": [
+        "Swafoto pakai pakaian formal, pencahayaan cukup, tanpa filter.",
+        "Selesaikan pembuatan akun jauh sebelum tanggal tutup — verifikasi Dukcapil bisa gagal dan perlu diulang.",
+        "Catat NIK + kata sandi; akun tidak bisa didaftarkan ulang."
+      ],
+      "docs": ["e-KTP", "NIK yang terdaftar di Dukcapil", "Foto swafoto"]
+    },
+    {
+      "n": 2,
+      "key": "lamar",
+      "title": "Pilih formasi dan unggah dokumen",
+      "window": "27 Nov – 21 Des 2026",
+      "what": "Pilih jenis kebutuhan (Umum / Khusus), instansi, jabatan, dan unit penempatan. Unggah ijazah, transkrip, surat lamaran, pas foto, dan dokumen pendukung lain sesuai syarat instansi.",
+      "tips": [
+        "Cek kualifikasi pendidikan di pengumuman instansi — jurusan harus persis sesuai daftar.",
+        "IPK minimal umumnya 2,75 untuk D-III/S-1; cek syarat khusus tiap instansi.",
+        "Formasi cum laude butuh predikat 'dengan pujian' dan akreditasi A/unggul.",
+        "Formasi disabilitas butuh surat keterangan dokter pemerintah + video aktivitas harian.",
+        "Formasi putra/putri Papua butuh akta/surat kelahiran + surat keterangan kepala desa/suku."
+      ],
+      "docs": ["Ijazah asli", "Transkrip nilai", "Surat lamaran", "Pas foto", "KTP", "Dokumen khusus formasi (STR, surat dokter, SKCK bila diminta)"]
+    },
+    {
+      "n": 3,
+      "key": "administrasi",
+      "title": "Seleksi administrasi",
+      "window": "27 Nov 2026 – 4 Jan 2027; pengumuman 5–8 Jan 2027",
+      "what": "Panitia instansi memeriksa kelengkapan dan kesesuaian dokumen. Hasil: Memenuhi Syarat (MS) atau Tidak Memenuhi Syarat (TMS).",
+      "tips": [
+        "Dokumen buram, terpotong, atau tidak sesuai format adalah penyebab TMS paling umum.",
+        "Pastikan nama, NIK, dan tanggal lahir identik di semua dokumen."
+      ],
+      "docs": []
+    },
+    {
+      "n": 4,
+      "key": "sanggah",
+      "title": "Masa sanggah",
+      "window": "9–11 Jan 2027; jawab sanggah 9–13 Jan; pengumuman 14–16 Jan 2027",
+      "what": "Pelamar TMS bisa mengajukan sanggah lewat akun SSCASN. Instansi menjawab, lalu hasil pasca-sanggah diumumkan. Sanggah bukan kesempatan memperbaiki dokumen yang salah sejak awal.",
+      "tips": ["Ajukan sanggah hanya bila kesalahan memang di pihak panitia, bukan pada dokumen Anda."],
+      "docs": []
+    },
+    {
+      "n": 5,
+      "key": "skd",
+      "title": "SKD dengan CAT",
+      "window": "Pelaksanaan 2–21 Feb 2027; hasil 1–7 Mar 2027",
+      "what": "Tes 110 soal, 100 menit: TWK 30 soal, TIU 35 soal, TKP 45 soal. Nilai ambang batas formasi umum: TWK ≥ 65, TIU ≥ 80, TKP ≥ 166. Formasi cum laude: kumulatif ≥ 311 dengan TIU ≥ 85. Formasi disabilitas/Papua: kumulatif ≥ 286 dengan TIU ≥ 60.",
+      "tips": [
+        "TKP tidak punya jawaban salah: setiap pilihan bernilai 1–5. Kejar 5 di semua soal.",
+        "TIU punya bobot ambang tertinggi — latih deret angka dan silogisme sampai konsisten.",
+        "Lulus SKD lalu berperingkat maksimal 3× jumlah kebutuhan jabatan untuk lanjut SKB.",
+        "Nilai SKD 2024 boleh dipakai ulang bila NIK dan jenjang pendidikan sama, dan tidak ikut SKD 2026."
+      ],
+      "docs": ["Kartu peserta ujian"]
+    },
+    {
+      "n": 6,
+      "key": "skb",
+      "title": "SKB",
+      "window": "CAT 30 Mar – 6 Apr 2027; non-CAT 3–12 Apr 2027",
+      "what": "Seleksi Kompetensi Bidang sesuai jabatan yang dilamar: CAT teknis, ditambah tes tambahan seperti psikotes, wawancara, tes praktik kerja, atau tes kesamaptaan tergantung instansi. Bobot SKB 60% dari nilai akhir.",
+      "tips": [
+        "Materi SKB mengikuti standar kompetensi jabatan — pelajari tugas pokok jabatan yang Anda pilih.",
+        "Contoh bobot BPKP: SKB CAT 50%, psikotes 40%, wawancara 10% dari nilai SKB.",
+        "Kejaksaan memakai SKB CAT 50%, tes praktik kerja 40%, dan tambahan lain sesuai jabatan.",
+        "Cek komposisi SKB instansi Anda di pengumuman resmi — tiap instansi berbeda."
+      ],
+      "docs": ["Kartu peserta SKB", "Dokumen asli untuk verifikasi"]
+    },
+    {
+      "n": 7,
+      "key": "integrasi",
+      "title": "Integrasi nilai dan pengumuman akhir",
+      "window": "Integrasi 13–17 Apr 2027; pengumuman 15–20 Apr; pasca-sanggah 29 Apr – 2 Mei 2027",
+      "what": "Nilai akhir = 40% SKD + 60% SKB. Peringkat disusun per formasi; yang terbaik sesuai jumlah kebutuhan dinyatakan lulus.",
+      "tips": ["SKB berbobot lebih besar. Selisih kecil di SKD masih bisa dikejar di SKB."],
+      "docs": []
+    },
+    {
+      "n": 8,
+      "key": "drh",
+      "title": "Pengisian DRH",
+      "window": "3–17 Mei 2027",
+      "what": "Daftar Riwayat Hidup diisi di SSCASN, termasuk unggah ijazah asli dan dokumen persyaratan. Data harus benar — keterangan palsu bisa menggugurkan kelulusan meski sudah menjadi CPNS.",
+      "tips": ["Isi riwayat pendidikan dan pekerjaan secara lengkap dan jujur."],
+      "docs": ["Ijazah asli", "Transkrip asli", "Dokumen persyaratan instansi"]
+    },
+    {
+      "n": 9,
+      "key": "nip",
+      "title": "Usul penetapan NIP CPNS",
+      "window": "8–22 Mei 2027",
+      "what": "Instansi mengusulkan penetapan NIP ke BKN. Setelah NIP terbit, Anda resmi berstatus CPNS.",
+      "tips": ["Pantau pengumuman instansi; ketidakhadiran pada tahapan apa pun berarti gugur."],
+      "docs": []
+    },
+    {
+      "n": 10,
+      "key": "pns",
+      "title": "Dari CPNS ke PNS",
+      "window": "Setelah NIP terbit",
+      "what": "CPNS menjalani masa percobaan 1 tahun, mengikuti diklat dasar, dan dinilai kinerjanya. Bila memenuhi syarat, diangkat menjadi PNS dengan sumpah/janji jabatan.",
+      "tips": [
+        "Beberapa instansi menerapkan ikatan wajib kerja (mis. BPKP 5 tahun) dengan sanksi ganti rugi bila mengundurkan diri.",
+        "Simpan seluruh dokumen asli — verifikasi ulang bisa terjadi saat pengangkatan."
+      ],
+      "docs": []
+    }
+  ],
+  "rules": {
+    "weights": { "skd": 40, "skb": 60 },
+    "thresholds": {
+      "umum": { "twk": 65, "tiu": 80, "tkp": 166 },
+      "cumlaude": { "total": 311, "tiu": 85 },
+      "disabilitas_papua": { "total": 286, "tiu": 60 }
+    },
+    "skdFormat": { "questions": 110, "minutes": 100, "twk": 30, "tiu": 35, "tkp": 45 },
+    "rankingRule": "Lulus ambang batas lalu berperingkat maksimal 3× jumlah kebutuhan jabatan untuk mengikuti SKB",
+    "requirements": [
+      "WNI, usia 18–35 tahun saat mendaftar (jabatan tertentu maksimal 40 tahun)",
+      "Tidak pernah dipidana penjara ≥ 2 tahun",
+      "Bukan CPNS/PNS/TNI/Polri aktif",
+      "Tidak pernah diberhentikan tidak dengan hormat",
+      "Tidak menjadi anggota/pengurus partai politik",
+      "Kualifikasi pendidikan sesuai jabatan, IPK minimal 2,75 untuk D-III/S-1 (kecuali ditentukan lain)",
+      "Sehat jasmani dan rohani"
+    ]
+  },
+  "faq": [
+    {
+      "q": "Apakah pendaftaran CPNS dipungut biaya?",
+      "a": "Tidak. Seluruh tahapan seleksi gratis. Biaya akomodasi ditanggung peserta."
+    },
+    {
+      "q": "Bisa melamar berapa formasi?",
+      "a": "Satu akun hanya untuk satu formasi pada satu instansi. Memilih ulang hanya bisa selama masa pendaftaran belum ditutup."
+    },
+    {
+      "q": "Boleh pakai nilai SKD tahun lalu?",
+      "a": "Boleh memakai nilai SKD 2024 bila NIK dan jenjang pendidikan sama, memenuhi ambang batas 2026, dan lulus seleksi administrasi 2026. Jika memilih cara ini, tidak boleh ikut SKD 2026."
+    },
+    {
+      "q": "Kalau tidak hadir di satu tahapan?",
+      "a": "Dinyatakan gugur, tanpa pengecualian alasan."
+    },
+    {
+      "q": "Apa yang dinilai di SKB?",
+      "a": "Kompetensi teknis sesuai jabatan. Bentuknya bervariasi: CAT, psikotes, wawancara, praktik kerja, kesamaptaan — tergantung instansi."
+    }
+  ]
+}

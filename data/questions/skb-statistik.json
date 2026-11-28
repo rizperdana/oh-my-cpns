@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "statistik",
+  "label": "Statistik",
+  "questions": [
+    {
+      "id": "skb-statistik-0001",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 1,
+      "stem": "Rata-rata dari data 4, 6, 8, 10 adalah...",
+      "options": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "(4+6+8+10)/4 = 28/4 = 7."
+    },
+    {
+      "id": "skb-statistik-0002",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 1,
+      "stem": "Median dari 3, 5, 7, 9, 11 adalah...",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "8"
+      ],
+      "answer": 1,
+      "explanation": "Data terurut; nilai tengah (ke-3) adalah 7."
+    },
+    {
+      "id": "skb-statistik-0003",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 1,
+      "stem": "Modus data 2, 3, 3, 4, 5 adalah...",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "5"
+      ],
+      "answer": 2,
+      "explanation": "Modus adalah nilai yang paling sering muncul, yaitu 3."
+    },
+    {
+      "id": "skb-statistik-0004",
+      "topic": "Kelembagaan BPS",
+      "difficulty": 1,
+      "stem": "Badan Pusat Statistik bertanggung jawab langsung kepada...",
+      "options": [
+        "Menteri Keuangan",
+        "Gubernur",
+        "DPR",
+        "Presiden"
+      ],
+      "answer": 3,
+      "explanation": "BPS adalah lembaga pemerintah nonkementerian yang bertanggung jawab kepada Presiden."
+    },
+    {
+      "id": "skb-statistik-0005",
+      "topic": "Sensus",
+      "difficulty": 1,
+      "stem": "Sensus penduduk di Indonesia dilaksanakan setiap...",
+      "options": [
+        "10 tahun",
+        "5 tahun",
+        "tahun",
+        "20 tahun"
+      ],
+      "answer": 0,
+      "explanation": "Sensus penduduk dan pertanian diselenggarakan setiap 10 tahun."
+    },
+    {
+      "id": "skb-statistik-0006",
+      "topic": "Sampling",
+      "difficulty": 1,
+      "stem": "Sampel adalah...",
+      "options": [
+        "Seluruh populasi",
+        "Sebagian populasi yang dipilih untuk mewakili populasi",
+        "Data hasil sensus",
+        "Kesimpulan penelitian"
+      ],
+      "answer": 1,
+      "explanation": "Sampel memungkinkan inferensi tentang populasi secara efisien."
+    },
+    {
+      "id": "skb-statistik-0007",
+      "topic": "Jenis Data",
+      "difficulty": 1,
+      "stem": "Data kualitatif bersifat...",
+      "options": [
+        "Selalu angka",
+        "Hasil pengukuran",
+        "Kategorik dan tidak berupa angka murni",
+        "Hasil sensus"
+      ],
+      "answer": 2,
+      "explanation": "Data kualitatif berupa kategori/label seperti jenis kelamin."
+    },
+    {
+      "id": "skb-statistik-0008",
+      "topic": "Laju Pertumbuhan",
+      "difficulty": 1,
+      "stem": "Laju pertumbuhan penduduk dihitung dengan membandingkan...",
+      "options": [
+        "Angka kelahiran saja",
+        "Angka migrasi saja",
+        "Kepadatan",
+        "Jumlah penduduk akhir dan awal periode"
+      ],
+      "answer": 3,
+      "explanation": "Pertumbuhan = (Pt - P0)/P0, dipengaruhi kelahiran, kematian, dan migrasi."
+    },
+    {
+      "id": "skb-statistik-0009",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 2,
+      "stem": "Simpangan baku mengukur...",
+      "options": [
+        "Sebaran data terhadap rata-rata",
+        "Nilai tengah data",
+        "Nilai yang sering muncul",
+        "Jumlah data"
+      ],
+      "answer": 0,
+      "explanation": "Simpangan baku mengukur dispersi nilai di sekitar rata-rata."
+    },
+    {
+      "id": "skb-statistik-0010",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 2,
+      "stem": "Distribusi miring ke kanan umumnya memiliki...",
+      "options": [
+        "Rata-rata lebih kecil dari median",
+        "Rata-rata lebih besar dari median",
+        "Rata-rata sama dengan median",
+        "Tidak ada ekor"
+      ],
+      "answer": 1,
+      "explanation": "Ekor kanan menarik rata-rata ke atas, melebihi median."
+    },
+    {
+      "id": "skb-statistik-0011",
+      "topic": "Probabilitas",
+      "difficulty": 2,
+      "stem": "Peluang muncul angka genap pada pelemparan satu dadu adalah...",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 2,
+      "explanation": "Angka genap 2, 4, 6 dari 6 kemungkinan: 3/6 = 1/2."
+    },
+    {
+      "id": "skb-statistik-0012",
+      "topic": "Probabilitas",
+      "difficulty": 2,
+      "stem": "Peluang dua koin independen keduanya muncul gambar adalah...",
+      "options": [
+        "1/2",
+        "1/8",
+        "1",
+        "1/4"
+      ],
+      "answer": 3,
+      "explanation": "P(G) × P(G) = 1/2 × 1/2 = 1/4."
+    },
+    {
+      "id": "skb-statistik-0013",
+      "topic": "Distribusi",
+      "difficulty": 2,
+      "stem": "Distribusi binomial digunakan ketika...",
+      "options": [
+        "Jumlah percobaan tetap, dua hasil, peluang tetap, dan independen",
+        "Data kontinu",
+        "Sampel tanpa pengembalian",
+        "Variabel kategorik banyak"
+      ],
+      "answer": 0,
+      "explanation": "Ciri percobaan Bernoulli: n tetap, dua hasil, p konstan, independen."
+    },
+    {
+      "id": "skb-statistik-0014",
+      "topic": "Distribusi",
+      "difficulty": 2,
+      "stem": "Distribusi normal berbentuk...",
+      "options": [
+        "Miring ke kiri selalu",
+        "Simetris lonceng dengan mean, median, dan modus sama",
+        "Seragam",
+        "Eksponensial"
+      ],
+      "answer": 1,
+      "explanation": "Kurva normal simetris di sekitar mean yang sama dengan median dan modus."
+    },
+    {
+      "id": "skb-statistik-0015",
+      "topic": "Sampling",
+      "difficulty": 2,
+      "stem": "Simple random sampling memberikan...",
+      "options": [
+        "Peluang terbesar bagi unit terdekat",
+        "Pemilihan berdasarkan kuota",
+        "Peluang sama bagi setiap unit untuk terpilih",
+        "Pemilihan sukarela"
+      ],
+      "answer": 2,
+      "explanation": "Setiap unit memiliki peluang terpilih yang sama dan diketahui."
+    },
+    {
+      "id": "skb-statistik-0016",
+      "topic": "Sampling",
+      "difficulty": 2,
+      "stem": "Stratified sampling dilakukan dengan...",
+      "options": [
+        "Memilih sampel dari satu lokasi",
+        "Memilih sukarela",
+        "Memilih unit terdekat",
+        "Membagi populasi menjadi strata homogen lalu mengambil sampel tiap strata"
+      ],
+      "answer": 3,
+      "explanation": "Stratifikasi meningkatkan presisi dengan memastikan keterwakilan tiap strata."
+    },
+    {
+      "id": "skb-statistik-0017",
+      "topic": "Sampling",
+      "difficulty": 2,
+      "stem": "Cluster sampling efisien ketika...",
+      "options": [
+        "Kerangka sampel populasi tidak tersedia dan populasi tersebar",
+        "Populasi kecil",
+        "Semua unit homogen",
+        "Tidak ada biaya"
+      ],
+      "answer": 0,
+      "explanation": "Memilih klaster lalu menyensus/menyampel di dalamnya menghemat biaya."
+    },
+    {
+      "id": "skb-statistik-0018",
+      "topic": "Sampling",
+      "difficulty": 2,
+      "stem": "Sampling error dapat dikurangi dengan...",
+      "options": [
+        "Menambah bias",
+        "Memperbesar ukuran sampel dan desain yang tepat",
+        "Mengurangi sampel",
+        "Memilih sampel favorit"
+      ],
+      "answer": 1,
+      "explanation": "Ukuran sampel lebih besar menurunkan galat baku estimasi."
+    },
+    {
+      "id": "skb-statistik-0019",
+      "topic": "Sampling",
+      "difficulty": 2,
+      "stem": "Nonresponse bias terjadi ketika...",
+      "options": [
+        "Semua merespons",
+        "Sampel terlalu besar",
+        "Kelompok yang tidak merespons berbeda karakteristik dengan yang merespons",
+        "Kuesioner terlalu pendek"
+      ],
+      "answer": 2,
+      "explanation": "Perbedaan sistematis antara responden dan nonresponden menimbulkan bias."
+    },
+    {
+      "id": "skb-statistik-0020",
+      "topic": "Sensus vs Survei",
+      "difficulty": 2,
+      "stem": "Keunggulan sensus dibanding survei adalah...",
+      "options": [
+        "Biaya lebih murah",
+        "Pelaksanaan lebih cepat",
+        "Data lebih rinci",
+        "Cakupan lengkap seluruh unit populasi"
+      ],
+      "answer": 3,
+      "explanation": "Sensus mendata seluruh populasi sehingga tidak ada sampling error."
+    },
+    {
+      "id": "skb-statistik-0021",
+      "topic": "Indeks",
+      "difficulty": 2,
+      "stem": "Indeks harga konsumen mengukur...",
+      "options": [
+        "Perubahan harga barang dan jasa yang dikonsumsi rumah tangga",
+        "Nilai ekspor",
+        "Jumlah penduduk",
+        "Produksi pangan"
+      ],
+      "answer": 0,
+      "explanation": "IHK mengukur perubahan harga keranjang konsumsi rumah tangga."
+    },
+    {
+      "id": "skb-statistik-0022",
+      "topic": "Indeks",
+      "difficulty": 2,
+      "stem": "Inflasi dihitung dari...",
+      "options": [
+        "Nilai tukar",
+        "Perubahan indeks harga konsumen antarperiode",
+        "Jumlah uang beredar saja",
+        "PDB nominal"
+      ],
+      "answer": 1,
+      "explanation": "Laju inflasi adalah persentase perubahan IHK."
+    },
+    {
+      "id": "skb-statistik-0023",
+      "topic": "Pendapatan Nasional",
+      "difficulty": 2,
+      "stem": "Produk Domestik Bruto mengukur...",
+      "options": [
+        "Pendapatan warga negara di luar negeri",
+        "Jumlah ekspor neto",
+        "Nilai barang dan jasa akhir yang diproduksi dalam wilayah domestik pada periode tertentu",
+        "Investasi asing"
+      ],
+      "answer": 2,
+      "explanation": "PDB mencakup produksi dalam batas wilayah domestik."
+    },
+    {
+      "id": "skb-statistik-0024",
+      "topic": "Pertumbuhan Ekonomi",
+      "difficulty": 2,
+      "stem": "Laju pertumbuhan ekonomi riil dihitung dari...",
+      "options": [
+        "Perubahan PDB nominal",
+        "Nilai ekspor",
+        "Tingkat pengangguran",
+        "Perubahan PDB atas dasar harga konstan"
+      ],
+      "answer": 3,
+      "explanation": "Harga konstan menghilangkan pengaruh inflasi."
+    },
+    {
+      "id": "skb-statistik-0025",
+      "topic": "Jenis Data",
+      "difficulty": 2,
+      "stem": "Data primer adalah data yang...",
+      "options": [
+        "Dikumpulkan langsung oleh pengumpul data dari sumber pertama",
+        "Sudah diolah pihak lain",
+        "Berasal dari publikasi",
+        "Merupakan data sekunder"
+      ],
+      "answer": 0,
+      "explanation": "Data primer diperoleh langsung melalui wawancara, observasi, atau kuesioner."
+    },
+    {
+      "id": "skb-statistik-0026",
+      "topic": "Kualitas Data",
+      "difficulty": 2,
+      "stem": "Prinsip kualitas data BPS antara lain...",
+      "options": [
+        "Keragaman tanpa standar",
+        "Akurasi, kelengkapan, ketepatan waktu, dan konsistensi",
+        "Kerahasiaan diabaikan",
+        "Biaya minimum"
+      ],
+      "answer": 1,
+      "explanation": "Dimensi mutu data menjaga kepercayaan pengguna."
+    },
+    {
+      "id": "skb-statistik-0027",
+      "topic": "Kerahasiaan",
+      "difficulty": 2,
+      "stem": "Data statistik individu yang dikumpulkan BPS bersifat...",
+      "options": [
+        "Terbuka untuk umum",
+        "Dijual",
+        "Rahasia dan hanya disajikan dalam bentuk agregat",
+        "Boleh dipublikasikan per responden"
+      ],
+      "answer": 2,
+      "explanation": "Kerahasiaan responden dilindungi dan data disajikan agregat."
+    },
+    {
+      "id": "skb-statistik-0028",
+      "topic": "Sensus Ekonomi",
+      "difficulty": 2,
+      "stem": "Sensus Ekonomi 2026 dilaksanakan untuk...",
+      "options": [
+        "Menghitung penduduk",
+        "Mengukur inflasi",
+        "Mendata sekolah",
+        "Memperoleh data lengkap kegiatan usaha ekonomi"
+      ],
+      "answer": 3,
+      "explanation": "SE2026 mendata seluruh unit usaha sebagai basis statistik ekonomi."
+    },
+    {
+      "id": "skb-statistik-0029",
+      "topic": "Regresi",
+      "difficulty": 2,
+      "stem": "Koefisien determinasi R² menunjukkan...",
+      "options": [
+        "Proporsi variasi variabel terikat yang dijelaskan model",
+        "Arah hubungan",
+        "Nilai konstanta",
+        "Jumlah sampel"
+      ],
+      "answer": 0,
+      "explanation": "R² mengukur seberapa besar variasi Y dijelaskan oleh model."
+    },
+    {
+      "id": "skb-statistik-0030",
+      "topic": "Korelasi",
+      "difficulty": 2,
+      "stem": "Nilai korelasi -0,8 menunjukkan...",
+      "options": [
+        "Hubungan positif kuat",
+        "Hubungan negatif kuat",
+        "Tidak ada hubungan",
+        "Kesalahan hitung"
+      ],
+      "answer": 1,
+      "explanation": "Tanda negatif menunjukkan arah berlawanan; 0,8 tergolong kuat."
+    },
+    {
+      "id": "skb-statistik-0031",
+      "topic": "Statistik Deskriptif",
+      "difficulty": 3,
+      "stem": "Simpangan baku populasi data 2, 4, 4, 6, 9 adalah sekitar...",
+      "options": [
+        "5,6",
+        "2,8",
+        "2,37",
+        "1,5"
+      ],
+      "answer": 2,
+      "explanation": "Mean 5; ragam = 28/5 = 5,6; simpangan baku = √5,6 ≈ 2,37."
+    },
+    {
+      "id": "skb-statistik-0032",
+      "topic": "Probabilitas",
+      "difficulty": 3,
+      "stem": "Jika P(A)=0,3 dan P(B|A)=0,5, maka P(A∩B) adalah...",
+      "options": [
+        "0,8",
+        "0,6",
+        "0,2",
+        "0,15"
+      ],
+      "answer": 3,
+      "explanation": "P(A∩B) = P(A) × P(B|A) = 0,3 × 0,5 = 0,15."
+    },
+    {
+      "id": "skb-statistik-0033",
+      "topic": "Distribusi",
+      "difficulty": 3,
+      "stem": "Peluang tepat 2 sukses dari 3 percobaan dengan p=0,5 adalah...",
+      "options": [
+        "0,375",
+        "0,5",
+        "0,125",
+        "0,25"
+      ],
+      "answer": 0,
+      "explanation": "C(3,2)(0,5)²(0,5) = 3 × 0,125 = 0,375."
+    },
+    {
+      "id": "skb-statistik-0034",
+      "topic": "Distribusi",
+      "difficulty": 3,
+      "stem": "Nilai z = (x-μ)/σ mengubah data menjadi...",
+      "options": [
+        "Distribusi binomial",
+        "Distribusi normal standar dengan mean 0 dan simpangan baku 1",
+        "Data asli",
+        "Indeks"
+      ],
+      "answer": 1,
+      "explanation": "Standardisasi menghasilkan skor z dengan mean 0 dan ragam 1."
+    },
+    {
+      "id": "skb-statistik-0035",
+      "topic": "Distribusi",
+      "difficulty": 3,
+      "stem": "Menurut teorema limit pusat, distribusi rata-rata sampel cenderung normal bila...",
+      "options": [
+        "Populasi normal saja",
+        "Sampel kecil",
+        "Ukuran sampel cukup besar",
+        "Variabel kategorik"
+      ],
+      "answer": 2,
+      "explanation": "Untuk n besar, distribusi mean mendekati normal terlepas bentuk populasi."
+    },
+    {
+      "id": "skb-statistik-0036",
+      "topic": "Sampling",
+      "difficulty": 3,
+      "stem": "Margin of error berbanding terbalik dengan...",
+      "options": [
+        "Rata-rata",
+        "Varians populasi",
+        "Tingkat kepercayaan",
+        "Akar ukuran sampel"
+      ],
+      "answer": 3,
+      "explanation": "MoE ≈ z·σ/√n; memperbesar n memperkecil margin galat."
+    },
+    {
+      "id": "skb-statistik-0037",
+      "topic": "Indeks",
+      "difficulty": 3,
+      "stem": "Indeks berantai digunakan untuk...",
+      "options": [
+        "Menghubungkan perubahan antarperiode berurutan",
+        "Menghitung rata-rata",
+        "Mengukur korelasi",
+        "Menguji hipotesis"
+      ],
+      "answer": 0,
+      "explanation": "Indeks berantai mengaitkan indeks periode berurutan menjadi deret panjang."
+    },
+    {
+      "id": "skb-statistik-0038",
+      "topic": "Pendapatan Nasional",
+      "difficulty": 3,
+      "stem": "Deflator PDB diperoleh dari...",
+      "options": [
+        "Rasio ekspor impor",
+        "Rasio PDB nominal terhadap PDB riil",
+        "Jumlah penduduk",
+        "Indeks harga saham"
+      ],
+      "answer": 1,
+      "explanation": "Deflator = (PDB nominal/PDB riil) × 100, mengukur harga secara menyeluruh."
+    },
+    {
+      "id": "skb-statistik-0039",
+      "topic": "Regresi",
+      "difficulty": 3,
+      "stem": "Asumsi klasik regresi linear antara lain...",
+      "options": [
+        "Multikolinearitas sempurna",
+        "Heteroskedastisitas",
+        "Linearitas, homoskedastisitas, dan tidak ada autokorelasi",
+        "Data kategorik"
+      ],
+      "answer": 2,
+      "explanation": "Pelanggaran asumsi dapat membuat estimasi tidak efisien atau bias."
+    },
+    {
+      "id": "skb-statistik-0040",
+      "topic": "Sampling",
+      "difficulty": 3,
+      "stem": "Sampling sistematis dilakukan dengan...",
+      "options": [
+        "Memilih semua unit",
+        "Memilih secara sukarela",
+        "Membagi strata",
+        "Memilih unit setiap interval k setelah titik awal acak"
+      ],
+      "answer": 3,
+      "explanation": "Interval k = N/n dengan titik awal acak mencegah bias pemilihan."
+    }
+  ]
+}

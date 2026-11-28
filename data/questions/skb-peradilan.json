@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "peradilan",
+  "label": "Peradilan",
+  "questions": [
+    {
+      "id": "skb-peradilan-0001",
+      "topic": "Kekuasaan Kehakiman",
+      "difficulty": 1,
+      "stem": "Kekuasaan kehakiman di Indonesia dilaksanakan oleh...",
+      "options": [
+        "Presiden atas nama rakyat",
+        "Dewan Perwakilan Rakyat",
+        "Komisi Yudisial",
+        "Mahkamah Agung dan badan peradilan di bawahnya serta Mahkamah Konstitusi"
+      ],
+      "answer": 3,
+      "explanation": "UU 48/2009 menegaskan kekuasaan kehakiman dilaksanakan oleh MA, badan peradilan di bawahnya, dan MK."
+    },
+    {
+      "id": "skb-peradilan-0002",
+      "topic": "Kekuasaan Kehakiman",
+      "difficulty": 1,
+      "stem": "Prinsip yang menyatakan hakim tidak boleh memihak dalam pemeriksaan dan penyelesaian perkara disebut...",
+      "options": [
+        "subrogasi",
+        "aksesori",
+        "imparsialitas",
+        "litigasi"
+      ],
+      "answer": 2,
+      "explanation": "Imparsialitas menjamin hakim memeriksa perkara secara adil tanpa memihak salah satu pihak."
+    },
+    {
+      "id": "skb-peradilan-0003",
+      "topic": "MA & Badan Peradilan",
+      "difficulty": 1,
+      "stem": "Mahkamah Agung sebagai badan peradilan tertinggi bertugas antara lain melakukan...",
+      "options": [
+        "mengangkat menteri",
+        "pengujian peraturan perundang-undangan di bawah undang-undang",
+        "menetapkan anggaran negara",
+        "mengajukan RUU"
+      ],
+      "answer": 1,
+      "explanation": "MA menguji peraturan di bawah undang-undang dan melakukan pengawasan tertinggi terhadap peradilan."
+    },
+    {
+      "id": "skb-peradilan-0004",
+      "topic": "MA & Badan Peradilan",
+      "difficulty": 1,
+      "stem": "Badan peradilan yang berwenang memeriksa perkara pidana dan perdata pada tingkat pertama adalah...",
+      "options": [
+        "Pengadilan Negeri",
+        "Pengadilan Tinggi",
+        "Mahkamah Agung",
+        "Pengadilan Agama"
+      ],
+      "answer": 0,
+      "explanation": "Pengadilan Negeri merupakan peradilan umum tingkat pertama untuk perkara pidana dan perdata."
+    },
+    {
+      "id": "skb-peradilan-0005",
+      "topic": "Acara Pidana",
+      "difficulty": 1,
+      "stem": "Tahap penyelidikan dalam proses pidana bertujuan untuk mencari dan menemukan...",
+      "options": [
+        "putusan hakim",
+        "bukti di pengadilan",
+        "permohonan banding",
+        "peristiwa pidana dan terduga pelaku"
+      ],
+      "answer": 3,
+      "explanation": "Penyelidikan mengumpulkan keterangan awal untuk menemukan peristiwa pidana dan tersangka."
+    },
+    {
+      "id": "skb-peradilan-0006",
+      "topic": "Acara Pidana",
+      "difficulty": 1,
+      "stem": "Asas praduga tak bersalah (presumption of innocence) dalam acara pidana menuntut...",
+      "options": [
+        "jaksa wajib menahan tersangka sejak awal",
+        "hakim boleh memvonis tanpa bukti",
+        "tersangka dianggap tidak bersalah sampai putusan pengadilan yang berkekuatan hukum tetap",
+        "tersangka wajib membuktikan dirinya tidak bersalah"
+      ],
+      "answer": 2,
+      "explanation": "Praduga tak bersalah melindungi hak asasi tersangka selama proses pidana."
+    },
+    {
+      "id": "skb-peradilan-0007",
+      "topic": "Acara Perdata",
+      "difficulty": 1,
+      "stem": "Gugatan perdata diajukan oleh penggugat kepada...",
+      "options": [
+        "notaris",
+        "pengadilan negeri yang berwenang",
+        "kepolisian",
+        "jaksa penuntut umum"
+      ],
+      "answer": 1,
+      "explanation": "Gugatan perdata diajukan ke pengadilan yang berwenang sesuai asas actor sequitur forum rei."
+    },
+    {
+      "id": "skb-peradilan-0008",
+      "topic": "Acara Perdata",
+      "difficulty": 1,
+      "stem": "Bukti tertulis yang sah dalam acara perdata harus...",
+      "options": [
+        "asli atau salinan yang dikuatkan",
+        "berupa kesaksian lisan saja",
+        "berupa opini ahli tanpa data",
+        "disampaikan tanpa saksi"
+      ],
+      "answer": 0,
+      "explanation": "Bukti tertulis sah harus asli atau salinan yang dilegalisasi sesuai ketentuan."
+    },
+    {
+      "id": "skb-peradilan-0009",
+      "topic": "Administrasi Perkara",
+      "difficulty": 2,
+      "stem": "Panitera pengadilan bertugas antara lain...",
+      "options": [
+        "mengambil keputusan perkara",
+        "menuntut terdakwa",
+        "mengangkat saksi",
+        "membantu hakim dalam administrasi perkara dan pencatatan"
+      ],
+      "answer": 3,
+      "explanation": "Panitera menangani administrasi perkara, pencatatan, dan penyimpanan berkas."
+    },
+    {
+      "id": "skb-peradilan-0010",
+      "topic": "e-Court",
+      "difficulty": 2,
+      "stem": "Sistem e-Court memungkinkan pengajuan perkara dan persidangan dilakukan...",
+      "options": [
+        "melalui surat fisik ke panitera",
+        "melalui media sosial",
+        "secara elektronik melalui sistem pengadilan",
+        "hanya secara lisan di ruang sidang"
+      ],
+      "answer": 2,
+      "explanation": "e-Court memfasilitasi registrasi, pembayaran, dan persidangan elektronik untuk meningkatkan efisiensi."
+    },
+    {
+      "id": "skb-peradilan-0011",
+      "topic": "Kode Etik Hakim",
+      "difficulty": 2,
+      "stem": "Kode etik hakim menuntut hakim bersikap...",
+      "options": [
+        "menolak perkara yang sulit",
+        "menjaga kemandirian, integritas, dan perilaku yang terhormat",
+        "mengikuti keinginan pihak berperkara",
+        "memprioritaskan kecepatan putusan di atas keadilan"
+      ],
+      "answer": 1,
+      "explanation": "Kode etik hakim mengatur perilaku hakim agar tetap independen, jujur, dan profesional."
+    },
+    {
+      "id": "skb-peradilan-0012",
+      "topic": "Alternatif Penyelesaian Sengketa",
+      "difficulty": 2,
+      "stem": "Penyelesaian sengketa di luar pengadilan yang melibatkan pihak ketiga netral disebut...",
+      "options": [
+        "mediasi",
+        "litigasi",
+        "eksekusi",
+        "kasasi"
+      ],
+      "answer": 0,
+      "explanation": "Mediasi menggunakan mediator netral untuk membantu pihak mencapai kesepakatan."
+    },
+    {
+      "id": "skb-peradilan-0013",
+      "topic": "Kekuasaan Kehakiman",
+      "difficulty": 2,
+      "stem": "Komisi Yudisial berwenang antara lain...",
+      "options": [
+        "mengadili perkara",
+        "membuat undang-undang",
+        "menetapkan anggaran pengadilan",
+        "mengusulkan pengangkatan hakim agung dan menjaga perilaku hakim"
+      ],
+      "answer": 3,
+      "explanation": "Komisi Yudisial mengusulkan pengangkatan hakim agung dan melakukan pengawasan perilaku hakim."
+    },
+    {
+      "id": "skb-peradilan-0014",
+      "topic": "Kekuasaan Kehakiman",
+      "difficulty": 2,
+      "stem": "Prinsip non-intervensi dalam kekuasaan kehakiman berarti...",
+      "options": [
+        "hakim bebas dari kewajiban hukum",
+        "pihak berperkara dapat memilih hakim",
+        "tidak ada pihak yang boleh memengaruhi putusan hakim",
+        "pengadilan tidak boleh menolak perkara"
+      ],
+      "answer": 2,
+      "explanation": "Non-intervensi melindungi independensi hakim dari pengaruh eksekutif, legislatif, atau pihak lain."
+    },
+    {
+      "id": "skb-peradilan-0015",
+      "topic": "MA & Badan Peradilan",
+      "difficulty": 2,
+      "stem": "Badan peradilan yang khusus memeriksa perkara perdata agama adalah...",
+      "options": [
+        "Pengadilan Hubungan Industrial",
+        "Pengadilan Agama",
+        "Pengadilan Tata Usaha Negara",
+        "Pengadilan Militer"
+      ],
+      "answer": 1,
+      "explanation": "Pengadilan Agama memeriksa perkara perdata bagi umat Islam, seperti perceraian dan waris."
+    },
+    {
+      "id": "skb-peradilan-0016",
+      "topic": "MA & Badan Peradilan",
+      "difficulty": 2,
+      "stem": "Pengadilan Tinggi berkedudukan di...",
+      "options": [
+        "ibu kota provinsi",
+        "ibu kota kabupaten",
+        "ibu kota kecamatan",
+        "ibu kota negara"
+      ],
+      "answer": 0,
+      "explanation": "Pengadilan Tinggi merupakan peradilan tingkat banding di ibu kota provinsi."
+    },
+    {
+      "id": "skb-peradilan-0017",
+      "topic": "Acara Pidana",
+      "difficulty": 2,
+      "stem": "Penahanan tersangka hanya dapat dilakukan apabila...",
+      "options": [
+        "jaksa memerintahkan tanpa bukti",
+        "hakim menolak perkara",
+        "tersangka meminta penahanan",
+        "terdapat alasan yang cukup dan syarat yang ditentukan undang-undang"
+      ],
+      "answer": 3,
+      "explanation": "Penahanan mensyaratkan alasan kuat dan ketentuan hukum acara pidana untuk mencegah penyalahgunaan."
+    },
+    {
+      "id": "skb-peradilan-0018",
+      "topic": "Acara Pidana",
+      "difficulty": 2,
+      "stem": "Jaksa penuntut umum bertugas menyusun dan membacakan...",
+      "options": [
+        "surat gugatan",
+        "akta kelahiran",
+        "surat dakwaan",
+        "putusan hakim"
+      ],
+      "answer": 2,
+      "explanation": "Surat dakwaan memuat perbuatan yang didakwakan kepada terdakwa dalam persidangan."
+    },
+    {
+      "id": "skb-peradilan-0019",
+      "topic": "Acara Pidana",
+      "difficulty": 2,
+      "stem": "Pembelaan terdakwa yang disampaikan secara lisan atau tertulis setelah pembacaan dakwaan disebut...",
+      "options": [
+        "konklusi",
+        "eksepsi",
+        "replik",
+        "duplik"
+      ],
+      "answer": 1,
+      "explanation": "Eksepsi merupakan pembelaan awal terdakwa atas formalitas atau kewenangan pengadilan."
+    },
+    {
+      "id": "skb-peradilan-0020",
+      "topic": "Acara Perdata",
+      "difficulty": 2,
+      "stem": "Mediasi wajib dilakukan dalam perkara perdata sebelum pemeriksaan pokok perkara, kecuali...",
+      "options": [
+        "perkara yang dikecualikan undang-undang",
+        "semua perkara",
+        "perkara yang sudah selesai",
+        "perkara tanpa saksi"
+      ],
+      "answer": 0,
+      "explanation": "Perma mengatur mediasi wajib, namun ada pengecualian untuk perkara tertentu."
+    },
+    {
+      "id": "skb-peradilan-0021",
+      "topic": "Acara Perdata",
+      "difficulty": 2,
+      "stem": "Putusan pengadilan yang memutus perkara secara definitif dan mengakhiri proses pemeriksaan disebut putusan...",
+      "options": [
+        "interlokutori",
+        "sela",
+        "provisi",
+        "final"
+      ],
+      "answer": 3,
+      "explanation": "Putusan final mengakhiri perkara, sedangkan putusan sela atau interlokutori bersifat sementara."
+    },
+    {
+      "id": "skb-peradilan-0022",
+      "topic": "Acara Perdata",
+      "difficulty": 2,
+      "stem": "Eksekusi putusan perdata dilakukan oleh...",
+      "options": [
+        "kepolisian tanpa perintah",
+        "notaris",
+        "pengadilan yang memutus perkara",
+        "jaksa penuntut umum"
+      ],
+      "answer": 2,
+      "explanation": "Pengadilan yang memutus perkara berwenang melakukan eksekusi dengan bantuan juru sita."
+    },
+    {
+      "id": "skb-peradilan-0023",
+      "topic": "Administrasi Perkara",
+      "difficulty": 2,
+      "stem": "Berkas perkara yang telah memperoleh kekuatan hukum tetap disimpan di...",
+      "options": [
+        "kantor polisi",
+        "arsip pengadilan sesuai ketentuan",
+        "panitera pribadi",
+        "rumah hakim"
+      ],
+      "answer": 1,
+      "explanation": "Berkas perkara yang inkrah disimpan sebagai arsip pengadilan sesuai ketentuan."
+    },
+    {
+      "id": "skb-peradilan-0024",
+      "topic": "Administrasi Perkara",
+      "difficulty": 2,
+      "stem": "Juru sita bertugas antara lain...",
+      "options": [
+        "menyampaikan surat panggilan dan melakukan sita",
+        "mengambil keputusan perkara",
+        "menuntut terdakwa",
+        "membuat putusan"
+      ],
+      "answer": 0,
+      "explanation": "Juru sita menyampaikan panggilan, melakukan sita, dan membantu eksekusi putusan."
+    },
+    {
+      "id": "skb-peradilan-0025",
+      "topic": "Administrasi Perkara",
+      "difficulty": 2,
+      "stem": "Surat panggilan kepada terdakwa harus disampaikan paling lambat...",
+      "options": [
+        "setelah putusan",
+        "sebelum gugatan diajukan",
+        "setelah banding",
+        "sesuai jadwal persidangan yang ditetapkan"
+      ],
+      "answer": 3,
+      "explanation": "Panggilan disampaikan sebelum persidangan agar terdakwa dapat hadir dan mempersiapkan pembelaan."
+    },
+    {
+      "id": "skb-peradilan-0026",
+      "topic": "e-Court",
+      "difficulty": 2,
+      "stem": "Manfaat utama e-Court bagi pencari keadilan adalah...",
+      "options": [
+        "menghilangkan bukti tertulis",
+        "memperberat biaya perkara",
+        "mempercepat akses dan meningkatkan transparansi layanan pengadilan",
+        "menghapus peran hakim"
+      ],
+      "answer": 2,
+      "explanation": "e-Court meningkatkan akses, efisiensi, dan transparansi layanan peradilan."
+    },
+    {
+      "id": "skb-peradilan-0027",
+      "topic": "e-Court",
+      "difficulty": 2,
+      "stem": "Persidangan elektronik dalam e-Court tetap menjamin...",
+      "options": [
+        "pengabaian bukti",
+        "hak pihak untuk didengar dan asas peradilan yang adil",
+        "penghapusan pembelaan",
+        "penolakan saksi"
+      ],
+      "answer": 1,
+      "explanation": "Persidangan elektronik harus memenuhi asas peradilan yang adil dan hak pihak untuk didengar."
+    },
+    {
+      "id": "skb-peradilan-0028",
+      "topic": "Kode Etik Hakim",
+      "difficulty": 2,
+      "stem": "Hakim dilarang menerima hadiah atau pemberian dari pihak berperkara karena...",
+      "options": [
+        "dapat menimbulkan konflik kepentingan dan merusak integritas",
+        "meningkatkan efisiensi",
+        "mempercepat putusan",
+        "tidak diperlukan izin"
+      ],
+      "answer": 0,
+      "explanation": "Penerimaan hadiah berpotensi memengaruhi independensi dan integritas hakim."
+    },
+    {
+      "id": "skb-peradilan-0029",
+      "topic": "Kode Etik Hakim",
+      "difficulty": 2,
+      "stem": "Hakim yang melanggar kode etik dapat dikenai sanksi oleh...",
+      "options": [
+        "DPR",
+        "Presiden",
+        "kepolisian",
+        "Komisi Yudisial dan/atau Mahkamah Agung sesuai kewenangan"
+      ],
+      "answer": 3,
+      "explanation": "KY dan MA berwenang mengawasi perilaku hakim sesuai UU 48/2009 dan UU KY."
+    },
+    {
+      "id": "skb-peradilan-0030",
+      "topic": "Alternatif Penyelesaian Sengketa",
+      "difficulty": 2,
+      "stem": "Arbitrase menghasilkan putusan yang...",
+      "options": [
+        "dapat diabaikan",
+        "selalu diajukan banding ke pengadilan",
+        "mengikat para pihak dan dapat dieksekusi",
+        "hanya bersifat anjuran"
+      ],
+      "answer": 2,
+      "explanation": "Putusan arbitrase bersifat final dan mengikat, dapat dieksekusi setelah pendaftaran ke pengadilan."
+    },
+    {
+      "id": "skb-peradilan-0031",
+      "topic": "Alternatif Penyelesaian Sengketa",
+      "difficulty": 3,
+      "stem": "Konsiliasi berbeda dengan mediasi karena konsiliator...",
+      "options": [
+        "menetapkan putusan",
+        "dapat memberikan usulan penyelesaian",
+        "hanya memfasilitasi tanpa usulan",
+        "mengadili sengketa"
+      ],
+      "answer": 1,
+      "explanation": "Dalam konsiliasi, konsiliator aktif memberi usulan; mediasi fokus pada fasilitasi pihak."
+    },
+    {
+      "id": "skb-peradilan-0032",
+      "topic": "Kekuasaan Kehakiman",
+      "difficulty": 3,
+      "stem": "Asas peradilan yang adil (due process of law) menuntut...",
+      "options": [
+        "pemeriksaan perkara secara adil, terbuka, dan impartial",
+        "penyelesaian perkara tanpa bukti",
+        "penolakan pembelaan",
+        "eksekusi tanpa putusan"
+      ],
+      "answer": 0,
+      "explanation": "Due process menjamin pemeriksaan yang adil, terbuka, dan sesuai hukum."
+    },
+    {
+      "id": "skb-peradilan-0033",
+      "topic": "MA & Badan Peradilan",
+      "difficulty": 3,
+      "stem": "Pengadilan Hubungan Industrial berwenang memeriksa sengketa...",
+      "options": [
+        "perkara pidana umum",
+        "perkara tata usaha negara",
+        "perkara agama",
+        "hubungan kerja antara pekerja dan pengusaha"
+      ],
+      "answer": 3,
+      "explanation": "PHI memeriksa sengketa hubungan industrial antara pekerja/buruh dan pengusaha."
+    },
+    {
+      "id": "skb-peradilan-0034",
+      "topic": "Acara Pidana",
+      "difficulty": 3,
+      "stem": "Restorative justice dalam acara pidana menekankan...",
+      "options": [
+        "penahanan tanpa batas",
+        "pengabaian korban",
+        "pemulihan hubungan dan tanggung jawab pelaku kepada korban",
+        "pembalasan maksimal"
+      ],
+      "answer": 2,
+      "explanation": "Restorative justice fokus pada pemulihan, dialog, dan tanggung jawab pelaku terhadap korban."
+    },
+    {
+      "id": "skb-peradilan-0035",
+      "topic": "Acara Perdata",
+      "difficulty": 3,
+      "stem": "Rekonvensi dalam acara perdata adalah...",
+      "options": [
+        "eksekusi",
+        "gugatan balik dari tergugat kepada penggugat",
+        "pembatalan gugatan",
+        "banding"
+      ],
+      "answer": 1,
+      "explanation": "Rekonvensi memungkinkan tergugat mengajukan gugatan balik dalam perkara yang sama."
+    },
+    {
+      "id": "skb-peradilan-0036",
+      "topic": "Administrasi Perkara",
+      "difficulty": 3,
+      "stem": "Kekuatan hukum tetap (inkracht) suatu putusan berarti...",
+      "options": [
+        "putusan tidak dapat diubah melalui upaya hukum biasa",
+        "putusan dapat banding kapan saja",
+        "putusan bersifat sementara",
+        "putusan harus dieksekusi otomatis"
+      ],
+      "answer": 0,
+      "explanation": "Inkracht berarti putusan telah final dan tidak dapat diupayakan banding/kasasi lagi."
+    },
+    {
+      "id": "skb-peradilan-0037",
+      "topic": "e-Court",
+      "difficulty": 3,
+      "stem": "Keamanan data dalam e-Court dijaga melalui...",
+      "options": [
+        "publikasi terbuka tanpa batas",
+        "penghapusan log",
+        "akses anonim",
+        "sistem keamanan informasi dan autentikasi pengguna"
+      ],
+      "answer": 3,
+      "explanation": "e-Court menggunakan autentikasi dan keamanan informasi untuk melindungi data perkara."
+    },
+    {
+      "id": "skb-peradilan-0038",
+      "topic": "Kode Etik Hakim",
+      "difficulty": 3,
+      "stem": "Hakim wajib menghindari konflik kepentingan dengan cara...",
+      "options": [
+        "melanjutkan pemeriksaan dengan alasan efisiensi",
+        "menunda perkara tanpa alasan",
+        "mengundurkan diri bila ada hubungan atau kepentingan pribadi",
+        "meminta izin pihak berperkara"
+      ],
+      "answer": 2,
+      "explanation": "Hakim harus mengundurkan diri bila ada konflik kepentingan untuk menjaga objektivitas."
+    },
+    {
+      "id": "skb-peradilan-0039",
+      "topic": "Alternatif Penyelesaian Sengketa",
+      "difficulty": 3,
+      "stem": "Mediasi yang gagal dalam perkara perdata menyebabkan...",
+      "options": [
+        "eksekusi langsung",
+        "perkara dilanjutkan pemeriksaannya oleh pengadilan",
+        "putusan otomatis",
+        "penghapusan gugatan"
+      ],
+      "answer": 1,
+      "explanation": "Jika mediasi gagal, pengadilan melanjutkan pemeriksaan pokok perkara."
+    },
+    {
+      "id": "skb-peradilan-0040",
+      "topic": "Alternatif Penyelesaian Sengketa",
+      "difficulty": 3,
+      "stem": "Negosiasi sebagai penyelesaian sengketa ditandai oleh...",
+      "options": [
+        "komunikasi langsung antara pihak tanpa pihak ketiga",
+        "penunjukan arbiter",
+        "putusan hakim",
+        "mediasi wajib"
+      ],
+      "answer": 0,
+      "explanation": "Negosiasi dilakukan langsung oleh para pihak tanpa intervensi pihak ketiga."
+    }
+  ]
+}

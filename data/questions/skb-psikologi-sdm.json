@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "psikologi-sdm",
+  "label": "Psikologi SDM",
+  "questions": [
+    {
+      "id": "skb-psikologi-sdm-0001",
+      "topic": "Rekrutmen",
+      "difficulty": 1,
+      "stem": "Tujuan rekrutmen adalah...",
+      "options": [
+        "Menarik kandidat yang memenuhi kualifikasi untuk mengisi jabatan",
+        "Menghukum pegawai",
+        "Menilai kinerja",
+        "Menetapkan gaji"
+      ],
+      "answer": 0,
+      "explanation": "Rekrutmen menyediakan pool pelamar yang sesuai kebutuhan jabatan."
+    },
+    {
+      "id": "skb-psikologi-sdm-0002",
+      "topic": "Seleksi",
+      "difficulty": 1,
+      "stem": "Seleksi berbeda dari rekrutmen karena seleksi...",
+      "options": [
+        "Menarik pelamar",
+        "Memilih kandidat terbaik dari pool pelamar",
+        "Mengumumkan lowongan",
+        "Membuat iklan"
+      ],
+      "answer": 1,
+      "explanation": "Seleksi menyaring; rekrutmen menarik pelamar."
+    },
+    {
+      "id": "skb-psikologi-sdm-0003",
+      "topic": "Kompetensi ASN",
+      "difficulty": 1,
+      "stem": "Kompetensi ASN meliputi...",
+      "options": [
+        "Hanya teknis",
+        "Hanya akademik",
+        "Kompetensi teknis, manajerial, dan sosial kultural",
+        "Hanya fisik"
+      ],
+      "answer": 2,
+      "explanation": "Manajemen ASN berbasis kompetensi teknis, manajerial, dan sosial kultural."
+    },
+    {
+      "id": "skb-psikologi-sdm-0004",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 1,
+      "stem": "Penilaian kinerja pegawai bertujuan...",
+      "options": [
+        "Mencari kesalahan",
+        "Mengurangi gaji",
+        "Memilih vendor",
+        "Mengukur capaian dan mengembangkan pegawai"
+      ],
+      "answer": 3,
+      "explanation": "Penilaian kinerja mendukung pengembangan dan keputusan kepegawaian."
+    },
+    {
+      "id": "skb-psikologi-sdm-0005",
+      "topic": "Motivasi",
+      "difficulty": 1,
+      "stem": "Teori hierarki kebutuhan Maslow menyusun kebutuhan dari...",
+      "options": [
+        "Fisiologis hingga aktualisasi diri",
+        "Aktualisasi diri hingga fisiologis",
+        "Acak",
+        "Hanya finansial"
+      ],
+      "answer": 0,
+      "explanation": "Kebutuhan dasar dipenuhi lebih dahulu sebelum kebutuhan tingkat tinggi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0006",
+      "topic": "Kepemimpinan",
+      "difficulty": 1,
+      "stem": "Kepemimpinan transformasional menekankan...",
+      "options": [
+        "Hukuman dan imbalan",
+        "Visi, inspirasi, dan pengembangan potensi bawahan",
+        "Pengawasan ketat",
+        "Kontrol biaya"
+      ],
+      "answer": 1,
+      "explanation": "Pemimpin transformasional menginspirasi dan mengembangkan pengikut."
+    },
+    {
+      "id": "skb-psikologi-sdm-0007",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "Manajemen ASN bertujuan...",
+      "options": [
+        "Mengurangi jumlah pegawai",
+        "Menambah tunjangan",
+        "Mewujudkan ASN profesional, berintegritas, dan berkinerja tinggi",
+        "Mengubah struktur negara"
+      ],
+      "answer": 2,
+      "explanation": "Manajemen ASN diarahkan pada profesionalisme dan pelayanan publik."
+    },
+    {
+      "id": "skb-psikologi-sdm-0008",
+      "topic": "Coaching",
+      "difficulty": 1,
+      "stem": "Coaching berfokus pada...",
+      "options": [
+        "Memberi instruksi teknis",
+        "Menilai kinerja",
+        "Menghukum",
+        "Membantu coachee menemukan solusi dan mengembangkan diri"
+      ],
+      "answer": 3,
+      "explanation": "Coaching memaksimalkan potensi melalui pertanyaan reflektif."
+    },
+    {
+      "id": "skb-psikologi-sdm-0009",
+      "topic": "Analisis Jabatan",
+      "difficulty": 2,
+      "stem": "Analisis jabatan menghasilkan...",
+      "options": [
+        "Uraian jabatan dan syarat jabatan",
+        "Daftar gaji",
+        "Laporan keuangan",
+        "Rencana pelatihan vendor"
+      ],
+      "answer": 0,
+      "explanation": "Job description dan person specification menjadi dasar rekrutmen dan evaluasi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0010",
+      "topic": "Seleksi",
+      "difficulty": 2,
+      "stem": "Wawancara terstruktur meningkatkan...",
+      "options": [
+        "Kesempatan subjektivitas",
+        "Reliabilitas dan keadilan penilaian antarwawancara",
+        "Durasi wawancara",
+        "Jumlah pelamar"
+      ],
+      "answer": 1,
+      "explanation": "Pertanyaan dan rubrik baku menekan variasi subjektif pewawancara."
+    },
+    {
+      "id": "skb-psikologi-sdm-0011",
+      "topic": "Seleksi",
+      "difficulty": 2,
+      "stem": "Wawancara berbasis perilaku menggali...",
+      "options": [
+        "Keinginan kandidat",
+        "Penampilan",
+        "Pengalaman nyata kandidat di masa lalu",
+        "Nilai ujian"
+      ],
+      "answer": 2,
+      "explanation": "Asumsi dasarnya: perilaku masa lalu memprediksi perilaku mendatang."
+    },
+    {
+      "id": "skb-psikologi-sdm-0012",
+      "topic": "Asesmen",
+      "difficulty": 2,
+      "stem": "Assessment center menggunakan...",
+      "options": [
+        "Hanya tes tulis",
+        "Hanya wawancara",
+        "Hanya tes kesehatan",
+        "Simulasi dan beragam latihan untuk mengamati perilaku"
+      ],
+      "answer": 3,
+      "explanation": "Berbagai simulasi menilai kompetensi melalui perilaku teramati."
+    },
+    {
+      "id": "skb-psikologi-sdm-0013",
+      "topic": "Psikometri",
+      "difficulty": 2,
+      "stem": "Reliabilitas alat ukur psikometri berarti...",
+      "options": [
+        "Konsistensi hasil pengukuran",
+        "Kesahihan makna skor",
+        "Kesulitan item",
+        "Panjang tes"
+      ],
+      "answer": 0,
+      "explanation": "Alat reliabel memberi hasil konsisten pada pengukuran berulang."
+    },
+    {
+      "id": "skb-psikologi-sdm-0014",
+      "topic": "Psikometri",
+      "difficulty": 2,
+      "stem": "Validitas alat seleksi menunjukkan...",
+      "options": [
+        "Kecepatan penyelesaian",
+        "Sejauh mana alat mengukur konstruk yang dimaksud dan memprediksi kinerja",
+        "Biaya alat",
+        "Jumlah item"
+      ],
+      "answer": 1,
+      "explanation": "Validitas berkaitan dengan ketepatan dan relevansi prediksi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0015",
+      "topic": "Seleksi",
+      "difficulty": 2,
+      "stem": "Tes kemampuan kognitif dalam seleksi memprediksi...",
+      "options": [
+        "Kepribadian",
+        "Minat",
+        "Kemampuan belajar dan pemecahan masalah",
+        "Kesehatan"
+      ],
+      "answer": 2,
+      "explanation": "Kemampuan kognitif umum terkait dengan pembelajaran dan kinerja pekerjaan."
+    },
+    {
+      "id": "skb-psikologi-sdm-0016",
+      "topic": "Seleksi",
+      "difficulty": 2,
+      "stem": "Wawancara panel melibatkan...",
+      "options": [
+        "Satu pewawancara",
+        "Tanpa penilaian",
+        "Hanya psikolog",
+        "Beberapa pewawancara dengan peran dan penilaian terstruktur"
+      ],
+      "answer": 3,
+      "explanation": "Panel memberi beragam perspektif dan menekan bias individual."
+    },
+    {
+      "id": "skb-psikologi-sdm-0017",
+      "topic": "Onboarding",
+      "difficulty": 2,
+      "stem": "Program orientasi pegawai baru bertujuan...",
+      "options": [
+        "Mempercepat adaptasi dan pemahaman budaya organisasi",
+        "Menunda pekerjaan",
+        "Menguji kesabaran",
+        "Mengurangi gaji"
+      ],
+      "answer": 0,
+      "explanation": "Onboarding membantu integrasi sosial dan pemahaman tugas."
+    },
+    {
+      "id": "skb-psikologi-sdm-0018",
+      "topic": "Manajemen Talenta",
+      "difficulty": 2,
+      "stem": "Manajemen talenta mencakup...",
+      "options": [
+        "Pengurangan pegawai",
+        "Identifikasi, pengembangan, dan retensi pegawai berpotensi tinggi",
+        "Rotasi tanpa tujuan",
+        "Penilaian hukuman"
+      ],
+      "answer": 1,
+      "explanation": "Manajemen talenta memastikan ketersediaan pemimpin dan ahli masa depan."
+    },
+    {
+      "id": "skb-psikologi-sdm-0019",
+      "topic": "Suksesi",
+      "difficulty": 2,
+      "stem": "Perencanaan suksesi memastikan...",
+      "options": [
+        "Semua pegawai promosi",
+        "Penghapusan jabatan",
+        "Kesiapan kader untuk mengisi posisi kunci",
+        "Pengurangan biaya"
+      ],
+      "answer": 2,
+      "explanation": "Suksesi mengurangi kekosongan kepemimpinan yang berisiko."
+    },
+    {
+      "id": "skb-psikologi-sdm-0020",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 2,
+      "stem": "Umpan balik 360 derajat melibatkan penilaian dari...",
+      "options": [
+        "Hanya atasan",
+        "Hanya diri sendiri",
+        "Hanya pelanggan",
+        "Atasan, rekan, bawahan, dan diri sendiri"
+      ],
+      "answer": 3,
+      "explanation": "Berbagai sumber memberi gambaran kinerja lebih menyeluruh."
+    },
+    {
+      "id": "skb-psikologi-sdm-0021",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 2,
+      "stem": "Indikator kinerja utama sebaiknya...",
+      "options": [
+        "Spesifik, terukur, relevan, dan dapat dicapai",
+        "Umum dan abstrak",
+        "Banyak tanpa prioritas",
+        "Rahasia"
+      ],
+      "answer": 0,
+      "explanation": "KPI yang baik memenuhi kriteria SMART dan selaras strategi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0022",
+      "topic": "Motivasi",
+      "difficulty": 2,
+      "stem": "Faktor higiene menurut Herzberg mencegah ketidakpuasan tetapi...",
+      "options": [
+        "Selalu memotivasi",
+        "Tidak secara langsung memotivasi",
+        "Tidak berpengaruh",
+        "Menurunkan kinerja"
+      ],
+      "answer": 1,
+      "explanation": "Faktor higiene (gaji, kondisi kerja) mencegah ketidakpuasan, bukan pendorong utama."
+    },
+    {
+      "id": "skb-psikologi-sdm-0023",
+      "topic": "Motivasi",
+      "difficulty": 2,
+      "stem": "Teori harapan menyatakan motivasi dipengaruhi...",
+      "options": [
+        "Hanya gaji",
+        "Hanya hukuman",
+        "Harapan usaha menghasilkan kinerja dan imbalan yang dihargai",
+        "Hanya lingkungan"
+      ],
+      "answer": 2,
+      "explanation": "Motivasi = expectancy × instrumentality × valence."
+    },
+    {
+      "id": "skb-psikologi-sdm-0024",
+      "topic": "Kepemimpinan",
+      "difficulty": 2,
+      "stem": "Gaya kepemimpinan situasional menyesuaikan...",
+      "options": [
+        "Kepribadian pemimpin saja",
+        "Cuaca",
+        "Anggaran",
+        "Tingkat kematangan dan kebutuhan bawahan"
+      ],
+      "answer": 3,
+      "explanation": "Tidak ada satu gaya terbaik; gaya disesuaikan dengan situasi pengikut."
+    },
+    {
+      "id": "skb-psikologi-sdm-0025",
+      "topic": "Budaya Organisasi",
+      "difficulty": 2,
+      "stem": "Budaya organisasi kuat berdampak pada...",
+      "options": [
+        "Perilaku, kohesi, dan kinerja anggota",
+        "Hanya seragam",
+        "Hanya gedung",
+        "Tidak ada dampak"
+      ],
+      "answer": 0,
+      "explanation": "Nilai dan norma bersama membentuk perilaku dan identitas organisasi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0026",
+      "topic": "Kompetensi ASN",
+      "difficulty": 2,
+      "stem": "Kompetensi teknis ASN berkaitan dengan...",
+      "options": [
+        "Kemampuan memimpin",
+        "Pengetahuan dan keterampilan sesuai bidang tugas",
+        "Hubungan sosial",
+        "Kebugaran"
+      ],
+      "answer": 1,
+      "explanation": "Kompetensi teknis menunjang pelaksanaan tugas fungsional."
+    },
+    {
+      "id": "skb-psikologi-sdm-0027",
+      "topic": "Kompetensi ASN",
+      "difficulty": 2,
+      "stem": "Kompetensi sosial kultural ASN mencakup...",
+      "options": [
+        "Penguasaan teknologi",
+        "Analisis data",
+        "Kepekaan terhadap keberagaman dan hubungan kerja harmonis",
+        "Bahasa asing saja"
+      ],
+      "answer": 2,
+      "explanation": "ASN perlu berinteraksi inklusif dalam masyarakat majemuk."
+    },
+    {
+      "id": "skb-psikologi-sdm-0028",
+      "topic": "Kompetensi ASN",
+      "difficulty": 2,
+      "stem": "Kompetensi manajerial ASN antara lain...",
+      "options": [
+        "Kemampuan teknis spesifik",
+        "Kebugaran jasmani",
+        "Keterampilan seni",
+        "Perencanaan, pengorganisasian, dan pengambilan keputusan"
+      ],
+      "answer": 3,
+      "explanation": "Kompetensi manajerial menunjang peran kepemimpinan dan pengelolaan."
+    },
+    {
+      "id": "skb-psikologi-sdm-0029",
+      "topic": "Manajemen Kinerja",
+      "difficulty": 2,
+      "stem": "Sistem manajemen kinerja ASN menekankan...",
+      "options": [
+        "Keselarasan target individu dengan tujuan organisasi",
+        "Penilaian subjektif",
+        "Absensi saja",
+        "Masa kerja"
+      ],
+      "answer": 0,
+      "explanation": "Target individu diturunkan dari tujuan organisasi dan diukur berkala."
+    },
+    {
+      "id": "skb-psikologi-sdm-0030",
+      "topic": "Coaching",
+      "difficulty": 2,
+      "stem": "Mentoring berbeda dari coaching karena mentoring...",
+      "options": [
+        "Fokus pada tugas harian",
+        "Berbagi pengalaman dan karier jangka panjang dari mentor berpengalaman",
+        "Selalu formal",
+        "Tidak memiliki tujuan"
+      ],
+      "answer": 1,
+      "explanation": "Mentor memberi bimbingan karier; coach memfasilitasi pengembangan diri."
+    },
+    {
+      "id": "skb-psikologi-sdm-0031",
+      "topic": "Seleksi",
+      "difficulty": 3,
+      "stem": "Adverse impact dalam seleksi terjadi bila...",
+      "options": [
+        "Semua kelompok lulus",
+        "Tes terlalu mudah",
+        "Tingkat kelulusan suatu kelompok secara sistematis lebih rendah",
+        "Jumlah pelamar sedikit"
+      ],
+      "answer": 2,
+      "explanation": "Perbedaan tingkat kelulusan antarkelompok menandakan potensi diskriminasi."
+    },
+    {
+      "id": "skb-psikologi-sdm-0032",
+      "topic": "Psikometri",
+      "difficulty": 3,
+      "stem": "Validitas prediktif diuji dengan...",
+      "options": [
+        "Mengukur konsistensi internal",
+        "Menilai tampilan tes",
+        "Menghitung biaya",
+        "Mengorelasikan skor seleksi dengan kinerja di masa depan"
+      ],
+      "answer": 3,
+      "explanation": "Skor seleksi dikorelasikan dengan kriteria kinerja setelah diangkat."
+    },
+    {
+      "id": "skb-psikologi-sdm-0033",
+      "topic": "Psikometri",
+      "difficulty": 3,
+      "stem": "Nilai alpha Cronbach mendekati 1 menunjukkan...",
+      "options": [
+        "Konsistensi internal tinggi",
+        "Validitas sempurna",
+        "Kesulitan tinggi",
+        "Daya beda rendah"
+      ],
+      "answer": 0,
+      "explanation": "Alpha mengukur konsistensi antaritem dalam satu konstruk."
+    },
+    {
+      "id": "skb-psikologi-sdm-0034",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 3,
+      "stem": "Behaviorally Anchored Rating Scale menggunakan...",
+      "options": [
+        "Angka tanpa deskripsi",
+        "Contoh perilaku spesifik sebagai jangkar penilaian",
+        "Peringkat berpasangan",
+        "Penilaian sukarela"
+      ],
+      "answer": 1,
+      "explanation": "BARS mengaitkan skala dengan contoh perilaku kerja nyata."
+    },
+    {
+      "id": "skb-psikologi-sdm-0035",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 3,
+      "stem": "Bias halo terjadi ketika...",
+      "options": [
+        "Penilaian dilakukan tim",
+        "Semua aspek dinilai objektif",
+        "Satu sifat menonjol memengaruhi penilaian seluruh aspek",
+        "Pegawai dinilai dua kali"
+      ],
+      "answer": 2,
+      "explanation": "Kesan positif/negatif pada satu dimensi menular ke dimensi lain."
+    },
+    {
+      "id": "skb-psikologi-sdm-0036",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 3,
+      "stem": "Kecenderungan penilai memberi nilai di tengah skala disebut...",
+      "options": [
+        "Halo effect",
+        "Recency",
+        "Leniency",
+        "Central tendency"
+      ],
+      "answer": 3,
+      "explanation": "Central tendency mengurangi daya beda penilaian."
+    },
+    {
+      "id": "skb-psikologi-sdm-0037",
+      "topic": "Penilaian Kinerja",
+      "difficulty": 3,
+      "stem": "Recency bias terjadi saat penilai...",
+      "options": [
+        "Terlalu dipengaruhi kejadian terbaru",
+        "Mengabaikan kejadian terbaru",
+        "Menilai semua sama",
+        "Menilai berdasarkan masa lalu"
+      ],
+      "answer": 0,
+      "explanation": "Peristiwa akhir periode mendominasi penilaian kinerja."
+    },
+    {
+      "id": "skb-psikologi-sdm-0038",
+      "topic": "Manajemen ASN",
+      "difficulty": 3,
+      "stem": "Sistem merit dalam manajemen ASN berarti...",
+      "options": [
+        "Berdasarkan kedekatan",
+        "Seleksi dan promosi berdasarkan kualifikasi dan kinerja",
+        "Berdasarkan masa kerja saja",
+        "Berdasarkan usia"
+      ],
+      "answer": 1,
+      "explanation": "Meritokrasi menempatkan kompetensi dan kinerja sebagai dasar keputusan."
+    },
+    {
+      "id": "skb-psikologi-sdm-0039",
+      "topic": "Manajemen Talenta",
+      "difficulty": 3,
+      "stem": "Penilaian potensi pegawai biasanya mempertimbangkan...",
+      "options": [
+        "Nilai rapor sekolah",
+        "Jumlah cuti",
+        "Kemampuan belajar, aspirasi, dan kesiapan untuk peran lebih tinggi",
+        "Usia"
+      ],
+      "answer": 2,
+      "explanation": "Potensi dinilai dari kapasitas tumbuh dan kesiapan menghadapi peran lebih kompleks."
+    },
+    {
+      "id": "skb-psikologi-sdm-0040",
+      "topic": "Pengembangan",
+      "difficulty": 3,
+      "stem": "Rencana pengembangan individu sebaiknya...",
+      "options": [
+        "Disusun tanpa evaluasi",
+        "Hanya keinginan pegawai",
+        "Rahasia",
+        "Spesifik, terukur, dan selaras dengan kebutuhan organisasi"
+      ],
+      "answer": 3,
+      "explanation": "IDP menghubungkan kebutuhan individu dan organisasi secara terukur."
+    }
+  ]
+}

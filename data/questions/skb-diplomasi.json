@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "diplomasi",
+  "label": "Diplomasi",
+  "questions": [
+    {
+      "id": "skb-diplomasi-0001",
+      "topic": "Politik Luar Negeri",
+      "difficulty": 1,
+      "stem": "Politik luar negeri Indonesia bersifat...",
+      "options": [
+        "Bebas aktif",
+        "Netral pasif",
+        "Blok Barat",
+        "Blok Timur"
+      ],
+      "answer": 0,
+      "explanation": "Indonesia menentukan sikap sendiri dan aktif menjaga perdamaian dunia."
+    },
+    {
+      "id": "skb-diplomasi-0002",
+      "topic": "Politik Luar Negeri",
+      "difficulty": 1,
+      "stem": "Prinsip bebas aktif berarti Indonesia...",
+      "options": [
+        "Mengikuti kebijakan negara besar",
+        "Bebas menentukan sikap dan aktif menjaga perdamaian dunia",
+        "Tidak berhubungan dengan negara lain",
+        "Bergabung dengan blok militer"
+      ],
+      "answer": 1,
+      "explanation": "Bebas aktif menolak keterikatan blok dan mendorong perdamaian."
+    },
+    {
+      "id": "skb-diplomasi-0003",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 1,
+      "stem": "Konvensi Wina 1961 mengatur...",
+      "options": [
+        "Hubungan konsuler",
+        "Perdagangan internasional",
+        "Hubungan diplomatik",
+        "Hak cipta"
+      ],
+      "answer": 2,
+      "explanation": "Konvensi Wina 1961 mengatur hubungan diplomatik."
+    },
+    {
+      "id": "skb-diplomasi-0004",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 1,
+      "stem": "Konvensi Wina 1963 mengatur...",
+      "options": [
+        "Hubungan diplomatik",
+        "Hukum laut",
+        "Penerbangan",
+        "Hubungan konsuler"
+      ],
+      "answer": 3,
+      "explanation": "Konvensi Wina 1963 mengatur hubungan konsuler."
+    },
+    {
+      "id": "skb-diplomasi-0005",
+      "topic": "ASEAN",
+      "difficulty": 1,
+      "stem": "ASEAN didirikan pada tahun...",
+      "options": [
+        "1967",
+        "1945",
+        "1976",
+        "1999"
+      ],
+      "answer": 0,
+      "explanation": "Deklarasi Bangkok 8 Agustus 1967 menandai berdirinya ASEAN."
+    },
+    {
+      "id": "skb-diplomasi-0006",
+      "topic": "PBB",
+      "difficulty": 1,
+      "stem": "Indonesia menjadi anggota PBB pada tahun...",
+      "options": [
+        "1945",
+        "1950",
+        "1965",
+        "1967"
+      ],
+      "answer": 1,
+      "explanation": "Indonesia diterima menjadi anggota PBB pada 28 September 1950."
+    },
+    {
+      "id": "skb-diplomasi-0007",
+      "topic": "Perwakilan",
+      "difficulty": 1,
+      "stem": "Duta besar luar biasa dan berkuasa penuh adalah...",
+      "options": [
+        "Konsul jenderal",
+        "Atase pertahanan",
+        "Perwakilan diplomatik tertinggi di negara penerima",
+        "Staf protokol"
+      ],
+      "answer": 2,
+      "explanation": "Duta besar memimpin perwakilan diplomatik di negara penerima."
+    },
+    {
+      "id": "skb-diplomasi-0008",
+      "topic": "Perlindungan WNI",
+      "difficulty": 1,
+      "stem": "Perlindungan WNI di luar negeri menjadi tugas...",
+      "options": [
+        "Kementerian Dalam Negeri",
+        "Pemerintah daerah asal",
+        "Lembaga swasta",
+        "Perwakilan RI di negara setempat"
+      ],
+      "answer": 3,
+      "explanation": "Perwakilan RI memberikan perlindungan konsuler dan diplomatik."
+    },
+    {
+      "id": "skb-diplomasi-0009",
+      "topic": "Hubungan Luar Negeri",
+      "difficulty": 2,
+      "stem": "Undang-Undang Nomor 37 Tahun 1999 mengatur...",
+      "options": [
+        "Hubungan luar negeri",
+        "Keimigrasian",
+        "Pertahanan",
+        "Perdagangan"
+      ],
+      "answer": 0,
+      "explanation": "UU 37/1999 menjadi dasar penyelenggaraan hubungan luar negeri."
+    },
+    {
+      "id": "skb-diplomasi-0010",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 2,
+      "stem": "Undang-Undang Nomor 24 Tahun 2000 mengatur...",
+      "options": [
+        "Perbendaharaan negara",
+        "Perjanjian internasional",
+        "Pemilu",
+        "Kearsipan"
+      ],
+      "answer": 1,
+      "explanation": "UU 24/2000 mengatur pembuatan dan pengesahan perjanjian internasional."
+    },
+    {
+      "id": "skb-diplomasi-0011",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 2,
+      "stem": "Ratifikasi perjanjian internasional di Indonesia dilakukan...",
+      "options": [
+        "Oleh gubernur",
+        "Oleh DPRD",
+        "Dengan undang-undang atau keputusan presiden sesuai materi perjanjian",
+        "Oleh kedutaan"
+      ],
+      "answer": 2,
+      "explanation": "Bentuk pengesahan mengikuti materi dan kategori perjanjian."
+    },
+    {
+      "id": "skb-diplomasi-0012",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 2,
+      "stem": "Perjanjian multilateral dibuat oleh...",
+      "options": [
+        "Dua negara",
+        "Satu negara",
+        "Organisasi nonpemerintah",
+        "Lebih dari dua negara"
+      ],
+      "answer": 3,
+      "explanation": "Perjanjian multilateral terbuka bagi banyak negara pihak."
+    },
+    {
+      "id": "skb-diplomasi-0013",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 2,
+      "stem": "Immunitas diplomatik bertujuan...",
+      "options": [
+        "Menjamin diplomat menjalankan fungsi tanpa hambatan",
+        "Memberi keuntungan pribadi",
+        "Menghindari hukum pidana setempat untuk tindak pidana serius",
+        "Membebaskan dari kewajiban moral"
+      ],
+      "answer": 0,
+      "explanation": "Kekebalan melekat pada jabatan demi kelancaran fungsi diplomatik."
+    },
+    {
+      "id": "skb-diplomasi-0014",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 2,
+      "stem": "Status persona non grata pada diplomat berarti...",
+      "options": [
+        "Diplomat dipromosikan",
+        "Diplomat tidak diterima dan harus meninggalkan negara penerima",
+        "Diplomat menjadi duta besar",
+        "Diplomat mendapat kekebalan penuh"
+      ],
+      "answer": 1,
+      "explanation": "Negara penerima dapat menyatakan diplomat tidak dikehendaki."
+    },
+    {
+      "id": "skb-diplomasi-0015",
+      "topic": "Fungsi Diplomatik",
+      "difficulty": 2,
+      "stem": "Fungsi perwakilan diplomatik meliputi...",
+      "options": [
+        "Hanya imigrasi",
+        "Hanya visa",
+        "Representasi, negosiasi, perlindungan, pelaporan, dan promosi kerja sama",
+        "Hanya perdagangan"
+      ],
+      "answer": 2,
+      "explanation": "Fungsi tersebut diakui dalam Konvensi Wina 1961."
+    },
+    {
+      "id": "skb-diplomasi-0016",
+      "topic": "Fungsi Konsuler",
+      "difficulty": 2,
+      "stem": "Konsul menjalankan fungsi antara lain...",
+      "options": [
+        "Membuat perjanjian internasional",
+        "Memimpin diplomasi pertahanan",
+        "Mengatur perdagangan global",
+        "Melayani urusan warga negara dan dokumen seperti paspor/visa"
+      ],
+      "answer": 3,
+      "explanation": "Konsul melayani urusan administratif dan perlindungan WNI."
+    },
+    {
+      "id": "skb-diplomasi-0017",
+      "topic": "ASEAN",
+      "difficulty": 2,
+      "stem": "Piagam ASEAN menegaskan prinsip...",
+      "options": [
+        "Penghormatan kedaulatan, nonintervensi, dan penyelesaian damai",
+        "Intervensi militer",
+        "Aliansi militer",
+        "Monopoli ekonomi"
+      ],
+      "answer": 0,
+      "explanation": "Piagam ASEAN memuat prinsip dasar kerja sama kawasan."
+    },
+    {
+      "id": "skb-diplomasi-0018",
+      "topic": "ASEAN",
+      "difficulty": 2,
+      "stem": "Pendekatan khas ASEAN menekankan...",
+      "options": [
+        "Suara mayoritas",
+        "Konsultasi, konsensus, dan nonintervensi",
+        "Sanksi keras",
+        "Intervensi"
+      ],
+      "answer": 1,
+      "explanation": "ASEAN Way mengutamakan musyawarah dan penghormatan kedaulatan."
+    },
+    {
+      "id": "skb-diplomasi-0019",
+      "topic": "PBB",
+      "difficulty": 2,
+      "stem": "Majelis Umum PBB beranggotakan...",
+      "options": [
+        "Lima negara besar",
+        "Negara pendiri saja",
+        "Seluruh negara anggota dengan satu suara per negara",
+        "Dewan Keamanan"
+      ],
+      "answer": 2,
+      "explanation": "Setiap negara anggota memiliki satu suara di Majelis Umum."
+    },
+    {
+      "id": "skb-diplomasi-0020",
+      "topic": "PBB",
+      "difficulty": 2,
+      "stem": "Dewan Keamanan PBB memiliki anggota tetap...",
+      "options": [
+        "Sepuluh negara tanpa veto",
+        "20 negara",
+        "Semua anggota",
+        "Lima negara dengan hak veto"
+      ],
+      "answer": 3,
+      "explanation": "Lima anggota tetap memiliki hak veto atas resolusi substantif."
+    },
+    {
+      "id": "skb-diplomasi-0021",
+      "topic": "Diplomasi Ekonomi",
+      "difficulty": 2,
+      "stem": "Diplomasi ekonomi bertujuan...",
+      "options": [
+        "Membuka akses pasar dan menarik investasi bagi kepentingan nasional",
+        "Membatasi ekspor",
+        "Mengatur visa",
+        "Mengurangi kerja sama"
+      ],
+      "answer": 0,
+      "explanation": "Diplomasi ekonomi memadukan instrumen politik dan ekonomi."
+    },
+    {
+      "id": "skb-diplomasi-0022",
+      "topic": "Atase",
+      "difficulty": 2,
+      "stem": "Atase perdagangan di kedutaan berperan...",
+      "options": [
+        "Mengurus paspor",
+        "Mempromosikan ekspor dan mencari peluang pasar",
+        "Mengatur protokol",
+        "Mengelola keamanan"
+      ],
+      "answer": 1,
+      "explanation": "Atase perdagangan mendukung diplomasi ekonomi di negara akreditasi."
+    },
+    {
+      "id": "skb-diplomasi-0023",
+      "topic": "Perjanjian Perdagangan",
+      "difficulty": 2,
+      "stem": "Perjanjian perdagangan bebas mengatur...",
+      "options": [
+        "Pembatasan semua ekspor",
+        "Larangan investasi",
+        "Penurunan/penghapusan hambatan tarif dan nontarif",
+        "Pajak domestik"
+      ],
+      "answer": 2,
+      "explanation": "FTA membuka pasar melalui liberalisasi tarif dan nontarif."
+    },
+    {
+      "id": "skb-diplomasi-0024",
+      "topic": "Protokol",
+      "difficulty": 2,
+      "stem": "Tata urutan prioritas dalam protokol ditentukan oleh...",
+      "options": [
+        "Usia",
+        "Tinggi badan",
+        "Kekayaan",
+        "Jabatan dan ketentuan yang berlaku"
+      ],
+      "answer": 3,
+      "explanation": "Precedence mengikuti jabatan dan aturan protokol yang baku."
+    },
+    {
+      "id": "skb-diplomasi-0025",
+      "topic": "Etiket Diplomatik",
+      "difficulty": 2,
+      "stem": "Etiket diplomatik penting untuk...",
+      "options": [
+        "Menunjukkan penghormatan dan kelancaran komunikasi antarnegara",
+        "Membatasi tamu",
+        "Menghindari dialog",
+        "Menonjolkan kekuasaan"
+      ],
+      "answer": 0,
+      "explanation": "Etiket menjaga hubungan baik dan menghindari kesalahpahaman."
+    },
+    {
+      "id": "skb-diplomasi-0026",
+      "topic": "Protokol",
+      "difficulty": 2,
+      "stem": "Surat kepercayaan diserahkan oleh...",
+      "options": [
+        "Konsul kepada gubernur",
+        "Duta besar kepada kepala negara penerima",
+        "Atase kepada menteri",
+        "Staf kepada duta besar"
+      ],
+      "answer": 1,
+      "explanation": "Lettre de créance menandai resminya penugasan duta besar."
+    },
+    {
+      "id": "skb-diplomasi-0027",
+      "topic": "Politik Luar Negeri",
+      "difficulty": 2,
+      "stem": "Kebijakan luar negeri Indonesia ditetapkan oleh...",
+      "options": [
+        "Duta besar",
+        "PBB",
+        "Pemerintah dalam kerangka kepentingan nasional dan konstitusi",
+        "DPRD"
+      ],
+      "answer": 2,
+      "explanation": "Pemerintah menyelenggarakan politik luar negeri berdasarkan kepentingan nasional."
+    },
+    {
+      "id": "skb-diplomasi-0028",
+      "topic": "Perlindungan WNI",
+      "difficulty": 2,
+      "stem": "Langkah awal perlindungan WNI bermasalah di luar negeri adalah...",
+      "options": [
+        "Menghubungi media",
+        "Mengurus sendiri",
+        "Membayar denda",
+        "Melapor ke perwakilan RI setempat"
+      ],
+      "answer": 3,
+      "explanation": "Perwakilan RI menjadi titik layanan perlindungan pertama."
+    },
+    {
+      "id": "skb-diplomasi-0029",
+      "topic": "Perlindungan WNI",
+      "difficulty": 2,
+      "stem": "Evakuasi WNI dari daerah konflik dilakukan melalui...",
+      "options": [
+        "Operasi perlindungan sipil dan koordinasi perwakilan RI",
+        "Keputusan negara asing",
+        "Mekanisme partai",
+        "Bantuan pribadi"
+      ],
+      "answer": 0,
+      "explanation": "Evakuasi terkoordinasi melibatkan perwakilan dan otoritas setempat."
+    },
+    {
+      "id": "skb-diplomasi-0030",
+      "topic": "ASEAN",
+      "difficulty": 2,
+      "stem": "Prinsip sentralitas ASEAN berarti...",
+      "options": [
+        "ASEAN menjadi organisasi militer",
+        "ASEAN menjadi poros utama kerja sama di kawasan",
+        "Negara besar menentukan kebijakan ASEAN",
+        "ASEAN menutup diri dari mitra eksternal"
+      ],
+      "answer": 1,
+      "explanation": "Sentralitas menempatkan ASEAN sebagai platform utama dialog dan kerja sama kawasan."
+    },
+    {
+      "id": "skb-diplomasi-0031",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 3,
+      "stem": "Kekebalan diplomatik berlaku...",
+      "options": [
+        "Tanpa batas untuk kegiatan komersial pribadi",
+        "Hanya di kediaman",
+        "Terhadap yurisdiksi negara penerima sesuai konvensi, dengan pengecualian tertentu",
+        "Hanya saat jam kerja"
+      ],
+      "answer": 2,
+      "explanation": "Kekebalan bersifat fungsional dan tidak melindungi aktivitas pribadi tertentu."
+    },
+    {
+      "id": "skb-diplomasi-0032",
+      "topic": "Hukum Diplomatik",
+      "difficulty": 3,
+      "stem": "Pelepasan kekebalan diplomatik diberikan oleh...",
+      "options": [
+        "Negara penerima sepihak",
+        "PBB",
+        "Pengadilan setempat",
+        "Negara pengirim secara tegas"
+      ],
+      "answer": 3,
+      "explanation": "Hanya negara pengirim yang dapat melepaskan kekebalan diplomatnya."
+    },
+    {
+      "id": "skb-diplomasi-0033",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Retorsi dalam hubungan internasional berarti...",
+      "options": [
+        "Tindakan balasan sah terhadap tindakan tidak bersahabat negara lain",
+        "Perang terbuka",
+        "Pemutusan hubungan selalu",
+        "Sanksi ekonomi PBB"
+      ],
+      "answer": 0,
+      "explanation": "Retorsi adalah pembalasan proporsional yang sah terhadap tindakan tidak ramah."
+    },
+    {
+      "id": "skb-diplomasi-0034",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Pacta sunt servanda berarti...",
+      "options": [
+        "Perjanjian dapat dilanggar",
+        "Perjanjian harus dipatuhi dengan itikad baik",
+        "Perjanjian batal otomatis",
+        "Perjanjian berlaku surut"
+      ],
+      "answer": 1,
+      "explanation": "Asas ini menjadi dasar kepatuhan terhadap perjanjian internasional."
+    },
+    {
+      "id": "skb-diplomasi-0035",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 3,
+      "stem": "Reservasi terhadap perjanjian internasional adalah...",
+      "options": [
+        "Penolakan seluruh perjanjian",
+        "Penandatanganan ulang",
+        "Pernyataan untuk mengecualikan/mengubah efek ketentuan tertentu",
+        "Amandemen"
+      ],
+      "answer": 2,
+      "explanation": "Reservasi memungkinkan negara menjadi pihak tanpa menerima ketentuan tertentu."
+    },
+    {
+      "id": "skb-diplomasi-0036",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 3,
+      "stem": "Aksesi dalam perjanjian internasional berarti...",
+      "options": [
+        "Negara keluar",
+        "Negara menolak",
+        "Negara memediasi",
+        "Negara bergabung menjadi pihak setelah perjanjian berlaku"
+      ],
+      "answer": 3,
+      "explanation": "Aksesi adalah cara menjadi pihak tanpa penandatanganan awal."
+    },
+    {
+      "id": "skb-diplomasi-0037",
+      "topic": "Perjanjian Internasional",
+      "difficulty": 3,
+      "stem": "Perjanjian yang memerlukan persetujuan DPR biasanya menyangkut...",
+      "options": [
+        "Materi yang berdampak luas pada kepentingan nasional seperti politik, keamanan, dan ekonomi",
+        "Urusan teknis rutin",
+        "Jadwal penerbangan",
+        "Kunjungan wisata"
+      ],
+      "answer": 0,
+      "explanation": "Kategori perjanjian yang memerlukan persetujuan DPR diatur undang-undang."
+    },
+    {
+      "id": "skb-diplomasi-0038",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Pengakuan de facto dan de jure berkaitan dengan...",
+      "options": [
+        "Pengakuan gelar akademik",
+        "Pengakuan terhadap pemerintahan/negara baru",
+        "Pengakuan produk",
+        "Pengakuan utang"
+      ],
+      "answer": 1,
+      "explanation": "De facto berdasarkan kenyataan; de jure bersifat formal dan tetap."
+    },
+    {
+      "id": "skb-diplomasi-0039",
+      "topic": "Perwakilan",
+      "difficulty": 3,
+      "stem": "Jika duta besar berhalangan, fungsi kepala perwakilan dijalankan oleh...",
+      "options": [
+        "Konsul kehormatan",
+        "Atase termuda",
+        "Kuasa usaha tetap",
+        "Staf lokal"
+      ],
+      "answer": 2,
+      "explanation": "Chargé d'affaires sementara memimpin perwakilan saat duta besar berhalangan."
+    },
+    {
+      "id": "skb-diplomasi-0040",
+      "topic": "Hukum Internasional",
+      "difficulty": 3,
+      "stem": "Sengketa antarnegara dapat diajukan ke Mahkamah Internasional oleh...",
+      "options": [
+        "Individu",
+        "Perusahaan",
+        "LSM",
+        "Negara, bukan individu"
+      ],
+      "answer": 3,
+      "explanation": "Yurisdiksi contentious ICJ hanya untuk negara pihak."
+    }
+  ]
+}

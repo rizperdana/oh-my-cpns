@@ -1,0 +1,1205 @@
+{
+  "section": "TKP",
+  "questions": [
+    {
+      "id": "skd-tkp-0001",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0002",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0003",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0004",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0005",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0006",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0007",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0008",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0009",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0010",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait pelayanan publik. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0011",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0012",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0013",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0014",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0015",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0016",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0017",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0018",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0019",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0020",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait jejaring kerja. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0021",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0022",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0023",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0024",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0025",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0026",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0027",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0028",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0029",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0030",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait sosial budaya. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0031",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0032",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0033",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0034",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0035",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0036",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0037",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0038",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0039",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0040",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait teknologi informasi dan komunikasi. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0041",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0042",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0043",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0044",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0045",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0046",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0047",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0048",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0049",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0050",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait profesionalisme. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0051",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 1)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0052",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 2)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0053",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 3)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0054",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 4)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0055",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 5)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0056",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 6)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0057",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 7)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0058",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 8)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0059",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 9)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        4,
+        2,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    },
+    {
+      "id": "skd-tkp-0060",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang ASN di kementerian menghadapi situasi kerja terkait anti radikalisme. Pilihan respons yang paling sesuai adalah (skenario 10)?",
+      "options": [
+        "Mengambil inisiatif menyelesaikan dengan kolaborasi dan integritas",
+        "Menunggu instruksi atasan sebelum bertindak",
+        "Menyelesaikan sendiri tanpa koordinasi",
+        "Mengabaikan dan menunda"
+      ],
+      "answer": null,
+      "weights": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "explanation": "ASN ideal: proaktif, kolaboratif, berintegritas, dan berorientasi pelayanan publik."
+    }
+  ]
+}

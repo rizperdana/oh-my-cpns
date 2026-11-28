@@ -1,0 +1,567 @@
+{
+  "section": "SKB",
+  "group": "pendidikan",
+  "label": "Pendidikan",
+  "questions": [
+    {
+      "id": "skb-pendidikan-0001",
+      "topic": "Kurikulum Merdeka",
+      "difficulty": 1,
+      "stem": "Kurikulum Merdeka menekankan pembelajaran yang...",
+      "options": [
+        "Berbasis kompetensi dan fleksibel sesuai kebutuhan murid",
+        "Seragam untuk semua sekolah tanpa penyesuaian",
+        "Hanya berbasis ujian akhir",
+        "Tanpa asesmen"
+      ],
+      "answer": 0,
+      "explanation": "Kurikulum Merdeka memberi keleluasaan pada satuan pendidikan dan guru."
+    },
+    {
+      "id": "skb-pendidikan-0002",
+      "topic": "Asesmen Nasional",
+      "difficulty": 1,
+      "stem": "Asesmen Nasional bertujuan...",
+      "options": [
+        "Memeringkat murid",
+        "Mengukur mutu hasil belajar dan iklim satuan pendidikan, bukan menilai individu",
+        "Menentukan kelulusan",
+        "Menentukan PPDB"
+      ],
+      "answer": 1,
+      "explanation": "AN memotret mutu sistem, bukan menghakimi murid secara individual."
+    },
+    {
+      "id": "skb-pendidikan-0003",
+      "topic": "AKM",
+      "difficulty": 1,
+      "stem": "AKM mengukur kompetensi...",
+      "options": [
+        "Hafalan sejarah",
+        "Keterampilan olahraga",
+        "Literasi membaca dan numerasi",
+        "Kemampuan melukis"
+      ],
+      "answer": 2,
+      "explanation": "AKM mengukur literasi membaca dan numerasi murid."
+    },
+    {
+      "id": "skb-pendidikan-0004",
+      "topic": "ANBK",
+      "difficulty": 1,
+      "stem": "ANBK dilaksanakan secara...",
+      "options": [
+        "Berbasis kertas seluruhnya",
+        "Melalui wawancara",
+        "Observasi lapangan",
+        "Berbasis komputer, daring atau semi daring"
+      ],
+      "answer": 3,
+      "explanation": "ANBK menggunakan komputer dan mode daring/semi daring."
+    },
+    {
+      "id": "skb-pendidikan-0005",
+      "topic": "PPDB",
+      "difficulty": 1,
+      "stem": "Tujuan PPDB adalah...",
+      "options": [
+        "Menjamin akses dan pemerataan peserta didik baru secara objektif, transparan, dan akuntabel",
+        "Mengutamakan siswa dengan biaya tertinggi",
+        "Memilih siswa dari satu wilayah saja",
+        "Menghapus seleksi"
+      ],
+      "answer": 0,
+      "explanation": "PPDB menjamin pemerataan akses dan proses yang adil."
+    },
+    {
+      "id": "skb-pendidikan-0006",
+      "topic": "UU Sisdiknas",
+      "difficulty": 1,
+      "stem": "Undang-Undang Sistem Pendidikan Nasional yang berlaku adalah...",
+      "options": [
+        "UU Nomor 12 Tahun 2012",
+        "UU Nomor 20 Tahun 2003",
+        "UU Nomor 14 Tahun 2005",
+        "UU Nomor 22 Tahun 1999"
+      ],
+      "answer": 1,
+      "explanation": "UU 20/2003 menjadi dasar penyelenggaraan sistem pendidikan nasional."
+    },
+    {
+      "id": "skb-pendidikan-0007",
+      "topic": "Guru ASN",
+      "difficulty": 1,
+      "stem": "Guru yang berstatus ASN dapat berupa...",
+      "options": [
+        "Hanya PNS",
+        "Hanya tenaga honorer",
+        "PNS atau PPPK",
+        "Hanya dosen"
+      ],
+      "answer": 2,
+      "explanation": "Guru dapat berstatus PNS maupun PPPK sesuai kebutuhan organisasi."
+    },
+    {
+      "id": "skb-pendidikan-0008",
+      "topic": "Pendidikan Inklusif",
+      "difficulty": 1,
+      "stem": "Pendidikan inklusif berarti...",
+      "options": [
+        "Peserta didik berkebutuhan khusus dipisahkan sepenuhnya",
+        "Hanya untuk anak berprestasi",
+        "Pendidikan tanpa kurikulum",
+        "Peserta didik berkebutuhan khusus belajar bersama di sekolah reguler dengan layanan pendukung"
+      ],
+      "answer": 3,
+      "explanation": "Inklusi memberi kesempatan belajar yang setara dengan akomodasi yang wajar."
+    },
+    {
+      "id": "skb-pendidikan-0009",
+      "topic": "Kurikulum Merdeka",
+      "difficulty": 2,
+      "stem": "Capaian pembelajaran dalam Kurikulum Merdeka adalah...",
+      "options": [
+        "Kompetensi yang harus dicapai murid pada akhir fase",
+        "Daftar nilai ujian",
+        "Jadwal pelajaran harian",
+        "Rencana anggaran sekolah"
+      ],
+      "answer": 0,
+      "explanation": "CP menjadi acuan pembelajaran dan asesmen pada setiap fase."
+    },
+    {
+      "id": "skb-pendidikan-0010",
+      "topic": "Kurikulum Merdeka",
+      "difficulty": 2,
+      "stem": "Pengelompokan fase pada Kurikulum Merdeka didasarkan pada...",
+      "options": [
+        "Jenis kelamin",
+        "Tahap perkembangan murid, bukan semata jenjang kelas",
+        "Nilai rapor",
+        "Domisili"
+      ],
+      "answer": 1,
+      "explanation": "Fase mengikuti tahap perkembangan sehingga pembelajaran lebih sesuai."
+    },
+    {
+      "id": "skb-pendidikan-0011",
+      "topic": "Projek Profil",
+      "difficulty": 2,
+      "stem": "Projek Penguatan Profil Pelajar Pancasila dirancang untuk...",
+      "options": [
+        "Menambah jam pelajaran teori",
+        "Mengganti asesmen formatif",
+        "Mengembangkan karakter dan kompetensi melalui pembelajaran berbasis projek",
+        "Menaikkan nilai ujian"
+      ],
+      "answer": 2,
+      "explanation": "P5 memberi pengalaman belajar kontekstual untuk penguatan karakter."
+    },
+    {
+      "id": "skb-pendidikan-0012",
+      "topic": "Projek Profil",
+      "difficulty": 2,
+      "stem": "Dimensi Profil Pelajar Pancasila meliputi antara lain...",
+      "options": [
+        "Nilai ujian tinggi",
+        "Kemampuan hafalan",
+        "Kecepatan menulis",
+        "Beriman dan bertakwa, bernalar kritis, gotong royong, kreatif"
+      ],
+      "answer": 3,
+      "explanation": "Enam dimensi mencakup iman, kewargaan, penalaran, kolaborasi, kemandirian, kreativitas."
+    },
+    {
+      "id": "skb-pendidikan-0013",
+      "topic": "Asesmen",
+      "difficulty": 2,
+      "stem": "Asesmen formatif berfungsi untuk...",
+      "options": [
+        "Memantau perkembangan belajar dan memberi umpan balik perbaikan",
+        "Menentukan kelulusan akhir",
+        "Memberi sanksi",
+        "Memeringkat sekolah"
+      ],
+      "answer": 0,
+      "explanation": "Formatif berlangsung selama pembelajaran untuk perbaikan."
+    },
+    {
+      "id": "skb-pendidikan-0014",
+      "topic": "Asesmen",
+      "difficulty": 2,
+      "stem": "Asesmen sumatif umumnya dilakukan untuk...",
+      "options": [
+        "Memantau proses harian",
+        "Menyimpulkan capaian belajar pada akhir periode",
+        "Mengganti observasi",
+        "Menentukan jadwal"
+      ],
+      "answer": 1,
+      "explanation": "Sumatif menilai capaian akhir suatu periode pembelajaran."
+    },
+    {
+      "id": "skb-pendidikan-0015",
+      "topic": "Rapor Pendidikan",
+      "difficulty": 2,
+      "stem": "Rapor pendidikan nasional digunakan untuk...",
+      "options": [
+        "Menghukum guru",
+        "Menentukan gaji",
+        "Membantu satuan pendidikan dan pemerintah daerah menganalisis mutu dan merencanakan perbaikan",
+        "Memilih kepala sekolah"
+      ],
+      "answer": 2,
+      "explanation": "Rapor pendidikan menjadi dasar perencanaan berbasis data."
+    },
+    {
+      "id": "skb-pendidikan-0016",
+      "topic": "Asesmen Nasional",
+      "difficulty": 2,
+      "stem": "Asesmen Nasional dilakukan dengan sampling murid dan sekolah karena...",
+      "options": [
+        "Lebih murah tanpa tujuan",
+        "Menghindari murid pintar",
+        "Tidak ada data",
+        "Memberi gambaran mutu sistem, bukan penilaian individual"
+      ],
+      "answer": 3,
+      "explanation": "Sampling memadai untuk potret mutu sistem secara efisien."
+    },
+    {
+      "id": "skb-pendidikan-0017",
+      "topic": "PPDB",
+      "difficulty": 2,
+      "stem": "Seleksi PPDB jalur zonasi didasarkan pada...",
+      "options": [
+        "Jarak domisili ke sekolah sesuai ketentuan",
+        "Nilai ujian tertinggi",
+        "Kemampuan membayar",
+        "Prestasi olahraga"
+      ],
+      "answer": 0,
+      "explanation": "Zonasi menggunakan domisili resmi dan jarak sesuai aturan daerah."
+    },
+    {
+      "id": "skb-pendidikan-0018",
+      "topic": "PPDB",
+      "difficulty": 2,
+      "stem": "Jalur afirmasi PPDB diperuntukkan bagi...",
+      "options": [
+        "Anak pejabat",
+        "Peserta didik dari keluarga ekonomi tidak mampu dan/atau penyandang disabilitas",
+        "Siswa dengan nilai tertinggi",
+        "Siswa pindahan"
+      ],
+      "answer": 1,
+      "explanation": "Afirmasi memberi keberpihakan pada kelompok kurang beruntung."
+    },
+    {
+      "id": "skb-pendidikan-0019",
+      "topic": "PPDB",
+      "difficulty": 2,
+      "stem": "Jalur prestasi PPDB mempertimbangkan...",
+      "options": [
+        "Jarak rumah",
+        "Donasi sekolah",
+        "Prestasi akademik dan/atau nonakademik",
+        "Rekomendasi tokoh"
+      ],
+      "answer": 2,
+      "explanation": "Prestasi dibuktikan dengan sertifikat/rapor sesuai ketentuan."
+    },
+    {
+      "id": "skb-pendidikan-0020",
+      "topic": "Pedagogik",
+      "difficulty": 2,
+      "stem": "Pembelajaran berdiferensiasi berarti...",
+      "options": [
+        "Memberi materi sama persis untuk semua",
+        "Memisahkan murid lemah",
+        "Menghapus asesmen",
+        "Menyesuaikan proses belajar dengan kesiapan, minat, dan profil murid"
+      ],
+      "answer": 3,
+      "explanation": "Diferensiasi menyesuaikan konten, proses, dan produk belajar."
+    },
+    {
+      "id": "skb-pendidikan-0021",
+      "topic": "Pedagogik",
+      "difficulty": 2,
+      "stem": "Umpan balik yang efektif sebaiknya...",
+      "options": [
+        "Spesifik, jelas, dan berorientasi pada perbaikan",
+        "Bersifat umum dan menyalahkan",
+        "Hanya berupa nilai",
+        "Diberikan sekali di akhir"
+      ],
+      "answer": 0,
+      "explanation": "Umpan balik spesifik membantu murid memahami langkah perbaikan."
+    },
+    {
+      "id": "skb-pendidikan-0022",
+      "topic": "Manajemen Sekolah",
+      "difficulty": 2,
+      "stem": "RKAS disusun berdasarkan...",
+      "options": [
+        "Keinginan vendor",
+        "Prioritas kebutuhan dan capaian yang ingin ditingkatkan",
+        "Jumlah guru saja",
+        "Sisa anggaran tahun lalu"
+      ],
+      "answer": 1,
+      "explanation": "RKAS berbasis perencanaan kebutuhan dan target peningkatan mutu."
+    },
+    {
+      "id": "skb-pendidikan-0023",
+      "topic": "Manajemen Sekolah",
+      "difficulty": 2,
+      "stem": "Tugas kepala sekolah sebagai pemimpin pembelajaran antara lain...",
+      "options": [
+        "Mengajar satu mata pelajaran saja",
+        "Mengelola kantin",
+        "Membina guru dan memastikan kualitas pembelajaran",
+        "Menjual seragam"
+      ],
+      "answer": 2,
+      "explanation": "Kepala sekolah menggerakkan peningkatan kualitas pembelajaran."
+    },
+    {
+      "id": "skb-pendidikan-0024",
+      "topic": "Dosen ASN",
+      "difficulty": 2,
+      "stem": "Dosen ASN memiliki tugas utama...",
+      "options": [
+        "Hanya mengajar",
+        "Hanya meneliti",
+        "Hanya administrasi",
+        "Melaksanakan pendidikan, penelitian, dan pengabdian kepada masyarakat"
+      ],
+      "answer": 3,
+      "explanation": "Tridharma perguruan tinggi mencakup pendidikan, penelitian, dan pengabdian."
+    },
+    {
+      "id": "skb-pendidikan-0025",
+      "topic": "Literasi",
+      "difficulty": 2,
+      "stem": "Penguatan literasi tidak cukup dengan membaca, tetapi juga...",
+      "options": [
+        "Kemampuan memahami, mengevaluasi, dan menggunakan informasi",
+        "Menghafal teks",
+        "Membaca cepat tanpa paham",
+        "Menambah jam pelajaran"
+      ],
+      "answer": 0,
+      "explanation": "Literasi mencakup pemahaman, evaluasi, dan pemanfaatan informasi."
+    },
+    {
+      "id": "skb-pendidikan-0026",
+      "topic": "Numerasi",
+      "difficulty": 2,
+      "stem": "Numerasi mencakup kemampuan...",
+      "options": [
+        "Menghitung cepat tanpa konteks",
+        "Menggunakan konsep angka dan data untuk menyelesaikan masalah sehari-hari",
+        "Menghafal rumus",
+        "Membaca grafik tanpa interpretasi"
+      ],
+      "answer": 1,
+      "explanation": "Numerasi menekankan penerapan matematika dalam konteks nyata."
+    },
+    {
+      "id": "skb-pendidikan-0027",
+      "topic": "Kurikulum Merdeka",
+      "difficulty": 2,
+      "stem": "Kurikulum operasional satuan pendidikan dikembangkan oleh...",
+      "options": [
+        "Pemerintah pusat sepenuhnya",
+        "Penerbit buku",
+        "Satuan pendidikan dengan memperhatikan karakteristik dan konteks lokal",
+        "Komite sekolah sendiri"
+      ],
+      "answer": 2,
+      "explanation": "KOSP memberi ruang adaptasi sesuai visi dan konteks sekolah."
+    },
+    {
+      "id": "skb-pendidikan-0028",
+      "topic": "Projek Profil",
+      "difficulty": 2,
+      "stem": "Pelaksanaan projek penguatan profil pelajar dialokasikan melalui...",
+      "options": [
+        "Penambahan ujian",
+        "Kegiatan ekstrakurikuler wajib",
+        "Libur sekolah",
+        "Pengaturan waktu tersendiri dan integrasi pembelajaran"
+      ],
+      "answer": 3,
+      "explanation": "Jam projek diatur tersendiri dan dapat diintegrasikan dengan mata pelajaran."
+    },
+    {
+      "id": "skb-pendidikan-0029",
+      "topic": "Guru Penggerak",
+      "difficulty": 2,
+      "stem": "Program Guru Penggerak bertujuan menghasilkan guru yang...",
+      "options": [
+        "Mampu menggerakkan komunitas belajar dan memimpin pembelajaran",
+        "Menjadi pejabat struktural",
+        "Mengelola keuangan sekolah",
+        "Menjadi pengawas ujian"
+      ],
+      "answer": 0,
+      "explanation": "Guru Penggerak menjadi penggerak transformasi pembelajaran di sekolah."
+    },
+    {
+      "id": "skb-pendidikan-0030",
+      "topic": "Pendidikan Inklusif",
+      "difficulty": 2,
+      "stem": "Akomodasi yang wajar bagi peserta didik disabilitas berarti...",
+      "options": [
+        "Menurunkan standar kelulusan",
+        "Penyesuaian pembelajaran/asesmen tanpa mengubah standar kompetensi",
+        "Memisahkan kelas",
+        "Membebaskan dari belajar"
+      ],
+      "answer": 1,
+      "explanation": "Akomodasi menghilangkan hambatan tanpa menurunkan tuntutan kompetensi."
+    },
+    {
+      "id": "skb-pendidikan-0031",
+      "topic": "Asesmen",
+      "difficulty": 3,
+      "stem": "Instrumen asesmen yang valid berarti...",
+      "options": [
+        "Mudah dinilai",
+        "Menghasilkan nilai tinggi",
+        "Mengukur apa yang seharusnya diukur sesuai tujuan",
+        "Dibuat guru"
+      ],
+      "answer": 2,
+      "explanation": "Validitas berkaitan dengan ketepatan pengukuran sasaran."
+    },
+    {
+      "id": "skb-pendidikan-0032",
+      "topic": "Asesmen",
+      "difficulty": 3,
+      "stem": "Reliabilitas asesmen menunjukkan...",
+      "options": [
+        "Kesulitan soal",
+        "Nilai rata-rata kelas",
+        "Kecepatan menjawab",
+        "Konsistensi hasil pengukuran bila dilakukan berulang"
+      ],
+      "answer": 3,
+      "explanation": "Reliabel berarti hasil stabil dan konsisten."
+    },
+    {
+      "id": "skb-pendidikan-0033",
+      "topic": "Asesmen",
+      "difficulty": 3,
+      "stem": "Soal berbasis higher order thinking skills menuntut...",
+      "options": [
+        "Analisis, evaluasi, dan penciptaan solusi",
+        "Mengingat dan menyebutkan fakta",
+        "Menebak jawaban",
+        "Menyalin teks"
+      ],
+      "answer": 0,
+      "explanation": "HOTS menuntut proses berpikir tingkat tinggi, bukan sekadar mengingat."
+    },
+    {
+      "id": "skb-pendidikan-0034",
+      "topic": "Asesmen Nasional",
+      "difficulty": 3,
+      "stem": "Hasil AKM satuan pendidikan dapat digunakan untuk...",
+      "options": [
+        "Menentukan nilai rapor murid",
+        "Diagnosis mutu pembelajaran dan perencanaan intervensi",
+        "Menetapkan biaya sekolah",
+        "Memilih murid baru"
+      ],
+      "answer": 1,
+      "explanation": "Hasil AN menjadi bahan refleksi dan perbaikan pembelajaran."
+    },
+    {
+      "id": "skb-pendidikan-0035",
+      "topic": "Asesmen Nasional",
+      "difficulty": 3,
+      "stem": "Pelaksanaan ANBK yang objektif memerlukan...",
+      "options": [
+        "Kunci jawaban bersama",
+        "Pengurangan sampel",
+        "Pengawasan silang, protokol teknis, dan penegakan integritas",
+        "Penundaan hasil"
+      ],
+      "answer": 2,
+      "explanation": "Integritas asesmen menjaga validitas potret mutu."
+    },
+    {
+      "id": "skb-pendidikan-0036",
+      "topic": "Standar Pendidikan",
+      "difficulty": 3,
+      "stem": "Standar Nasional Pendidikan mencakup standar...",
+      "options": [
+        "Hanya kurikulum",
+        "Hanya sarana",
+        "Hanya penilaian",
+        "Kompetensi lulusan, isi, proses, penilaian, pendidik, sarana, pengelolaan, dan pembiayaan"
+      ],
+      "answer": 3,
+      "explanation": "SNP terdiri atas delapan standar sebagai acuan penyelenggaraan pendidikan."
+    },
+    {
+      "id": "skb-pendidikan-0037",
+      "topic": "PPDB",
+      "difficulty": 3,
+      "stem": "Kartu keluarga sebagai dasar zonasi harus...",
+      "options": [
+        "Menerbitkan domisili sesuai ketentuan dan diverifikasi keabsahannya",
+        "Dibuat sehari sebelum pendaftaran",
+        "Diubah sesuai keinginan",
+        "Diabaikan"
+      ],
+      "answer": 0,
+      "explanation": "Verifikasi mencegah manipulasi domisili untuk mendapat sekolah favorit."
+    },
+    {
+      "id": "skb-pendidikan-0038",
+      "topic": "Asesmen Nasional",
+      "difficulty": 3,
+      "stem": "Survei karakter dalam Asesmen Nasional mengukur...",
+      "options": [
+        "Nilai akademik",
+        "Sikap, nilai, dan kebiasaan murid terkait profil pelajar Pancasila",
+        "Kesehatan fisik",
+        "Penghasilan orang tua"
+      ],
+      "answer": 1,
+      "explanation": "Survei karakter memotret dimensi profil pelajar, bukan nilai akademik."
+    },
+    {
+      "id": "skb-pendidikan-0039",
+      "topic": "Sekolah Penggerak",
+      "difficulty": 3,
+      "stem": "Program Sekolah Penggerak menekankan...",
+      "options": [
+        "Pembangunan gedung baru",
+        "Penambahan seragam",
+        "Peningkatan hasil belajar murid secara holistik melalui intervensi sekolah",
+        "Peningkatan biaya"
+      ],
+      "answer": 2,
+      "explanation": "Intervensi menyasar kepemimpinan, pembelajaran, dan ekosistem sekolah."
+    },
+    {
+      "id": "skb-pendidikan-0040",
+      "topic": "Asesmen",
+      "difficulty": 3,
+      "stem": "Asesmen autentik menilai...",
+      "options": [
+        "Hafalan tanpa konteks",
+        "Kecepatan menjawab",
+        "Kerapian tulisan",
+        "Kinerja nyata murid dalam konteks tugas bermakna"
+      ],
+      "answer": 3,
+      "explanation": "Autentik menilai penerapan pengetahuan pada tugas nyata."
+    }
+  ]
+}
