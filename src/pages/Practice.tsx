@@ -91,7 +91,7 @@ export default function Practice() {
         >
           <h2>SKB</h2>
           <p className="small muted">{meta?.banks.skb.length ?? 0} rumpun jabatan</p>
-          <p className="small">40 soal / 60 menit sesuai formasi yang dilamar.</p>
+          <p className="small">40 soal: 30 rumpun jabatan + 10 lintas rumpun, 60 menit.</p>
         </button>
       </section>
 

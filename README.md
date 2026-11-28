@@ -13,9 +13,9 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
   `data/extraction-report.md`.
   Cari berdasarkan jabatan, instansi, jenjang pendidikan, dan kelompok SKB.
 - **Alur CPNS** — 10 tahap dari pengumuman sampai pengangkatan, jadwal resmi
-  25 Nov 2026 – 22 Mei 2027, ambang batas, dan 30 FAQ.
-- **Latihan & Ujian** — SKD (TWK 30 / TIU 35 / TKP 45, 100 menit) dan SKB per
-  kelompok formasi. Opsi jawaban diacak per percobaan.
+  25 Nov 2026 – 22 Mei 2027, ambang batas, dan FAQ singkat.
+- **Latihan & Ujian** — SKD (TWK 30 / TIU 35 / TKP 45, 100 menit) dan SKB 40 soal
+  (30 soal rumpun formasi + 10 soal lintas rumpun). Opsi jawaban diacak per percobaan.
 - **Papan peringkat** — skor tertinggi per mode dan kelompok.
 - **Deteksi kecurangan** — 11 sinyal (pindah tab, salin-tempel, waktu tak wajar, …)
   ditandai saat submit; pelamar memilih hasilnya masuk peringkat atau latihan biasa.

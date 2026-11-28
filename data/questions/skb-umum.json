@@ -1,0 +1,367 @@
+{
+  "section": "SKB",
+  "group": "umum",
+  "label": "Umum (ASN, integritas, pelayanan)",
+  "questions": [
+    {
+      "id": "skb-umum-0001",
+      "topic": "Integritas",
+      "difficulty": 1,
+      "stem": "Penerimaan gratifikasi wajib dilaporkan kepada KPK paling lambat ... hari kerja sejak gratifikasi diterima.",
+      "options": ["7", "14", "30", "60"],
+      "answer": 2,
+      "explanation": "UU 20 Tahun 2001 mewajibkan pelaporan gratifikasi kepada KPK paling lambat 30 hari kerja sejak diterima."
+    },
+    {
+      "id": "skb-umum-0002",
+      "topic": "Integritas",
+      "difficulty": 2,
+      "stem": "Kondisi ketika seorang pejabat memiliki kepentingan pribadi yang dapat memengaruhi keputusan jabatannya disebut...",
+      "options": ["benturan kepentingan", "nepotisme", "kolusi", "gratifikasi"],
+      "answer": 0,
+      "explanation": "Benturan kepentingan adalah situasi di mana kepentingan pribadi berpotensi mengganggu objektivitas pelaksanaan tugas."
+    },
+    {
+      "id": "skb-umum-0003",
+      "topic": "Integritas",
+      "difficulty": 2,
+      "stem": "Pernyataan komitmen untuk tidak melakukan korupsi, kolusi, dan nepotisme yang ditandatangani pejabat disebut...",
+      "options": ["pakta integritas", "maklumat pelayanan", "kode etik", "kontrak kinerja"],
+      "answer": 0,
+      "explanation": "Pakta integritas merupakan deklarasi komitmen antikorupsi yang ditandatangani sebelum memangku jabatan atau menjalankan proyek."
+    },
+    {
+      "id": "skb-umum-0004",
+      "topic": "Integritas",
+      "difficulty": 2,
+      "stem": "Setiap penyalahgunaan wewenang yang menguntungkan diri sendiri atau orang lain secara melawan hukum diatur dalam...",
+      "options": ["Pasal 3 UU 31/1999", "Pasal 5 UU 5/2014", "Pasal 55 KUHP", "Pasal 2 UU 30/2014"],
+      "answer": 0,
+      "explanation": "Pasal 3 UU 31/1999 jo. UU 20/2001 mengatur penyalahgunaan wewenang yang merugikan keuangan negara."
+    },
+    {
+      "id": "skb-umum-0005",
+      "topic": "Integritas",
+      "difficulty": 2,
+      "stem": "Predikat yang diberikan kepada unit kerja dengan reformasi birokrasi berdampak nyata dan bebas KKN adalah...",
+      "options": ["Wilayah Bebas dari Korupsi (WBK)", "Zona Integritas", "Satuan Kerja Bersih", "Unit Layanan Prima"],
+      "answer": 0,
+      "explanation": "WBK diberikan setelah unit kerja memenuhi komponen pengungkit dan hasil dalam pembangunan zona integritas."
+    },
+    {
+      "id": "skb-umum-0006",
+      "topic": "Integritas",
+      "difficulty": 1,
+      "stem": "Sistem yang dikelola KPK untuk menerima pengaduan dugaan tindak pidana korupsi dari masyarakat adalah...",
+      "options": ["KWS (Kanal Whistleblower System)", "SP4N-LAPOR", "e-LHKPN", "SIPPN"],
+      "answer": 0,
+      "explanation": "KWS adalah kanal resmi KPK bagi pelapor (whistleblower) dugaan korupsi; SP4N-LAPOR khusus pengaduan layanan publik."
+    },
+    {
+      "id": "skb-umum-0007",
+      "topic": "Pelayanan Publik",
+      "difficulty": 1,
+      "stem": "Undang-undang yang mengatur pelayanan publik oleh penyelenggara negara adalah...",
+      "options": ["UU 25 Tahun 2009", "UU 5 Tahun 2014", "UU 23 Tahun 2014", "UU 9 Tahun 2015"],
+      "answer": 0,
+      "explanation": "UU 25/2009 mengatur asas, hak, kewajiban, standar pelayanan, serta pengaduan dalam pelayanan publik."
+    },
+    {
+      "id": "skb-umum-0008",
+      "topic": "Pelayanan Publik",
+      "difficulty": 1,
+      "stem": "Pelayanan yang cepat, mudah, dan terjangkau mencerminkan asas pelayanan publik...",
+      "options": ["akuntabilitas", "kepentingan umum", "efektivitas dan efisiensi", "keterbukaan"],
+      "answer": 2,
+      "explanation": "Asas efektif dan efisien menekankan pencapaian sasaran layanan tepat waktu, mudah, dan hemat biaya."
+    },
+    {
+      "id": "skb-umum-0009",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Penyelenggara wajib menyusun standar pelayanan yang memuat antara lain...",
+      "options": ["rincian harga saham instansi", "maklumat pelayanan dan mekanisme pengaduan", "laporan keuangan pribadi pejabat", "data pribadi pegawai"],
+      "answer": 1,
+      "explanation": "Standar pelayanan meliputi dasar hukum, persyaratan, prosedur, waktu layanan, biaya, produk, sarana, komptensi, maklumat, dan pengaduan."
+    },
+    {
+      "id": "skb-umum-0010",
+      "topic": "Pelayanan Publik",
+      "difficulty": 1,
+      "stem": "Kanal pengaduan layanan publik yang dikelola nasional secara terpadu adalah...",
+      "options": ["SP4N-LAPOR", "e-KTP", "SEDIA", "SIRIDA"],
+      "answer": 0,
+      "explanation": "SP4N-LAPOR mengintegrasikan pengaduan masyarakat pada penyelenggara layanan publik di pusat dan daerah."
+    },
+    {
+      "id": "skb-umum-0011",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Prinsip layanan yang mengutamakan kemudahan bagi kelompok rentan, seperti penyandang disabilitas, disebut layanan...",
+      "options": ["inklusif", "kompetitif", "premium", "eksklusif"],
+      "answer": 0,
+      "explanation": "Layanan inklusif menjamin aksesibilitas dan perlakuan setara bagi seluruh kelompok pengguna termasuk kelompok rentan."
+    },
+    {
+      "id": "skb-umum-0012",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Pengabaian pengaduan masyarakat yang masuk dapat menjadi indikasi...",
+      "options": ["maladministrasi", "desentralisasi", "subsidiaritas", "kooptasi"],
+      "answer": 0,
+      "explanation": "Maladministrasi mencakup penundaan berlarut, penyimpangan prosedur, dan pengabaian hak layanan oleh penyelenggara."
+    },
+    {
+      "id": "skb-umum-0013",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "Dasar hukum manajemen Aparatur Sipil Negara saat ini adalah...",
+      "options": ["UU 20 Tahun 2023", "UU 5 Tahun 2014", "UU 43 Tahun 1999", "UU 11 Tahun 2020"],
+      "answer": 0,
+      "explanation": "UU 20/2023 tentang ASN menggantikan UU 5/2014 dengan mengatur manajemen ASN, PPPK, dan penyelesaian sengketa."
+    },
+    {
+      "id": "skb-umum-0014",
+      "topic": "Manajemen ASN",
+      "difficulty": 1,
+      "stem": "Nilai dasar ASN BerAKHLAK, huruf \"K\" berarti...",
+      "options": ["Kompeten", "Konsisten", "Kolegial", "Kreatif"],
+      "answer": 0,
+      "explanation": "BerAKHLAK: Berorientasi Pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif."
+    },
+    {
+      "id": "skb-umum-0015",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Masa percobaan bagi Calon PNS sebelum diangkat menjadi PNS adalah...",
+      "options": ["6 bulan", "1 tahun", "2 tahun", "3 tahun"],
+      "answer": 1,
+      "explanation": "CPNS menjalani masa percobaan satu tahun; bila tidak memenuhi syarat, diberhentikan."
+    },
+    {
+      "id": "skb-umum-0016",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Pegawai Aparatur Sipil Negara yang diangkat untuk jabatan tertentu dengan perjanjian kerja disebut...",
+      "options": ["PPPK", "CPNS", "Tenaga Harian Lepas", "ASN Pensiunan"],
+      "answer": 0,
+      "explanation": "PPPK (Pegawai Pemerintah dengan Perjanjian Kerja) diangkat berdasarkan kebutuhan dan kontrak kerja sesuai UU ASN."
+    },
+    {
+      "id": "skb-umum-0017",
+      "topic": "Manajemen ASN",
+      "difficulty": 2,
+      "stem": "Sasaran Kinerja Pegawai (SKP) dinilai terutama berdasarkan...",
+      "options": ["kedekatan dengan atasan", "capaian indikator kinerja individu dan perilaku kerja", "masa kerja saja", "jumlah kehadiran saja"],
+      "answer": 1,
+      "explanation": "Penilaian kinerja ASN memadukan capaian SKP (hasil) dengan perilaku kerja (BerAKHLAK)."
+    },
+    {
+      "id": "skb-umum-0018",
+      "topic": "Disiplin ASN",
+      "difficulty": 2,
+      "stem": "Tingkat hukuman disiplin PNS menurut PP 94 Tahun 2021 terdiri atas...",
+      "options": ["ringan, sedang, berat", "ringan dan berat", "administratif dan pidana", "teguran dan skorsing"],
+      "answer": 0,
+      "explanation": "PP 94/2021 mengatur hukuman disiplin ringan, sedang, dan berat sesuai jenis pelanggaran."
+    },
+    {
+      "id": "skb-umum-0019",
+      "topic": "Disiplin ASN",
+      "difficulty": 2,
+      "stem": "Tidak masuk kerja tanpa alasan yang sah selama 28 hari kerja atau lebih secara kumulatif dalam satu tahun dikenai hukuman disiplin...",
+      "options": ["ringan", "sedang", "berat", "tidak dihukum"],
+      "answer": 2,
+      "explanation": "Pelanggaran tersebut termasuk kategori berat dengan hukuman pemberhentian sesuai PP 94/2021."
+    },
+    {
+      "id": "skb-umum-0020",
+      "topic": "Disiplin ASN",
+      "difficulty": 1,
+      "stem": "Kewajiban ASN untuk setia pada Pancasila, UUD 1945, NKRI, dan pemerintah yang sah termasuk asas...",
+      "options": ["netralitas", "loyalitas", "profesionalisme", "integritas"],
+      "answer": 1,
+      "explanation": "Loyalitas ASN tertuang dalam kode etik dan kewajiban ASN terhadap dasar negara serta pemerintah yang sah."
+    },
+    {
+      "id": "skb-umum-0021",
+      "topic": "Transformasi Digital",
+      "difficulty": 1,
+      "stem": "Kerangka kebijakan nasional untuk keterpaduan layanan digital pemerintah adalah...",
+      "options": ["SPBE", "SIDa", "e-Budgeting", "SIRUP"],
+      "answer": 0,
+      "explanation": "Sistem Pemerintahan Berbasis Elektronik (SPBE) mengatur tata kelola, layanan, dan infrastruktur digital pemerintahan."
+    },
+    {
+      "id": "skb-umum-0022",
+      "topic": "Transformasi Digital",
+      "difficulty": 2,
+      "stem": "Portal yang menjadi wajah tunggal layanan nasional adalah...",
+      "options": ["GovTech/INA Digital", "e-LHKPN", "SIMBARA", "SIPD"],
+      "answer": 0,
+      "explanation": "Portal layanan nasional (INA Digital) mengintegrasikan layanan kementerian/lembaga dan daerah dalam satu pintu."
+    },
+    {
+      "id": "skb-umum-0023",
+      "topic": "Transformasi Digital",
+      "difficulty": 2,
+      "stem": "Kebijakan \"Satu Data Indonesia\" bertujuan terutama untuk...",
+      "options": ["menambah jumlah aplikasi", "menjamin data yang akurat, mutakhir, terpadu, dan dapat dibagi pakai", "membatasi akses publik", "memusatkan data pada satu vendor"],
+      "answer": 1,
+      "explanation": "Satu Data Indonesia mengatur standar data, metadata, interoperabilitas, dan kode referensi antar penyelenggara."
+    },
+    {
+      "id": "skb-umum-0024",
+      "topic": "Transformasi Digital",
+      "difficulty": 2,
+      "stem": "Tanda tangan elektronik yang diterbitkan BSrE memiliki kekuatan hukum karena...",
+      "options": ["berupa gambar hasil pindai", "merupakan sertifikat digital tersertifikasi", "ditandatangani saksi", "dibubuhi meterai"],
+      "answer": 1,
+      "explanation": "Tanda tangan elektronik tersertifikasi memenuhi UU ITE dan memiliki kekuatan hukum setara tanda tangan basah."
+    },
+    {
+      "id": "skb-umum-0025",
+      "topic": "Transformasi Digital",
+      "difficulty": 3,
+      "stem": "Kegagalan integrasi layanan digital lintas instansi paling sering berakar pada...",
+      "options": ["kurangnya anggaran promosi", "perbedaan standar data dan proses bisnis", "jumlah pegawai berlebih", "keterbatasan ruang server"],
+      "answer": 1,
+      "explanation": "Interoperabilitas terhambat ketika format data, kode referensi, dan proses bisnis tidak disepakati bersama."
+    },
+    {
+      "id": "skb-umum-0026",
+      "topic": "Kebijakan Publik",
+      "difficulty": 2,
+      "stem": "Tahapan kebijakan publik yang pertama kali dilakukan setelah isu publik diakui sebagai masalah adalah...",
+      "options": ["evaluasi", "agenda setting", "implementasi", "legitimasi"],
+      "answer": 1,
+      "explanation": "Model siklus kebijakan: agenda setting, formulasi, adopsi, implementasi, lalu evaluasi."
+    },
+    {
+      "id": "skb-umum-0027",
+      "topic": "Kebijakan Publik",
+      "difficulty": 2,
+      "stem": "Pendekatan yang menuntut kebijakan didasarkan pada bukti data dan hasil evaluasi disebut...",
+      "options": ["evidence-based policy", "political branding", "pork barrel", "symbolic policy"],
+      "answer": 0,
+      "explanation": "Evidence-based policy menggunakan data, riset, dan hasil evaluasi sebagai dasar merumuskan alternatif kebijakan."
+    },
+    {
+      "id": "skb-umum-0028",
+      "topic": "Kebijakan Publik",
+      "difficulty": 2,
+      "stem": "Rumusan indikator kinerja yang baik memenuhi kriteria...",
+      "options": ["SMART", "SWOT", "PESTEL", "BCG"],
+      "answer": 0,
+      "explanation": "Indikator dirancang spesifik, terukur, dapat dicapai, relevan, dan berbatas waktu (SMART)."
+    },
+    {
+      "id": "skb-umum-0029",
+      "topic": "Kebijakan Publik",
+      "difficulty": 3,
+      "stem": "Konsultasi publik dalam penyusunan kebijakan terutama berfungsi untuk...",
+      "options": ["melegitimasi keputusan yang sudah final", "menjaring masukan dan menguji dampak kebijakan", "mempercepat pencairan anggaran", "menghindari uji publik"],
+      "answer": 1,
+      "explanation": "Konsultasi publik memberi ruang partisipasi sehingga alternatif kebijakan diuji terhadap kebutuhan masyarakat."
+    },
+    {
+      "id": "skb-umum-0030",
+      "topic": "Kebijakan Publik",
+      "difficulty": 2,
+      "stem": "Proses mengidentifikasi, menganalisis, dan mengendalikan kemungkinan peristiwa yang merugikan organisasi disebut...",
+      "options": ["manajemen risiko", "manajemen aset", "audit kinerja", "pengendalian internal"],
+      "answer": 0,
+      "explanation": "Manajemen risiko menilai kemungkinan dan dampak risiko, lalu menetapkan tindakan mitigasi."
+    },
+    {
+      "id": "skb-umum-0031",
+      "topic": "Akuntabilitas",
+      "difficulty": 2,
+      "stem": "Sistem yang mengukur akuntabilitas kinerja instansi pemerintah adalah...",
+      "options": ["SAKIP", "SIMBARA", "SIPD", "e-SPM"],
+      "answer": 0,
+      "explanation": "SAKIP menilai perencanaan kinerja, pengukuran, pelaporan, evaluasi internal, dan capaian kinerja instansi."
+    },
+    {
+      "id": "skb-umum-0032",
+      "topic": "Akuntabilitas",
+      "difficulty": 2,
+      "stem": "Pemberian keterangan yang tidak benar dalam laporan kinerja merupakan pelanggaran...",
+      "options": ["integritas dan kejujuran", "protokoler", "kesopanan", "kerahasiaan"],
+      "answer": 0,
+      "explanation": "Pelaporan kinerja wajib jujur; manipulasi data melanggar integritas dan dapat dikenai sanksi."
+    },
+    {
+      "id": "skb-umum-0033",
+      "topic": "Reformasi Birokrasi",
+      "difficulty": 2,
+      "stem": "Tujuan utama reformasi birokrasi adalah...",
+      "options": ["menambah jumlah struktur organisasi", "mewujudkan pemerintahan yang bersih, efektif, dan berorientasi hasil", "memperluas kewenangan pejabat", "meningkatkan belanja pegawai"],
+      "answer": 1,
+      "explanation": "Reformasi birokrasi diarahkan pada birokrasi yang bersih, akuntabel, kapabel, dan melayani."
+    },
+    {
+      "id": "skb-umum-0034",
+      "topic": "Reformasi Birokrasi",
+      "difficulty": 3,
+      "stem": "Penyederhanaan birokrasi melalui pengalihan jabatan struktural menjadi jabatan fungsional bertujuan...",
+      "options": ["memperbanyak eselon", "mempercepat pengambilan keputusan dan mendekatkan layanan", "mengurangi anggaran pelatihan", "memperpanjang rantai komando"],
+      "answer": 1,
+      "explanation": "Struktur yang lebih ramping mempersingkat jalur koordinasi sehingga keputusan dan layanan lebih cepat."
+    },
+    {
+      "id": "skb-umum-0035",
+      "topic": "Komunikasi & Kolaborasi",
+      "difficulty": 2,
+      "stem": "Kolaborasi lintas sektor yang melibatkan pemerintah, akademisi, bisnis, komunitas, dan media dikenal sebagai model...",
+      "options": ["pentahelix", "triple helix", "single window", "zero sum"],
+      "answer": 0,
+      "explanation": "Model pentahelix menempatkan lima aktor tersebut sebagai mitra dalam perumusan dan pelaksanaan program."
+    },
+    {
+      "id": "skb-umum-0036",
+      "topic": "Komunikasi & Kolaborasi",
+      "difficulty": 2,
+      "stem": "Dalam komunikasi krisis publik, langkah pertama yang tepat adalah...",
+      "options": ["menyembunyikan informasi sampai lengkap", "menyampaikan informasi awal yang akurat dan kanal resmi", "menyalahkan pihak lain", "menunda semua pernyataan"],
+      "answer": 1,
+      "explanation": "Keterbukaan awal yang akurat melalui kanal resmi mencegah disinformasi dan menjaga kepercayaan publik."
+    },
+    {
+      "id": "skb-umum-0037",
+      "topic": "Komunikasi & Kolaborasi",
+      "difficulty": 3,
+      "stem": "Perbedaan pendapat antarbagian dalam rapat sebaiknya diselesaikan dengan cara...",
+      "options": ["mengikuti pendapat atasan tanpa diskusi", "membahas dasar data dan kepentingan organisasi secara terbuka", "menunda rapat tanpa batas", "meminta pihak luar memutuskan"],
+      "answer": 1,
+      "explanation": "Resolusi konflik yang sehat berpegang pada data, aturan, dan tujuan organisasi, bukan pada posisi personal."
+    },
+    {
+      "id": "skb-umum-0038",
+      "topic": "Etika ASN",
+      "difficulty": 2,
+      "stem": "ASN dilarang memberikan dukungan kepada peserta pemilu dalam bentuk apa pun karena asas...",
+      "options": ["netralitas", "profesionalisme", "akuntabilitas", "efisiensi"],
+      "answer": 0,
+      "explanation": "Netralitas ASN diatur dalam UU ASN dan peraturan pemilu; pelanggaran dapat dikenai sanksi disiplin."
+    },
+    {
+      "id": "skb-umum-0039",
+      "topic": "Etika ASN",
+      "difficulty": 2,
+      "stem": "Penggunaan fasilitas negara untuk kepentingan pribadi termasuk pelanggaran...",
+      "options": ["kode etik dan disiplin", "protokol", "keselamatan kerja", "tata naskah"],
+      "answer": 0,
+      "explanation": "Aset dan fasilitas negara hanya boleh dipakai untuk pelaksanaan tugas, bukan kepentingan pribadi."
+    },
+    {
+      "id": "skb-umum-0040",
+      "topic": "Etika ASN",
+      "difficulty": 3,
+      "stem": "Pelapor dugaan pelanggaran di lingkungan instansi berhak mendapat perlindungan agar...",
+      "options": ["namanya dipublikasikan", "tidak dikenai pembalasan atau tindakan merugikan", "mendapat promosi jabatan", "dibebaskan dari penilaian kinerja"],
+      "answer": 1,
+      "explanation": "Perlindungan pelapor (whistleblower) menjamin kerahasiaan identitas dan mencegah retaliasi."
+    }
+  ]
+}

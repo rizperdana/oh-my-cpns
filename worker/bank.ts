@@ -25,6 +25,7 @@ import skbStatistik from "../data/questions/skb-statistik.json";
 import skbPsikologi from "../data/questions/skb-psikologi-sdm.json";
 import skbKomunikasi from "../data/questions/skb-komunikasi.json";
 import skbDiplomasi from "../data/questions/skb-diplomasi.json";
+import skbUmum from "../data/questions/skb-umum.json";
 
 type RawQuestion = {
   id: string;
@@ -96,9 +97,13 @@ export const SKB_BANKS = new Map<string, { label: string; questions: Question[] 
   ]),
 );
 
+/** Soal lintas rumpun yang selalu muncul di SKB, seperti materi integritas di ujian resmi. */
+const UMUM_QUESTIONS = (skbUmum as BankFile).questions.map((q) => normalize(q, "SKB", "umum"));
+
 const BY_ID = new Map<string, Question>();
 for (const q of [...twkQ, ...tiuQ, ...tkpQ]) BY_ID.set(q.id, q);
 for (const bank of SKB_BANKS.values()) for (const q of bank.questions) BY_ID.set(q.id, q);
+for (const q of UMUM_QUESTIONS) BY_ID.set(q.id, q);
 
 export function getQuestions(ids: string[]): Question[] {
   return ids.map((id) => BY_ID.get(id)).filter((q): q is Question => Boolean(q));
@@ -115,6 +120,7 @@ export function bankStats() {
     tiu: tiuQ.length,
     tkp: tkpQ.length,
     skb: [...SKB_BANKS.entries()].map(([key, b]) => ({ key, label: b.label, count: b.questions.length })),
+    umum: UMUM_QUESTIONS.length,
     total: BY_ID.size,
   };
 }
@@ -188,15 +194,21 @@ export function buildSkdAttempt(seed: string): Question[] {
   );
 }
 
+const SKB_GROUP_COUNT = 30;
+
+/**
+ * SKB: 30 soal rumpun jabatan + 10 soal lintas rumpun. Rumpun yang banknya
+ * kurang dari 30 ditambal dari rumpun yang sama lebih dulu, baru dari umum.
+ */
 export function buildSkbAttempt(seed: string, groupKey: string | null): Question[] {
   const rand = mulberry32(seedFrom(seed));
   const bank = (groupKey && SKB_BANKS.get(groupKey)) || SKB_BANKS.get("administrasi")!;
-  const picked = pickByTopic(bank.questions, Math.min(40, bank.questions.length), rand);
-  if (picked.length < 40) {
-    const filler = SKB_BANKS.get("administrasi")!.questions.filter((q) => !picked.some((p) => p.id === q.id));
-    picked.push(...shuffle(filler, rand).slice(0, 40 - picked.length));
+  const picked = pickByTopic(bank.questions, SKB_GROUP_COUNT, rand);
+  if (picked.length < SKB_GROUP_COUNT) {
+    const rest = bank.questions.filter((q) => !picked.some((p) => p.id === q.id));
+    picked.push(...shuffle(rest, rand).slice(0, SKB_GROUP_COUNT - picked.length));
   }
-  return picked;
+  return [...picked, ...pickByTopic(UMUM_QUESTIONS, 40 - picked.length, rand)];
 }
 
 /** Stable per-attempt permutation of a question's options (answers included). */
