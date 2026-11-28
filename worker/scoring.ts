@@ -174,8 +174,16 @@ export function detectFlags(
     flags.push({ code: "melewati_batas_waktu", label: "Dikirim melewati batas waktu", severity: "warn" });
   }
   const expectedMs = mode === "skd" ? 100 * 60_000 : 60 * 60_000;
-  if (durationMs < expectedMs * 0.25 && answered.length === questions.length) {
-    flags.push({ code: "selesai_terlalu_cepat", label: "Menyelesaikan seluruh soal jauh di bawah waktu wajar", severity: "cheat" });
+  const tooFastOverall = durationMs < expectedMs * 0.25;
+  // Batas bawah per soal: mustahil menjawab puluhan soal dalam hitungan detik.
+  const tooFastPerQuestion = answered.length >= 10 && durationMs < answered.length * 1_500;
+  if (tooFastOverall || tooFastPerQuestion) {
+    flags.push({
+      code: "selesai_terlalu_cepat",
+      label: "Menyelesaikan soal jauh di bawah waktu wajar",
+      severity: "cheat",
+      detail: `${answered.length} soal dalam ${Math.round(durationMs / 1000)} detik`,
+    });
   }
   return flags;
 }

@@ -22,13 +22,17 @@ Alat: `scripts/extract_formations.py` (pdfplumber, teks vektor) dan `scripts/ocr
 
 ## Belum masuk
 
-| PDF | Halaman | Status |
+| PDF | Halaman | Kenapa tidak masuk |
 |---|---|---|
-| Formasi IMIPAS 2026 | 513 (pindai) | OCR berjalan, parser menyusul |
-| Formasi KemenKeu 2026 | 39 (pindai) | OCR antre |
-| Formasi Kejagung (Penempatan) | 10 (pindai) | OCR antre |
-| KUALDIK Kemenkes | 3 | hanya kualifikasi pendidikan, tanpa kuota — dilewati |
-| Buku Panduan SSCASN, Jadwal Seleksi | — | dipakai untuk `data/flow.json`, bukan formasi |
+| Formasi IMIPAS 2026 | 513 (pindai 200 dpi) | Lampiran berupa tabel pindai berkolom rapat. OCR `ind` menghasilkan teks tak terbaca bahkan setelah autocontrast + binarisasi + upscale 2×; yang terbaca hanya nama jabatan/unit, kolom kuota hilang. |
+| Formasi KemenKeu 2026 | 39 (pindai 200 dpi) | Sama: enam halaman pertama salinan keputusan, tabel lampiran tidak terbaca mesin. |
+| Formasi Kejagung (Penempatan) | 10 (pindai, tabel rotasi) | Rincian penempatan per wilayah untuk 280 kuota yang sudah tercatat di `kejagung.json`. |
+| KUALDIK Kemenkes | 3 | Hanya kualifikasi pendidikan, tanpa kuota. |
+| Buku Panduan SSCASN, Jadwal Seleksi | — | Dipakai untuk `data/flow.json`, bukan formasi. |
+
+Baris yang tidak lolos verifikasi tidak dimasukkan: lebih baik kosong daripada
+angka karangan. Pipeline OCR ada di `scripts/ocr_pdf.sh`; bila PDF pindai diganti
+versi digital, cukup tambah adapter pdfplumber.
 
 ## Batasan
 
@@ -37,7 +41,6 @@ Alat: `scripts/extract_formations.py` (pdfplumber, teks vektor) dan `scripts/ocr
 - Baris subtotal (`Total`, `Jumlah`) dibuang agar tidak menggandakan kuota.
 - Kuota > 300 pada satu baris dianggap artefak penggabungan halaman dan dibuang
   (khusus rincian Kemenhut).
-- PDF pindai: akurasi OCR ± 95%; angka yang tidak terbaca diisi 0, bukan ditebak.
 
 ## Ulang
 

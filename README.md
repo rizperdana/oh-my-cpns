@@ -7,8 +7,10 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
 
 ## Fitur
 
-- **Formasi** — 4.600+ baris formasi hasil ekstraksi 17 PDF pengumuman resmi instansi
-  (BPK, BPKP, BSSN, Kejagung, Kemenkop, Kemenkum, Kemenham, MA, POLRI, Kemenhut, …).
+- **Formasi** — 4.559 baris formasi hasil ekstraksi PDF pengumuman resmi instansi
+  (BPK, BPKP, BSSN, Kejagung, Kemenkop, Kemenkum, Kemenham, MA, POLRI, Kemenhut).
+  Lampiran IMIPAS dan KemenKeu berupa pindai yang tidak terbaca mesin; rinciannya di
+  `data/extraction-report.md`.
   Cari berdasarkan jabatan, instansi, jenjang pendidikan, dan kelompok SKB.
 - **Alur CPNS** — 10 tahap dari pengumuman sampai pengangkatan, jadwal resmi
   25 Nov 2026 – 22 Mei 2027, ambang batas, dan 30 FAQ.

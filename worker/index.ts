@@ -18,8 +18,6 @@ const app = new Hono<{ Bindings: Env; Variables: Variables }>();
 
 const SKD_MINUTES = 100;
 const SKB_MINUTES = 60;
-const RANK_MIN = 0;
-const RANK_MAX = 1000;
 
 app.use("*", async (c, next) => {
   c.set("user", await auth.currentUser(c));
@@ -291,12 +289,10 @@ app.post("/api/attempts/:id/submit", async (c) => {
   const user = c.get("user");
 
   const answers: Record<string, AnswerEntry> = {};
-  let flaggedShortcuts = 0;
   for (const q of questions) {
     const raw = body.answers?.[q.id];
     if (!raw) continue;
     const original = toOriginalChoice(q, row.id, typeof raw.choice === "number" ? raw.choice : null);
-    if (typeof raw.choice === "number" && raw.choice >= 0 && original !== null && original !== raw.choice) flaggedShortcuts += 0;
     answers[q.id] = { choice: original, ms: typeof raw.ms === "number" ? raw.ms : undefined };
   }
 
@@ -309,10 +305,6 @@ app.post("/api/attempts/:id/submit", async (c) => {
   const requested = body.submission === "rank" ? "rank" : "casual";
   // Skor yang terdeteksi curang tidak pernah bisa jadi skor peringkat.
   const submission = user && requested === "rank" && severity !== "cheat" ? "rank" : "casual";
-  void RANK_MIN;
-  void RANK_MAX;
-  void flaggedShortcuts;
-
   await c.env.DB.prepare(
     `UPDATE attempts SET finished_at = ?, duration_ms = ?, score = ?, max_score = ?, breakdown = ?, answers = ?,
        signals = ?, flags = ?, flagged = ?, submission = ? WHERE id = ?`,
