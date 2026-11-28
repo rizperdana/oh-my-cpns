@@ -44,13 +44,21 @@ export default function FormationDetail() {
 
   const isTarget = user?.formationId === formation.id;
 
+  /** Kembali ke daftar dengan filter yang tadi dipakai, bukan daftar kosong. */
+  const back = () => {
+    const idx = (window.history.state as { idx?: number } | null)?.idx ?? 0;
+    if (idx > 0) navigate(-1);
+    else navigate("/formasi");
+  };
+
   return (
     <div className="stack-lg">
       <nav className="crumbs small muted">
-        <Link to="/formasi" className="link">
-          Formasi
-        </Link>{" "}
-        / {formation.agency_short ?? formation.agency}
+        <button type="button" className="btn-link" onClick={back}>
+          ← Hasil filter
+        </button>{" "}
+        / <Link to="/formasi" className="link">Formasi</Link> /{" "}
+        {formation.agency_short ?? formation.agency}
       </nav>
 
       <header className="page-head">

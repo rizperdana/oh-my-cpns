@@ -102,6 +102,7 @@ export default function Formations() {
         <ComboBox
           ariaLabel="Instansi"
           placeholder="Semua instansi"
+          clearLabel="Semua instansi"
           value={agency}
           onChange={(v) => update({ agency: v })}
           options={(facets?.agencies ?? []).map((a) => ({ value: a.agency, label: `${a.agency} (${a.n})` }))}
@@ -109,6 +110,7 @@ export default function Formations() {
         <ComboBox
           ariaLabel="Jenjang"
           placeholder="Semua jenjang"
+          clearLabel="Semua jenjang"
           value={level}
           onChange={(v) => update({ level: v })}
           options={(facets?.levels ?? []).map((l) => ({ value: l.level, label: l.level }))}
@@ -116,6 +118,7 @@ export default function Formations() {
         <ComboBox
           ariaLabel="Rumpun SKB"
           placeholder="Semua rumpun SKB"
+          clearLabel="Semua rumpun SKB"
           value={group}
           onChange={(v) => update({ group: v })}
           options={(facets?.groups ?? []).map((g) => ({ value: g.grp, label: `${g.label} (${g.n})` }))}
@@ -123,6 +126,7 @@ export default function Formations() {
         <ComboBox
           ariaLabel="Jurusan"
           placeholder="Semua jurusan"
+          clearLabel="Semua jurusan"
           value={major}
           onChange={(v) => update({ major: v })}
           options={(facets?.majors ?? []).map((m) => ({ value: m.major, label: `${m.major} (${m.n})` }))}
