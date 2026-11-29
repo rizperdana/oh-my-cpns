@@ -42,7 +42,7 @@ export default function Home() {
               Mulai latihan
             </Link>
             <Link to="/formasi" className="btn">Cari formasi</Link>
-            <Link to="/alur" className="btn btn-ghost">Lihat alur seleksi</Link>
+            <Link to="/dril" className="btn btn-ghost">Dril cepat 10 soal</Link>
           </div>
         </div>
         <div className="hero-card">

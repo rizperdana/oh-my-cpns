@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /profil
+
+Sitemap: https://oh-my-cpns.anonmail56671121.workers.dev/sitemap.xml

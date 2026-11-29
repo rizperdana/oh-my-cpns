@@ -15,6 +15,9 @@ export default function Layout({ children }: { children: ReactNode }) {
 
   return (
     <div className="shell">
+      <a className="skip-link" href="#main">
+        Lewati ke konten
+      </a>
       <header className="topbar">
         <Link to="/" className="brand">
           <span className="brand-mark">CPNS</span>
@@ -46,7 +49,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         </div>
       </header>
 
-      <main className="main">{children}</main>
+      <main className="main" id="main" tabIndex={-1}>{children}</main>
 
       <footer className="footer">
         <div>
