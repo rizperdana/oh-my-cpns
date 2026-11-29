@@ -330,6 +330,16 @@ small,
   color: var(--warning-fg, inherit);
 }
 
+.btn-danger {
+  background: var(--error);
+  border-color: var(--error);
+  color: #fff;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--error) 88%, #000);
+}
+
 .btn-google {
   width: 100%;
   background: var(--surface);
@@ -518,6 +528,10 @@ small,
 
 .callout {
   background: var(--surface-2);
+}
+
+.card-danger {
+  border-color: color-mix(in srgb, var(--error) 55%, var(--border));
 }
 
 .pill {

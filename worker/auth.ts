@@ -46,10 +46,18 @@ export async function verifyPassword(password: string, hash: string, salt: strin
 
 export async function createSession(c: Ctx, userId: number): Promise<void> {
   const token = randomToken();
-  const expires = new Date(Date.now() + SESSION_DAYS * 864e5);
-  await c.env.DB.prepare("INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)")
-    .bind(await sha256(token), userId, new Date().toISOString(), expires.toISOString())
-    .run();
+  const now = new Date();
+  const expires = new Date(now.getTime() + SESSION_DAYS * 864e5);
+  // Drop this user's lapsed sessions so the table cannot grow without bound.
+  await c.env.DB.batch([
+    c.env.DB.prepare("DELETE FROM sessions WHERE user_id = ? AND expires_at <= ?").bind(userId, now.toISOString()),
+    c.env.DB.prepare("INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)").bind(
+      await sha256(token),
+      userId,
+      now.toISOString(),
+      expires.toISOString(),
+    ),
+  ]);
   setCookie(c, SESSION_COOKIE, token, {
     httpOnly: true,
     secure: true,

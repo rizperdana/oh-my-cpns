@@ -11,6 +11,13 @@ export default function Profile() {
   const [formation, setFormation] = useState<Formation | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [pwCurrent, setPwCurrent] = useState("");
+  const [pwNext, setPwNext] = useState("");
+  const [pwBusy, setPwBusy] = useState(false);
+  const [pwNotice, setPwNotice] = useState<string | null>(null);
+  const [confirmName, setConfirmName] = useState("");
+  const [confirmPw, setConfirmPw] = useState("");
+  const [dangerBusy, setDangerBusy] = useState(false);
 
   useEffect(() => {
     if (!loading && !user) navigate("/masuk", { replace: true });
@@ -52,6 +59,45 @@ export default function Profile() {
       setFormation(null);
     } catch (err) {
       setError(errorMessage(err));
+    }
+  };
+
+  const changePassword = async (event: React.FormEvent) => {
+    event.preventDefault();
+    if (pwBusy || !pwCurrent || !pwNext) return;
+    setPwBusy(true);
+    setPwNotice(null);
+    try {
+      await api("/api/auth/password", {
+        method: "POST",
+        body: JSON.stringify({ currentPassword: pwCurrent, newPassword: pwNext }),
+      });
+      setPwCurrent("");
+      setPwNext("");
+      setPwNotice("Password diperbarui. Sesi di perangkat lain sudah dikeluarkan.");
+    } catch (err) {
+      setPwNotice(errorMessage(err));
+    } finally {
+      setPwBusy(false);
+    }
+  };
+
+  const deleteAccount = async (event: React.FormEvent) => {
+    event.preventDefault();
+    if (!user) return;
+    if (dangerBusy || confirmName.trim().toLowerCase() !== user.username) return;
+    setDangerBusy(true);
+    try {
+      await api("/api/auth/account", {
+        method: "DELETE",
+        body: JSON.stringify({ confirm: confirmName, password: confirmPw }),
+      });
+      setUser(null);
+      navigate("/", { replace: true });
+    } catch (err) {
+      setError(errorMessage(err));
+    } finally {
+      setDangerBusy(false);
     }
   };
 
@@ -199,6 +245,95 @@ export default function Profile() {
             </table>
           </div>
         )}
+      </section>
+
+      <section className="card">
+        <h2>Keamanan akun</h2>
+        {user.provider === "local" ? (
+          <form onSubmit={changePassword} className="stack">
+            <div className="field">
+              <label htmlFor="pw-current">Password saat ini</label>
+              <input
+                id="pw-current"
+                className="input"
+                type="password"
+                autoComplete="current-password"
+                value={pwCurrent}
+                onChange={(e) => setPwCurrent(e.target.value)}
+                required
+              />
+            </div>
+            <div className="field">
+              <label htmlFor="pw-next">Password baru</label>
+              <input
+                id="pw-next"
+                className="input"
+                type="password"
+                autoComplete="new-password"
+                minLength={8}
+                value={pwNext}
+                onChange={(e) => setPwNext(e.target.value)}
+                required
+              />
+              <p className="hint">Minimal 8 karakter. Semua sesi lain otomatis dikeluarkan.</p>
+            </div>
+            <div>
+              <button className="btn btn-primary" type="submit" disabled={pwBusy}>
+                {pwBusy ? "Menyimpan…" : "Ganti password"}
+              </button>
+            </div>
+            {pwNotice ? (
+              <p className="small" role="status">
+                {pwNotice}
+              </p>
+            ) : null}
+          </form>
+        ) : (
+          <p className="muted small">Akun ini masuk lewat Google; password dikelola di akun Google Anda.</p>
+        )}
+      </section>
+
+      <section className="card card-danger">
+        <h2>Hapus akun</h2>
+        <p className="muted small">
+          Menghapus akun juga menghapus seluruh riwayat latihan dan skor peringkat. Tindakan ini permanen.
+        </p>
+        <form onSubmit={deleteAccount} className="stack">
+          <div className="field">
+            <label htmlFor="confirm-name">Ketik @{user.username} untuk konfirmasi</label>
+            <input
+              id="confirm-name"
+              className="input"
+              value={confirmName}
+              onChange={(e) => setConfirmName(e.target.value)}
+              autoComplete="off"
+              required
+            />
+          </div>
+          {user.provider === "local" ? (
+            <div className="field">
+              <label htmlFor="confirm-pw">Password</label>
+              <input
+                id="confirm-pw"
+                className="input"
+                type="password"
+                autoComplete="current-password"
+                value={confirmPw}
+                onChange={(e) => setConfirmPw(e.target.value)}
+                required
+              />
+            </div>
+          ) : null}
+          <div>
+            <button
+              className="btn btn-danger"
+              type="submit"
+              disabled={dangerBusy || confirmName.trim().toLowerCase() !== user.username}
+            >
+              {dangerBusy ? "Menghapus…" : "Hapus akun permanen"}
+            </button>
+          </div>
+        </form>
       </section>
     </div>
   );

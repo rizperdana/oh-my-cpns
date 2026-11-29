@@ -523,6 +523,60 @@ app.post("/api/auth/logout", async (c) => {
   return c.json({ ok: true });
 });
 
+app.post("/api/auth/password", async (c) => {
+  const user = c.get("user");
+  if (!user) return c.json({ error: "unauthorized" }, 401);
+  if (user.provider !== "local" || !user.password_hash || !user.password_salt) {
+    return c.json({ error: "no_password", message: "Akun ini masuk lewat Google, jadi tidak punya password lokal." }, 400);
+  }
+  if (!allow(`password:${user.id}`, 5, 10 * 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak percobaan ubah password. Coba lagi nanti." }, 429);
+  }
+  const body = await c.req.json<{ currentPassword?: string; newPassword?: string }>().catch(() => ({} as { currentPassword?: string; newPassword?: string }));
+  const current = typeof body.currentPassword === "string" ? body.currentPassword : "";
+  const next = typeof body.newPassword === "string" ? body.newPassword : "";
+  if (next.length < 8 || next.length > 200) {
+    return c.json({ error: "invalid_password", message: "Password baru minimal 8 karakter." }, 400);
+  }
+  if (next === current) return c.json({ error: "same_password", message: "Password baru harus berbeda dari yang sekarang." }, 400);
+  if (!(await auth.verifyPassword(current, user.password_hash, user.password_salt))) {
+    return c.json({ error: "wrong_password", message: "Password saat ini tidak cocok." }, 400);
+  }
+  const { hash, salt } = await auth.hashPassword(next);
+  await c.env.DB.batch([
+    c.env.DB.prepare("UPDATE users SET password_hash = ?, password_salt = ? WHERE id = ?").bind(hash, salt, user.id),
+    c.env.DB.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id),
+  ]);
+  await auth.createSession(c, user.id);
+  return c.json({ ok: true });
+});
+
+app.delete("/api/auth/account", async (c) => {
+  const user = c.get("user");
+  if (!user) return c.json({ error: "unauthorized" }, 401);
+  if (!allow(`delete-account:${user.id}`, 3, 10 * 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak permintaan hapus akun. Coba lagi nanti." }, 429);
+  }
+  const body = await c.req.json<{ confirm?: string; password?: string }>().catch(() => ({} as { confirm?: string; password?: string }));
+  if ((body.confirm ?? "").trim().toLowerCase() !== user.username) {
+    return c.json({ error: "confirm_mismatch", message: `Ketik username @${user.username} persis untuk konfirmasi.` }, 400);
+  }
+  if (user.password_hash && user.password_salt) {
+    const pw = typeof body.password === "string" ? body.password : "";
+    if (!(await auth.verifyPassword(pw, user.password_hash, user.password_salt))) {
+      return c.json({ error: "wrong_password", message: "Password salah, akun belum dihapus." }, 400);
+    }
+  }
+  await auth.destroySession(c);
+  const db = c.env.DB;
+  await db.batch([
+    db.prepare("DELETE FROM attempts WHERE user_id = ?").bind(user.id),
+    db.prepare("DELETE FROM sessions WHERE user_id = ?").bind(user.id),
+    db.prepare("DELETE FROM users WHERE id = ?").bind(user.id),
+  ]);
+  return c.json({ ok: true });
+});
+
 app.get("/api/auth/google/start", async (c) => {
   if (!c.env.GOOGLE_CLIENT_ID) return c.json({ error: "google_not_configured" }, 503);
   const state = auth.randomToken(16);
