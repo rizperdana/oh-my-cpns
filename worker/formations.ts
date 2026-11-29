@@ -106,15 +106,18 @@ export interface FormationQuery {
   level?: string;
   group?: string;
   major?: string;
+  ids?: string;
   sort?: string;
   page: number;
   limit: number;
 }
 
-export function listFormations({ q, agency, level, group, major, sort, page, limit }: FormationQuery) {
+export function listFormations({ q, agency, level, group, major, ids, sort, page, limit }: FormationQuery) {
   const needle = (q ?? "").trim().toLowerCase();
+  const wanted = ids ? new Set(ids.split(",").filter(Boolean).slice(0, 200)) : null;
   const filtered = sortedRows(sort ?? "quota").filter(
     (f) =>
+      (!wanted || wanted.has(f.id)) &&
       (!needle || f.search.includes(needle)) &&
       (!agency || f.agency === agency) &&
       (!level || f.education_level === level) &&

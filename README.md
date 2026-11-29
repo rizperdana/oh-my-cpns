@@ -18,9 +18,18 @@ Live: <https://oh-my-cpns.anonmail56671121.workers.dev>
   25 Nov 2026 – 22 Mei 2027, ambang batas, dan FAQ singkat.
 - **Latihan & Ujian** — SKD (TWK 30 / TIU 35 / TKP 45, 100 menit) dan SKB 40 soal
   (30 soal rumpun formasi + 10 soal lintas rumpun). Opsi jawaban diacak per percobaan.
+- **Latihan cepat** (`/dril`) — 10 soal per bagian, jawaban dan pembahasan langsung
+  terbuka, tanpa menulis baris D1 dan tanpa masuk peringkat. SKB mengikuti rumpun
+  jabatan yang dipilih.
+- **Shortlist formasi** — tanda bintang pada daftar formasi disimpan di
+  `localStorage` perangkat (maksimal 200), lalu bisa disaring lewat chip
+  `★ Shortlist`. Tidak perlu akun dan tidak menulis D1.
 - **Papan peringkat** — skor tertinggi per mode dan kelompok.
 - **Deteksi kecurangan** — 11 sinyal (pindah tab, salin-tempel, waktu tak wajar, …)
   ditandai saat submit; pelamar memilih hasilnya masuk peringkat atau latihan biasa.
+- **Pengerasan** — header keamanan (CSP, HSTS, nosniff, frame-ancestors) untuk SPA
+  dan API, pembatas laju per IP pada login, pendaftaran, pembuatan ujian, dan latihan
+  cepat, serta pesan ramah saat kuota tulis D1 harian habis.
 
 ## Tumpukan
 

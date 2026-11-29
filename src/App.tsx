@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import Layout from "./components/Layout";
 import { AuthProvider } from "./lib/auth";
+import Drill from "./pages/Drill";
 import Exam from "./pages/Exam";
 import Flow from "./pages/Flow";
 import FormationDetail from "./pages/FormationDetail";
@@ -22,6 +23,7 @@ export default function App() {
             <Route path="/formasi/:id" element={<FormationDetail />} />
             <Route path="/alur" element={<Flow />} />
             <Route path="/latihan" element={<Practice />} />
+            <Route path="/dril" element={<Drill />} />
             <Route path="/ujian/:id" element={<Exam />} />
             <Route path="/peringkat" element={<Leaderboard />} />
             <Route path="/masuk" element={<Login />} />

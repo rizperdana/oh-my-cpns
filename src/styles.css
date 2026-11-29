@@ -812,6 +812,39 @@ small,
   font-size: 0.78rem;
 }
 
+.chip {
+  cursor: pointer;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.chip:hover {
+  border-color: var(--accent);
+}
+
+.chip-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.star-btn {
+  padding: 0.1rem 0.2rem;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.star-btn:hover,
+.star-on {
+  color: var(--warning);
+}
+
 .faq {
   display: flex;
   flex-direction: column;
@@ -1052,6 +1085,38 @@ small,
 .option.selected .option-key {
   background: var(--accent);
   color: #fff;
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option-correct {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
+.option-wrong {
+  border-color: var(--error);
+  background: var(--error-soft);
+}
+
+.option-dim {
+  opacity: 0.6;
+}
+
+.drill-feedback {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.drill-feedback p {
+  margin: 0;
 }
 
 .exam-actions {

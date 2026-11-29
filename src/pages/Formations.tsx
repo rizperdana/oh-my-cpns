@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { api, formatNumber } from "../lib/api";
+import { toggleShortlist, useShortlist } from "../lib/shortlist";
 import ComboBox from "../components/ComboBox";
 import type { Facets, Formation } from "../lib/types";
 
@@ -21,6 +22,9 @@ export default function Formations() {
   const major = params.get("major") ?? "";
   const sort = params.get("sort") ?? "quota";
   const page = Number(params.get("page") ?? 1) || 1;
+  const starred = params.get("shortlist") === "1";
+  const shortlistIds = useShortlist();
+  const shortlistKey = shortlistIds.join(",");
 
   const [query, setQuery] = useState(q);
   const [data, setData] = useState<ListResponse | null>(null);
@@ -45,7 +49,7 @@ export default function Formations() {
     if (level) search.set("level", level);
     if (group) search.set("group", group);
     if (major) search.set("major", major);
-    if (sort) search.set("sort", sort);
+    if (starred) search.set("ids", shortlistKey);
     search.set("page", String(page));
     api<ListResponse>(`/api/formations?${search}`)
       .then((res) => {
@@ -58,9 +62,9 @@ export default function Formations() {
     return () => {
       alive = false;
     };
-  }, [q, agency, level, group, major, sort, page]);
+  }, [q, agency, level, group, major, sort, page, starred, shortlistKey]);
 
-  const activeFilters = [agency, level, group, major].filter(Boolean).length;
+  const activeFilters = [agency, level, group, major].filter(Boolean).length + (starred ? 1 : 0);
 
   const update = (patch: Record<string, string>) => {
     const next = new URLSearchParams(params);
@@ -160,6 +164,17 @@ export default function Formations() {
         ) : null}
       </form>
 
+      <div className="chips">
+        <button
+          type="button"
+          className={`chip ${starred ? "chip-active" : ""}`}
+          aria-pressed={starred}
+          onClick={() => update({ shortlist: starred ? "" : "1" })}
+        >
+          ★ Shortlist ({shortlistIds.length})
+        </button>
+      </div>
+
       {error ? <p className="error">{error}</p> : null}
       {loading && !data ? <p className="muted">Memuat formasi…</p> : null}
 
@@ -176,6 +191,7 @@ export default function Formations() {
             <table className="table">
               <thead>
                 <tr>
+                  <th aria-label="Simpan" />
                   <th>Instansi</th>
                   <th>Jabatan</th>
                   <th>Jenjang</th>
@@ -191,6 +207,17 @@ export default function Formations() {
                   const khusus = f.quota_disabilitas + f.quota_papua + f.quota_cumlaude;
                   return (
                     <tr key={f.id}>
+                      <td>
+                        <button
+                          type="button"
+                          className={`star-btn ${shortlistIds.includes(f.id) ? "star-on" : ""}`}
+                          aria-label={shortlistIds.includes(f.id) ? "Hapus dari shortlist" : "Simpan ke shortlist"}
+                          aria-pressed={shortlistIds.includes(f.id)}
+                          onClick={() => toggleShortlist(f.id)}
+                        >
+                          {shortlistIds.includes(f.id) ? "★" : "☆"}
+                        </button>
+                      </td>
                       <td>
                         <span className="cell-strong">{f.agency_short ?? f.agency}</span>
                         <span className="cell-sub">{f.agency}</span>

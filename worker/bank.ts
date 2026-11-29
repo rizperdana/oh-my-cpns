@@ -267,3 +267,56 @@ export function toOriginalChoice(q: Question, attemptId: string, displayedIndex:
   const original = order[displayedIndex];
   return original === undefined ? null : original;
 }
+
+export type DrillSection = "TWK" | "TIU" | "TKP" | "SKB";
+
+/**
+ * Set soal latihan cepat: tidak disimpan ke D1, dibangkitkan dari seed klien.
+ * SKB memakai ~80% soal rumpun dan sisanya soal lintas rumpun.
+ */
+export function buildDrill(
+  section: DrillSection,
+  count: number,
+  seed: string,
+  groupKey?: string | null,
+): Question[] {
+  const rand = mulberry32(seedFrom(seed));
+  if (section === "SKB") {
+    const bank = (groupKey && SKB_BANKS.get(groupKey)) || SKB_BANKS.get("administrasi")!;
+    const ownCount = Math.max(0, count - Math.ceil(count * 0.2));
+    const own = pickByTopic(bank.questions, ownCount, rand);
+    return [...own, ...pickByTopic(UMUM_QUESTIONS, count - own.length, rand)];
+  }
+  return pickByTopic(SKD_BANK[section], count, rand);
+}
+
+/** Soal + urutan opsi untuk latihan cepat, termasuk kunci dan pembahasan. */
+export function revealQuestion(q: Question, seed: string): {
+  id: string;
+  section: Question["section"];
+  topic: string;
+  difficulty: number;
+  stem: string;
+  stem_svg: string | null;
+  option_type: string | null;
+  options: string[];
+  answer: number | null;
+  weights: number[] | null;
+  explanation: string;
+} {
+  const order = displayOrder(q, seed);
+  const weights = q.weights;
+  return {
+    id: q.id,
+    section: q.section,
+    topic: q.topic,
+    difficulty: q.difficulty,
+    stem: q.stem,
+    stem_svg: q.stem_svg,
+    option_type: q.option_type,
+    options: order.map((i) => q.options[i]),
+    answer: q.answer === null ? null : order.indexOf(q.answer),
+    weights: weights ? order.map((i) => weights[i]) : null,
+    explanation: q.explanation,
+  };
+}

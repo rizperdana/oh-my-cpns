@@ -3,13 +3,17 @@ import type { Env, AttemptRow, UserRow, Variables } from "./types";
 import * as auth from "./auth";
 import {
   bankStats,
+  buildDrill,
   buildSkdAttempt,
   buildSkbAttempt,
   getQuestions,
   presentQuestion,
+  revealQuestion,
   skbGroupLabel,
   toOriginalChoice,
+  type DrillSection,
 } from "./bank";
+import { allow, clientIp } from "./limit";
 import { detectFlags, flagSeverity, scoreAttempt, type AnswerEntry, type ClientSignals } from "./scoring";
 import type { Question } from "./scoring";
 import flow from "../data/flow.json";
@@ -28,9 +32,23 @@ const app = new Hono<{ Bindings: Env; Variables: Variables }>();
 const SKD_MINUTES = 100;
 const SKB_MINUTES = 60;
 
+// Header keamanan dasar untuk semua respons (HTML aset dan API).
 app.use("*", async (c, next) => {
   c.set("user", await auth.currentUser(c));
   await next();
+  const h = c.res.headers;
+  h.set("X-Content-Type-Options", "nosniff");
+  h.set("X-Frame-Options", "DENY");
+  h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=()");
+  h.set("Cross-Origin-Opener-Policy", "same-origin");
+  h.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  if (!h.has("Content-Security-Policy")) {
+    h.set(
+      "Content-Security-Policy",
+      "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+    );
+  }
 });
 
 
@@ -70,6 +88,30 @@ app.get("/api/health", (c) =>
 );
 app.get("/api/flow", (c) => c.json(flow));
 
+// Latihan cepat: soal langsung dibuka jawabannya, tidak ada baris D1 yang ditulis.
+app.get("/api/drill", (c) => {
+  if (!allow(`drill:${clientIp(c.req.raw.headers)}`, 60, 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak permintaan. Tunggu sebentar." }, 429);
+  }
+  const rawSection = (c.req.query("section") ?? "TIU").toUpperCase();
+  const section: DrillSection =
+    rawSection === "TWK" || rawSection === "TIU" || rawSection === "TKP" || rawSection === "SKB" ? rawSection : "TIU";
+  const count = Math.min(25, Math.max(5, Number(c.req.query("count") ?? 10) || 10));
+  const groupKey = c.req.query("group") ?? null;
+  const seed = (c.req.query("seed") ?? "").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 32) || auth.randomToken(8);
+  const questions = buildDrill(section, count, seed, groupKey);
+  if (!questions.length) return c.json({ error: "bank_empty" }, 503);
+  return c.json({
+    drill: {
+      section,
+      seed,
+      groupKey: section === "SKB" ? groupKey : null,
+      groupLabel: section === "SKB" ? skbGroupLabel(groupKey) : null,
+      questions: questions.map((q) => revealQuestion(q, seed)),
+    },
+  });
+});
+
 app.put("/api/me/formation", async (c) => {
   const user = c.get("user");
   if (!user) return c.json({ error: "unauthorized" }, 401);
@@ -94,6 +136,7 @@ app.get("/api/formations", (c) => {
       level: c.req.query("level"),
       group: c.req.query("group"),
       major: c.req.query("major"),
+      ids: c.req.query("ids"),
       sort: c.req.query("sort"),
       page,
       limit,
@@ -156,6 +199,10 @@ function clientView(questions: Question[], attemptId: string) {
 }
 
 app.post("/api/attempts", async (c) => {
+  // Satu baris D1 per attempt: batasi supaya kuota tulis harian tidak habis oleh skrip.
+  if (!allow(`attempts:${clientIp(c.req.raw.headers)}`, 20, 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak ujian dibuat. Tunggu sebentar." }, 429);
+  }
   const body = await c.req.json<{ mode?: "skd" | "skb"; groupKey?: string; formationId?: string }>();
   const mode = body.mode === "skb" ? "skb" : "skd";
   const user = c.get("user");
@@ -435,6 +482,9 @@ app.post("/api/auth/register", async (c) => {
   const body = await c.req.json<{ username?: string; password?: string; displayName?: string }>();
   const creds = validCredentials(body.username, body.password);
   if (!creds) return c.json({ error: "invalid_credentials", message: "Username 3–20 karakter (a-z, 0-9, _ .), password minimal 8 karakter." }, 400);
+  if (!allow(`register:${clientIp(c.req.raw.headers)}`, 5, 10 * 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak pendaftaran dari jaringan ini. Coba lagi nanti." }, 429);
+  }
   const exists = await c.env.DB.prepare("SELECT 1 FROM users WHERE username = ?").bind(creds.username).first();
   if (exists) return c.json({ error: "username_taken" }, 409);
   const { hash, salt } = await auth.hashPassword(creds.password);
@@ -454,6 +504,9 @@ app.post("/api/auth/login", async (c) => {
   const body = await c.req.json<{ username?: string; password?: string }>();
   const creds = validCredentials(body.username, body.password);
   if (!creds) return c.json({ error: "invalid_credentials" }, 400);
+  if (!allow(`login:${clientIp(c.req.raw.headers)}`, 10, 5 * 60_000) || !allow(`login-user:${creds.username}`, 20, 10 * 60_000)) {
+    return c.json({ error: "rate_limited", message: "Terlalu banyak percobaan masuk. Tunggu beberapa menit." }, 429);
+  }
   const user = await c.env.DB.prepare("SELECT * FROM users WHERE username = ? AND provider = 'local'")
     .bind(creds.username)
     .first<UserRow>();

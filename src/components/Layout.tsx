@@ -6,6 +6,7 @@ const NAV = [
   { to: "/formasi", label: "Formasi" },
   { to: "/alur", label: "Alur CPNS" },
   { to: "/latihan", label: "Latihan" },
+  { to: "/dril", label: "Dril cepat" },
   { to: "/peringkat", label: "Peringkat" },
 ];
 

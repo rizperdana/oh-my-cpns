@@ -1,9 +1,30 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
+import { Rendered } from "../components/Rendered";
 import { api, errorMessage, formatDuration } from "../lib/api";
 import { useAuth } from "../lib/auth";
 import type { AttemptDetail, ClientQuestion, Flag, Result } from "../lib/types";
 
+/**
+ * Jawaban hanya hidup di memori. Salinan draf di perangkat melindungi peserta
+ * dari refresh/HP mati saat ujian 100 menit, tanpa menambah tulisan D1.
+ */
+const draftKey = (id: string) => `omcpns.draft.${id}`;
+
+function readDraft(id: string): { answers: Record<string, Answer>; doubts: Record<string, boolean>; index: number } | null {
+  try {
+    const raw = JSON.parse(localStorage.getItem(draftKey(id)) ?? "null") as {
+      answers?: Record<string, Answer>;
+      doubts?: Record<string, boolean>;
+      index?: number;
+      ts?: number;
+    } | null;
+    if (!raw || typeof raw.ts !== "number" || Date.now() - raw.ts > 6 * 3600_000) return null;
+    return { answers: raw.answers ?? {}, doubts: raw.doubts ?? {}, index: raw.index ?? 0 };
+  } catch {
+    return null;
+  }
+}
 interface Answer {
   choice: number | null;
   ms?: number;
@@ -38,21 +59,6 @@ const emptySignals = () => ({
   keydown_allowed: true,
 });
 
-/** Bank menyimpan sebagian opsi sebagai markup SVG (soal figural). */
-const isSvg = (text: string) => /^\s*<svg[\s>]/i.test(text);
-
-/** Buang bagian markup yang bisa menjalankan skrip sebelum masuk DOM. */
-function safeSvg(markup: string): string {
-  return markup
-    .replace(/<script[\s\S]*?<\/script>/gi, "")
-    .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
-    .replace(/javascript:/gi, "");
-}
-
-function Rendered({ text }: { text: string }) {
-  if (!isSvg(text)) return <>{text}</>;
-  return <span className="svg-box" dangerouslySetInnerHTML={{ __html: safeSvg(text) }} />;
-}
 
 export default function Exam() {
   const { id } = useParams();
@@ -108,6 +114,12 @@ export default function Exam() {
             needsAccount: false,
           });
         } else {
+          const draft = readDraft(a.id);
+          if (draft) {
+            setAnswers(draft.answers);
+            setDoubts(draft.doubts);
+            setIndex(Math.min(a.questions.length - 1, Math.max(0, draft.index)));
+          }
           setRemaining(Math.max(0, new Date(a.deadlineAt).getTime() - Date.now()));
         }
       })
@@ -116,6 +128,15 @@ export default function Exam() {
       alive = false;
     };
   }, [id]);
+
+  useEffect(() => {
+    if (!id || result) return;
+    try {
+      localStorage.setItem(draftKey(id), JSON.stringify({ answers, doubts, index, ts: Date.now() }));
+    } catch {
+      /* kuota storage penuh: ujian tetap berjalan */
+    }
+  }, [id, answers, doubts, index, result]);
 
   const submit = useCallback(async () => {
     if (!id || submittedRef.current) return;
@@ -127,6 +148,11 @@ export default function Exam() {
         method: "POST",
         body: JSON.stringify({ answers: answersRef.current, signals: signals.current, submission: "casual" }),
       });
+      try {
+        localStorage.removeItem(draftKey(id));
+      } catch {
+        /* storage penuh/mode privat: tidak menghalangi submit */
+      }
       setResult(res.result);
     } catch (err) {
       setError(errorMessage(err));
@@ -403,7 +429,7 @@ export default function Exam() {
             <Rendered text={current.stem} />
           </p>
           {current.stem_svg ? (
-            <div className="stem-svg" dangerouslySetInnerHTML={{ __html: safeSvg(current.stem_svg) }} />
+            <div className="stem-svg"><Rendered text={current.stem_svg} /></div>
           ) : null}
 
           <div className={current.option_type === "svg" ? "options options-svg" : "options"}>
@@ -688,7 +714,7 @@ function ReviewList({ questions }: { questions: ReviewQuestion[] }) {
                 <Rendered text={q.stem} />
               </p>
               {q.stem_svg ? (
-                <div className="stem-svg" dangerouslySetInnerHTML={{ __html: safeSvg(q.stem_svg) }} />
+                <div className="stem-svg"><Rendered text={q.stem_svg} /></div>
               ) : null}
               <ul className="review-options">
                 {q.options.map((option, oi) => {
