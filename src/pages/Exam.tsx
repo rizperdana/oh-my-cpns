@@ -130,13 +130,13 @@ export default function Exam() {
   }, [id]);
 
   useEffect(() => {
-    if (!id || result) return;
+    if (!attempt || attempt.finishedAt || !id || result) return;
     try {
       localStorage.setItem(draftKey(id), JSON.stringify({ answers, doubts, index, ts: Date.now() }));
     } catch {
       /* kuota storage penuh: ujian tetap berjalan */
     }
-  }, [id, answers, doubts, index, result]);
+  }, [attempt, id, answers, doubts, index, result]);
 
   const submit = useCallback(async () => {
     if (!id || submittedRef.current) return;
