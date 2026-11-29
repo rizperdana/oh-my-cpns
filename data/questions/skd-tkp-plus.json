@@ -1,0 +1,1205 @@
+{
+  "section": "TKP",
+  "questions": [
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-001",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Antrean layanan panjang dan warga mulai mengeluh. Respons Anda?",
+      "options": [
+        "Meneruskan keluhan ke atasan tanpa tindakan",
+        "Menyarankan warga kembali besok",
+        "Meminta warga menunggu sambil menjelaskan penyebab antrean",
+        "Menambah loket sementara dan menginformasikan estimasi tunggu"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-002",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang warga tidak memahami alur layanan karena bahasanya berbeda. Respons Anda?",
+      "options": [
+        "Memberi tahu bahwa alur sudah tertulis di papan pengumuman",
+        "Meminta warga membawa pendamping lain hari",
+        "Meminta rekan yang lebih paham bahasa tersebut membantu",
+        "Membantu dengan bahasa sederhana dan brosur alur yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-003",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Sistem layanan daring down saat jam sibuk. Respons Anda?",
+      "options": [
+        "Meminta warga menunggu sambil menjelaskan penyebab antrean",
+        "Menyarankan warga kembali besok",
+        "Meneruskan keluhan ke atasan tanpa tindakan",
+        "Menambah loket sementara dan menginformasikan estimasi tunggu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-004",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Warga meminta dokumen selesai hari ini padahal prosedur butuh dua hari. Respons Anda?",
+      "options": [
+        "Meminta rekan yang lebih paham bahasa tersebut membantu",
+        "Meminta warga membawa pendamping lain hari",
+        "Memberi tahu bahwa alur sudah tertulis di papan pengumuman",
+        "Membantu dengan bahasa sederhana dan brosur alur yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-005",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Warga penyandang disabilitas kesulitan mengakses loket. Respons Anda?",
+      "options": [
+        "Meminta warga menunggu sambil menjelaskan penyebab antrean",
+        "Menyarankan warga kembali besok",
+        "Meneruskan keluhan ke atasan tanpa tindakan",
+        "Menambah loket sementara dan menginformasikan estimasi tunggu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-006",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Layanan pengaduan menerima keluhan yang sama untuk kelima kalinya. Respons Anda?",
+      "options": [
+        "Meminta rekan yang lebih paham bahasa tersebut membantu",
+        "Memberi tahu bahwa alur sudah tertulis di papan pengumuman",
+        "Meminta warga membawa pendamping lain hari",
+        "Membantu dengan bahasa sederhana dan brosur alur yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-007",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Warga datang menjelang jam tutup dengan urusan mendesak. Respons Anda?",
+      "options": [
+        "Meminta warga menunggu sambil menjelaskan penyebab antrean",
+        "Meneruskan keluhan ke atasan tanpa tindakan",
+        "Menyarankan warga kembali besok",
+        "Menambah loket sementara dan menginformasikan estimasi tunggu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-008",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Informasi di papan layanan tidak sesuai prosedur terbaru. Respons Anda?",
+      "options": [
+        "Meminta rekan yang lebih paham bahasa tersebut membantu",
+        "Memberi tahu bahwa alur sudah tertulis di papan pengumuman",
+        "Meminta warga membawa pendamping lain hari",
+        "Membantu dengan bahasa sederhana dan brosur alur yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-009",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Seorang warga meminta dilayani di luar antrean karena mengenal Anda. Respons Anda?",
+      "options": [
+        "Meneruskan keluhan ke atasan tanpa tindakan",
+        "Menyarankan warga kembali besok",
+        "Meminta warga menunggu sambil menjelaskan penyebab antrean",
+        "Menambah loket sementara dan menginformasikan estimasi tunggu"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-pelayanan-pu-010",
+      "topic": "Pelayanan Publik",
+      "difficulty": 2,
+      "stem": "Anda mengetahui rekan menolak melayani warga tanpa alasan jelas. Respons Anda?",
+      "options": [
+        "Meminta rekan yang lebih paham bahasa tersebut membantu",
+        "Meminta warga membawa pendamping lain hari",
+        "Memberi tahu bahwa alur sudah tertulis di papan pengumuman",
+        "Membantu dengan bahasa sederhana dan brosur alur yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-001",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Anda menerima tugas yang belum pernah dikerjakan dengan tenggat singkat. Respons Anda?",
+      "options": [
+        "Mengerjakan sebisanya lalu meminta tambahan waktu",
+        "Menunda sampai ada contoh dari rekan",
+        "Menolak karena belum pernah dikerjakan",
+        "Mempelajari prosedur, menyusun rencana, dan meminta arahan bila perlu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-002",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Ada rekan yang sering datang terlambat sehingga pekerjaan tim tertunda. Respons Anda?",
+      "options": [
+        "Melaporkan ke atasan tanpa berbicara dulu",
+        "Memarahi di depan tim",
+        "Membiarkan karena bukan tanggung jawab Anda",
+        "Mengingatkan secara pribadi dan menawarkan bantuan pengaturan waktu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-003",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Atasan meminta laporan di luar prosedur yang berlaku. Respons Anda?",
+      "options": [
+        "Menunda sampai ada contoh dari rekan",
+        "Menolak karena belum pernah dikerjakan",
+        "Mengerjakan sebisanya lalu meminta tambahan waktu",
+        "Mempelajari prosedur, menyusun rencana, dan meminta arahan bila perlu"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-004",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Anda menemukan kesalahan data pada laporan yang sudah dikirim. Respons Anda?",
+      "options": [
+        "Melaporkan ke atasan tanpa berbicara dulu",
+        "Memarahi di depan tim",
+        "Membiarkan karena bukan tanggung jawab Anda",
+        "Mengingatkan secara pribadi dan menawarkan bantuan pengaturan waktu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-005",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Pekerjaan menumpuk sementara rekan cuti. Respons Anda?",
+      "options": [
+        "Mengerjakan sebisanya lalu meminta tambahan waktu",
+        "Menolak karena belum pernah dikerjakan",
+        "Menunda sampai ada contoh dari rekan",
+        "Mempelajari prosedur, menyusun rencana, dan meminta arahan bila perlu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-006",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Anda diminta menandatangani dokumen yang belum Anda periksa. Respons Anda?",
+      "options": [
+        "Membiarkan karena bukan tanggung jawab Anda",
+        "Memarahi di depan tim",
+        "Melaporkan ke atasan tanpa berbicara dulu",
+        "Mengingatkan secara pribadi dan menawarkan bantuan pengaturan waktu"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-007",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Rapat membahas hal yang bukan kewenangan unit Anda. Respons Anda?",
+      "options": [
+        "Mengerjakan sebisanya lalu meminta tambahan waktu",
+        "Menunda sampai ada contoh dari rekan",
+        "Menolak karena belum pernah dikerjakan",
+        "Mempelajari prosedur, menyusun rencana, dan meminta arahan bila perlu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-008",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Pelatihan wajib diadakan bersamaan dengan tenggat laporan utama. Respons Anda?",
+      "options": [
+        "Melaporkan ke atasan tanpa berbicara dulu",
+        "Membiarkan karena bukan tanggung jawab Anda",
+        "Memarahi di depan tim",
+        "Mengingatkan secara pribadi dan menawarkan bantuan pengaturan waktu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-009",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Anda menemukan prosedur lama yang menghambat pekerjaan sehari-hari. Respons Anda?",
+      "options": [
+        "Mengerjakan sebisanya lalu meminta tambahan waktu",
+        "Menunda sampai ada contoh dari rekan",
+        "Menolak karena belum pernah dikerjakan",
+        "Mempelajari prosedur, menyusun rencana, dan meminta arahan bila perlu"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-profesionali-010",
+      "topic": "Profesionalisme",
+      "difficulty": 2,
+      "stem": "Rekan meminta Anda menyelesaikan tugasnya karena ia ingin pulang cepat. Respons Anda?",
+      "options": [
+        "Membiarkan karena bukan tanggung jawab Anda",
+        "Memarahi di depan tim",
+        "Melaporkan ke atasan tanpa berbicara dulu",
+        "Mengingatkan secara pribadi dan menawarkan bantuan pengaturan waktu"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-001",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Unit lain lambat merespons permintaan data yang Anda butuhkan. Respons Anda?",
+      "options": [
+        "Mengirim ulang permintaan dengan penjelasan lebih rinci",
+        "Meneruskan ke atasan agar ditegur",
+        "Menunggu sampai dibalas",
+        "Menghubungi penanggung jawab, menjelaskan urgensi, dan menyepakati tenggat"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-002",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Anda ditugaskan memimpin tim lintas unit yang baru pertama kali bekerja sama. Respons Anda?",
+      "options": [
+        "Meminta atasan menunjuk ketua tim",
+        "Menjalankan sendiri semua bagian penting",
+        "Membagi tugas berdasarkan unit asal",
+        "Menyusun pembagian peran dan kanal koordinasi yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-003",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Rekan dari daerah membutuhkan panduan teknis yang Anda kuasai. Respons Anda?",
+      "options": [
+        "Mengirim ulang permintaan dengan penjelasan lebih rinci",
+        "Meneruskan ke atasan agar ditegur",
+        "Menunggu sampai dibalas",
+        "Menghubungi penanggung jawab, menjelaskan urgensi, dan menyepakati tenggat"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-004",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Terjadi perbedaan pemahaman kewenangan antarunit dalam satu kegiatan. Respons Anda?",
+      "options": [
+        "Meminta atasan menunjuk ketua tim",
+        "Menjalankan sendiri semua bagian penting",
+        "Membagi tugas berdasarkan unit asal",
+        "Menyusun pembagian peran dan kanal koordinasi yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-005",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Anda butuh dukungan ahli dari instansi lain untuk kegiatan mendesak. Respons Anda?",
+      "options": [
+        "Mengirim ulang permintaan dengan penjelasan lebih rinci",
+        "Menunggu sampai dibalas",
+        "Meneruskan ke atasan agar ditegur",
+        "Menghubungi penanggung jawab, menjelaskan urgensi, dan menyepakati tenggat"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-006",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Mitra kerja mengirim data dengan format yang tidak sesuai kesepakatan. Respons Anda?",
+      "options": [
+        "Membagi tugas berdasarkan unit asal",
+        "Menjalankan sendiri semua bagian penting",
+        "Meminta atasan menunjuk ketua tim",
+        "Menyusun pembagian peran dan kanal koordinasi yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-007",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Rapat koordinasi selalu dihadiri orang yang berbeda-beda. Respons Anda?",
+      "options": [
+        "Mengirim ulang permintaan dengan penjelasan lebih rinci",
+        "Meneruskan ke atasan agar ditegur",
+        "Menunggu sampai dibalas",
+        "Menghubungi penanggung jawab, menjelaskan urgensi, dan menyepakati tenggat"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-008",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Anda baru memimpin unit dan perlu mengenal mitra strategis. Respons Anda?",
+      "options": [
+        "Membagi tugas berdasarkan unit asal",
+        "Meminta atasan menunjuk ketua tim",
+        "Menjalankan sendiri semua bagian penting",
+        "Menyusun pembagian peran dan kanal koordinasi yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-009",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Terjadi tumpang tindih kegiatan antara unit Anda dan unit lain. Respons Anda?",
+      "options": [
+        "Mengirim ulang permintaan dengan penjelasan lebih rinci",
+        "Meneruskan ke atasan agar ditegur",
+        "Menunggu sampai dibalas",
+        "Menghubungi penanggung jawab, menjelaskan urgensi, dan menyepakati tenggat"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-jejaring-ker-010",
+      "topic": "Jejaring Kerja",
+      "difficulty": 2,
+      "stem": "Mitra dari lembaga swasta menawarkan bantuan dengan syarat promosi. Respons Anda?",
+      "options": [
+        "Meminta atasan menunjuk ketua tim",
+        "Menjalankan sendiri semua bagian penting",
+        "Membagi tugas berdasarkan unit asal",
+        "Menyusun pembagian peran dan kanal koordinasi yang jelas"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-001",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Rekan kerja baru berasal dari daerah dengan kebiasaan berbeda. Respons Anda?",
+      "options": [
+        "Membiarkan perbedaan selama pekerjaan selesai",
+        "Menghindari bekerja dengan dia",
+        "Meminta ia menyesuaikan diri sepenuhnya",
+        "Mengenal kebiasaannya dan menyesuaikan cara kerja bersama"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-002",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Kegiatan kantor dijadwalkan bertepatan dengan hari raya keagamaan rekan. Respons Anda?",
+      "options": [
+        "Tetap jalan karena agenda sudah ditetapkan",
+        "Mengganti kegiatan menjadi acara internal",
+        "Meminta rekan tersebut izin sendiri",
+        "Mengusulkan penjadwalan ulang agar semua bisa ikut"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-003",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Anda memimpin rapat dan ada peserta yang bicara dengan logat kuat. Respons Anda?",
+      "options": [
+        "Membiarkan perbedaan selama pekerjaan selesai",
+        "Menghindari bekerja dengan dia",
+        "Meminta ia menyesuaikan diri sepenuhnya",
+        "Mengenal kebiasaannya dan menyesuaikan cara kerja bersama"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-004",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Warga menyampaikan aspirasi dengan bahasa daerah di forum resmi. Respons Anda?",
+      "options": [
+        "Tetap jalan karena agenda sudah ditetapkan",
+        "Mengganti kegiatan menjadi acara internal",
+        "Meminta rekan tersebut izin sendiri",
+        "Mengusulkan penjadwalan ulang agar semua bisa ikut"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-005",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Terjadi kesalahpahaman budaya antarwarga dalam kegiatan pelayanan. Respons Anda?",
+      "options": [
+        "Membiarkan perbedaan selama pekerjaan selesai",
+        "Meminta ia menyesuaikan diri sepenuhnya",
+        "Menghindari bekerja dengan dia",
+        "Mengenal kebiasaannya dan menyesuaikan cara kerja bersama"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-006",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Anda ditugaskan ke daerah dengan adat yang sangat berbeda dari tempat asal Anda. Respons Anda?",
+      "options": [
+        "Tetap jalan karena agenda sudah ditetapkan",
+        "Meminta rekan tersebut izin sendiri",
+        "Mengganti kegiatan menjadi acara internal",
+        "Mengusulkan penjadwalan ulang agar semua bisa ikut"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-007",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Kegiatan kantor hanya melibatkan satu kelompok agama tertentu. Respons Anda?",
+      "options": [
+        "Meminta ia menyesuaikan diri sepenuhnya",
+        "Menghindari bekerja dengan dia",
+        "Membiarkan perbedaan selama pekerjaan selesai",
+        "Mengenal kebiasaannya dan menyesuaikan cara kerja bersama"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-008",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Rekan menertawakan cara bicara peserta rapat dari daerah lain. Respons Anda?",
+      "options": [
+        "Meminta rekan tersebut izin sendiri",
+        "Mengganti kegiatan menjadi acara internal",
+        "Tetap jalan karena agenda sudah ditetapkan",
+        "Mengusulkan penjadwalan ulang agar semua bisa ikut"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-009",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Warga menolak dilayani petugas lawan jenis. Respons Anda?",
+      "options": [
+        "Membiarkan perbedaan selama pekerjaan selesai",
+        "Menghindari bekerja dengan dia",
+        "Meminta ia menyesuaikan diri sepenuhnya",
+        "Mengenal kebiasaannya dan menyesuaikan cara kerja bersama"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-sosial-buday-010",
+      "topic": "Sosial Budaya",
+      "difficulty": 2,
+      "stem": "Anda harus menyampaikan kebijakan baru kepada masyarakat adat setempat. Respons Anda?",
+      "options": [
+        "Meminta rekan tersebut izin sendiri",
+        "Mengganti kegiatan menjadi acara internal",
+        "Tetap jalan karena agenda sudah ditetapkan",
+        "Mengusulkan penjadwalan ulang agar semua bisa ikut"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-001",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Anda menerima surel berisi tautan mencurigakan yang mengaku dari atasan. Respons Anda?",
+      "options": [
+        "Menghapus surel dan mengabaikannya",
+        "Membuka tautan untuk memastikan isinya",
+        "Meneruskan ke rekan untuk ditanyakan",
+        "Tidak mengklik tautan, memverifikasi ke atasan lewat kanal resmi, lalu melaporkan"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-002",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Data peserta rapat daring tersebar ke peserta yang tidak berhak. Respons Anda?",
+      "options": [
+        "Menyalahkan panitia rapat",
+        "Mendiamkan karena bukan tugas Anda",
+        "Menghapus data dari perangkat sendiri",
+        "Melaporkan kebocoran dan membantu penelusuran akses"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-003",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Aplikasi kantor yang Anda gunakan punya fitur baru yang belum dipahami tim. Respons Anda?",
+      "options": [
+        "Menghapus surel dan mengabaikannya",
+        "Membuka tautan untuk memastikan isinya",
+        "Meneruskan ke rekan untuk ditanyakan",
+        "Tidak mengklik tautan, memverifikasi ke atasan lewat kanal resmi, lalu melaporkan"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-004",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Anda menemukan unggahan hoaks tentang instansi di media sosial. Respons Anda?",
+      "options": [
+        "Menghapus data dari perangkat sendiri",
+        "Mendiamkan karena bukan tugas Anda",
+        "Menyalahkan panitia rapat",
+        "Melaporkan kebocoran dan membantu penelusuran akses"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-005",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Perangkat kerja Anda dipinjam orang lain tanpa izin. Respons Anda?",
+      "options": [
+        "Menghapus surel dan mengabaikannya",
+        "Meneruskan ke rekan untuk ditanyakan",
+        "Membuka tautan untuk memastikan isinya",
+        "Tidak mengklik tautan, memverifikasi ke atasan lewat kanal resmi, lalu melaporkan"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-006",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Anda menerima pesan berantai berisi data pribadi warga. Respons Anda?",
+      "options": [
+        "Menghapus data dari perangkat sendiri",
+        "Menyalahkan panitia rapat",
+        "Mendiamkan karena bukan tugas Anda",
+        "Melaporkan kebocoran dan membantu penelusuran akses"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-007",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Kata sandi akun dinas Anda diminta rekan untuk mempercepat pekerjaan. Respons Anda?",
+      "options": [
+        "Menghapus surel dan mengabaikannya",
+        "Meneruskan ke rekan untuk ditanyakan",
+        "Membuka tautan untuk memastikan isinya",
+        "Tidak mengklik tautan, memverifikasi ke atasan lewat kanal resmi, lalu melaporkan"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-008",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Sistem absensi daring gagal mencatat kehadiran Anda. Respons Anda?",
+      "options": [
+        "Menyalahkan panitia rapat",
+        "Mendiamkan karena bukan tugas Anda",
+        "Menghapus data dari perangkat sendiri",
+        "Melaporkan kebocoran dan membantu penelusuran akses"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-009",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Anda menemukan aplikasi tidak resmi yang mengklaim layanan instansi. Respons Anda?",
+      "options": [
+        "Menghapus surel dan mengabaikannya",
+        "Membuka tautan untuk memastikan isinya",
+        "Meneruskan ke rekan untuk ditanyakan",
+        "Tidak mengklik tautan, memverifikasi ke atasan lewat kanal resmi, lalu melaporkan"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-teknologi-in-010",
+      "topic": "Teknologi Informasi dan Komunikasi",
+      "difficulty": 2,
+      "stem": "Rapat daring dipenuhi peserta yang tidak mengaktifkan nama asli. Respons Anda?",
+      "options": [
+        "Menghapus data dari perangkat sendiri",
+        "Menyalahkan panitia rapat",
+        "Mendiamkan karena bukan tugas Anda",
+        "Melaporkan kebocoran dan membantu penelusuran akses"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-001",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Rekan kerja mulai sering menyebar ajakan memboikot negara melalui grup kantor. Respons Anda?",
+      "options": [
+        "Meninggalkan grup tanpa menjelaskan apa pun",
+        "Membalas dengan emosi di grup",
+        "Membiarkan agar tidak berkonflik",
+        "Menegur dengan sopan, menjelaskan risikonya, dan melaporkan ke kanal resmi"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-002",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Anda menemukan selebaran provokatif di lingkungan kantor. Respons Anda?",
+      "options": [
+        "Membagikan ke rekan untuk dibahas",
+        "Mengabaikan karena bukan urusan Anda",
+        "Membuang selebaran tersebut",
+        "Mengamankan bukti dan melaporkan ke pihak berwenang"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-003",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Grup keluarga meneruskan narasi yang memecah belah kebangsaan. Respons Anda?",
+      "options": [
+        "Membalas dengan emosi di grup",
+        "Membiarkan agar tidak berkonflik",
+        "Meninggalkan grup tanpa menjelaskan apa pun",
+        "Menegur dengan sopan, menjelaskan risikonya, dan melaporkan ke kanal resmi"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-004",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang peserta pelatihan mempertanyakan dasar negara secara menyerang. Respons Anda?",
+      "options": [
+        "Membagikan ke rekan untuk dibahas",
+        "Mengabaikan karena bukan urusan Anda",
+        "Membuang selebaran tersebut",
+        "Mengamankan bukti dan melaporkan ke pihak berwenang"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-005",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Anda melihat akun anonim mengajak ASN melakukan tindakan inkonstitusional. Respons Anda?",
+      "options": [
+        "Membalas dengan emosi di grup",
+        "Membiarkan agar tidak berkonflik",
+        "Meninggalkan grup tanpa menjelaskan apa pun",
+        "Menegur dengan sopan, menjelaskan risikonya, dan melaporkan ke kanal resmi"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-006",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Rekan mengajak Anda menghindari upacara kenegaraan dengan alasan tidak penting. Respons Anda?",
+      "options": [
+        "Membuang selebaran tersebut",
+        "Mengabaikan karena bukan urusan Anda",
+        "Membagikan ke rekan untuk dibahas",
+        "Mengamankan bukti dan melaporkan ke pihak berwenang"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-007",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Anda menemukan konten yang menghina simbol negara di grup kerja. Respons Anda?",
+      "options": [
+        "Meninggalkan grup tanpa menjelaskan apa pun",
+        "Membiarkan agar tidak berkonflik",
+        "Membalas dengan emosi di grup",
+        "Menegur dengan sopan, menjelaskan risikonya, dan melaporkan ke kanal resmi"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-008",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Seorang tokoh mengajak warga menolak hasil musyawarah resmi. Respons Anda?",
+      "options": [
+        "Membuang selebaran tersebut",
+        "Mengabaikan karena bukan urusan Anda",
+        "Membagikan ke rekan untuk dibahas",
+        "Mengamankan bukti dan melaporkan ke pihak berwenang"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        1,
+        2,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-009",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Peserta rapat mengusulkan mengganti dasar negara secara terbuka. Respons Anda?",
+      "options": [
+        "Meninggalkan grup tanpa menjelaskan apa pun",
+        "Membalas dengan emosi di grup",
+        "Membiarkan agar tidak berkonflik",
+        "Menegur dengan sopan, menjelaskan risikonya, dan melaporkan ke kanal resmi"
+      ],
+      "answer": null,
+      "weights": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    },
+    {
+      "id": "skd-tkp-plus-anti-radikal-010",
+      "topic": "Anti Radikalisme",
+      "difficulty": 2,
+      "stem": "Anda menerima ajakan menghimpun dana untuk kegiatan yang berpotensi memecah belah. Respons Anda?",
+      "options": [
+        "Membagikan ke rekan untuk dibahas",
+        "Mengabaikan karena bukan urusan Anda",
+        "Membuang selebaran tersebut",
+        "Mengamankan bukti dan melaporkan ke pihak berwenang"
+      ],
+      "answer": null,
+      "weights": [
+        2,
+        1,
+        4,
+        5
+      ],
+      "explanation": "Respons terbaik mengutamakan pelayanan, prosedur, dan koordinasi; respons terbawah menghindari tanggung jawab."
+    }
+  ]
+}

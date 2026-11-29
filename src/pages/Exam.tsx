@@ -23,16 +23,36 @@ interface ReviewQuestion {
 }
 
 const LABELS = ["A", "B", "C", "D", "E"];
+const SECTIONS = ["TWK", "TIU", "TKP", "SKB"] as const;
 
 const emptySignals = () => ({
   blur: 0,
   paste: 0,
+  copy: 0,
+  contextmenu: 0,
+  shortcut: 0,
   fullscreen_exit: 0,
   webdriver: false,
   devtools: false,
   visibility_hidden_ms: 0,
   keydown_allowed: true,
 });
+
+/** Bank menyimpan sebagian opsi sebagai markup SVG (soal figural). */
+const isSvg = (text: string) => /^\s*<svg[\s>]/i.test(text);
+
+/** Buang bagian markup yang bisa menjalankan skrip sebelum masuk DOM. */
+function safeSvg(markup: string): string {
+  return markup
+    .replace(/<script[\s\S]*?<\/script>/gi, "")
+    .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/javascript:/gi, "");
+}
+
+function Rendered({ text }: { text: string }) {
+  if (!isSvg(text)) return <>{text}</>;
+  return <span className="svg-box" dangerouslySetInnerHTML={{ __html: safeSvg(text) }} />;
+}
 
 export default function Exam() {
   const { id } = useParams();
@@ -41,6 +61,7 @@ export default function Exam() {
   const [attempt, setAttempt] = useState<AttemptDetail | null>(null);
   const [questions, setQuestions] = useState<ClientQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<string, Answer>>({});
+  const [doubts, setDoubts] = useState<Record<string, boolean>>({});
   const [index, setIndex] = useState(0);
   const [remaining, setRemaining] = useState(0);
   const [result, setResult] = useState<Result | null>(null);
@@ -49,6 +70,9 @@ export default function Exam() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [rankState, setRankState] = useState<"idle" | "saved" | "blocked">("idle");
+  const [paused, setPaused] = useState(0);
+  const [confirming, setConfirming] = useState(false);
+  const [fullscreen, setFullscreen] = useState(false);
 
   const signals = useRef(emptySignals());
   const questionStart = useRef(Date.now());
@@ -93,33 +117,24 @@ export default function Exam() {
     };
   }, [id]);
 
-  const submit = useCallback(
-    async (reason?: "time") => {
-      if (!id || submittedRef.current) return;
-      submittedRef.current = true;
-      setSubmitting(true);
-      const now = answersRef.current[questions[index]?.id ?? ""];
-      void now;
-      try {
-        const res = await api<{ result: Result }>(`/api/attempts/${id}/submit`, {
-          method: "POST",
-          body: JSON.stringify({
-            answers: answersRef.current,
-            signals: signals.current,
-            submission: "casual",
-          }),
-        });
-        setResult(res.result);
-        if (reason === "time") setError("Waktu habis — jawaban dikirim otomatis.");
-      } catch (err) {
-        setError(errorMessage(err));
-        submittedRef.current = false;
-      } finally {
-        setSubmitting(false);
-      }
-    },
-    [id, questions, index],
-  );
+  const submit = useCallback(async () => {
+    if (!id || submittedRef.current) return;
+    submittedRef.current = true;
+    setSubmitting(true);
+    setConfirming(false);
+    try {
+      const res = await api<{ result: Result }>(`/api/attempts/${id}/submit`, {
+        method: "POST",
+        body: JSON.stringify({ answers: answersRef.current, signals: signals.current, submission: "casual" }),
+      });
+      setResult(res.result);
+    } catch (err) {
+      setError(errorMessage(err));
+      submittedRef.current = false;
+    } finally {
+      setSubmitting(false);
+    }
+  }, [id]);
 
   // timer
   useEffect(() => {
@@ -128,44 +143,83 @@ export default function Exam() {
     const tick = () => {
       const left = Math.max(0, deadline - Date.now());
       setRemaining(left);
-      if (left === 0) void submit("time");
+      if (left === 0) {
+        setError("Waktu habis — jawaban dikirim otomatis.");
+        void submit();
+      }
     };
     tick();
     const timer = window.setInterval(tick, 1000);
     return () => window.clearInterval(timer);
   }, [attempt, result, submit]);
 
-  // anti-cheat signals
+  // anti-cheat signals: semua upaya menyalin, menempel, membuka menu, dan
+  // pintasan DevTools dihitung lalu diblokir supaya soal tidak bisa dibawa keluar.
   useEffect(() => {
     if (result) return;
+    const s = signals.current;
+
+    const block = (e: Event, key: "copy" | "paste" | "contextmenu") => {
+      e.preventDefault();
+      s[key] += 1;
+    };
+    const onCopy = (e: Event) => block(e, "copy");
+    const onCut = (e: Event) => block(e, "copy");
+    const onPaste = (e: Event) => block(e, "paste");
+    const onContext = (e: Event) => block(e, "contextmenu");
     const onBlur = () => {
-      signals.current.blur += 1;
+      s.blur += 1;
+      setPaused((n) => n + 1);
     };
     const onVisibility = () => {
-      if (document.visibilityState === "hidden") hiddenAt.current = Date.now();
-      else if (hiddenAt.current) {
-        signals.current.visibility_hidden_ms += Date.now() - hiddenAt.current;
+      if (document.visibilityState === "hidden") {
+        hiddenAt.current = Date.now();
+        setPaused((n) => n + 1);
+      } else if (hiddenAt.current) {
+        s.visibility_hidden_ms += Date.now() - hiddenAt.current;
         hiddenAt.current = null;
       }
     };
-    const onPaste = () => {
-      signals.current.paste += 1;
+    const onFullscreen = () => setFullscreen(Boolean(document.fullscreenElement));
+    const onBeforeUnload = (e: BeforeUnloadEvent) => {
+      if (submittedRef.current) return;
+      e.preventDefault();
+      e.returnValue = "";
     };
-    const onFullscreen = () => {
-      if (!document.fullscreenElement) signals.current.fullscreen_exit += 1;
+    const onKey = (e: KeyboardEvent) => {
+      const combo = e.ctrlKey || e.metaKey;
+      const blocked =
+        e.key === "F12" ||
+        (combo && e.shiftKey && ["I", "J", "C", "K"].includes(e.key.toUpperCase())) ||
+        (combo && ["U", "S", "P"].includes(e.key.toUpperCase()));
+      if (blocked) {
+        e.preventDefault();
+        s.shortcut += 1;
+      }
     };
-    signals.current.webdriver = Boolean((navigator as Navigator & { webdriver?: boolean }).webdriver);
-    signals.current.devtools = window.outerWidth - window.innerWidth > 200 || window.outerHeight - window.innerHeight > 240;
 
+    s.webdriver = Boolean((navigator as Navigator & { webdriver?: boolean }).webdriver);
+    s.devtools = window.outerWidth - window.innerWidth > 200 || window.outerHeight - window.innerHeight > 240;
+
+    document.addEventListener("copy", onCopy);
+    document.addEventListener("cut", onCut);
+    document.addEventListener("paste", onPaste);
+    document.addEventListener("contextmenu", onContext);
     window.addEventListener("blur", onBlur);
     document.addEventListener("visibilitychange", onVisibility);
-    document.addEventListener("paste", onPaste);
     document.addEventListener("fullscreenchange", onFullscreen);
+    window.addEventListener("beforeunload", onBeforeUnload);
+    window.addEventListener("keydown", onKey, true);
     return () => {
+      document.removeEventListener("copy", onCopy);
+      document.removeEventListener("cut", onCut);
+      document.removeEventListener("paste", onPaste);
+      document.removeEventListener("contextmenu", onContext);
       window.removeEventListener("blur", onBlur);
       document.removeEventListener("visibilitychange", onVisibility);
-      document.removeEventListener("paste", onPaste);
       document.removeEventListener("fullscreenchange", onFullscreen);
+      window.removeEventListener("beforeunload", onBeforeUnload);
+      window.removeEventListener("keydown", onKey, true);
     };
   }, [result]);
 
@@ -178,22 +232,48 @@ export default function Exam() {
     setAnswers((prev) => ({ ...prev, [current.id]: { choice, ms: elapsed } }));
   };
 
+  const goto = (next: number) => {
+    setIndex(Math.min(questions.length - 1, Math.max(0, next)));
+    questionStart.current = Date.now();
+  };
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (result) return;
-      const key = e.key.toUpperCase();
-      const pos = LABELS.indexOf(key);
+      if (result || confirming || paused) return;
+      const target = e.target as HTMLElement | null;
+      if (target && /^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)) return;
+      const pos = LABELS.indexOf(e.key.toUpperCase());
       if (pos >= 0 && pos < (current?.options.length ?? 0)) {
         e.preventDefault();
         choose(pos);
-      } else if (e.key === "ArrowRight") setIndex((i) => Math.min(questions.length - 1, i + 1));
-      else if (e.key === "ArrowLeft") setIndex((i) => Math.max(0, i - 1));
+      } else if (e.key === "ArrowRight") goto(index + 1);
+      else if (e.key === "ArrowLeft") goto(index - 1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  });
+  }, [current, index, result, confirming, paused, questions.length]);
 
   const answeredCount = useMemo(() => Object.values(answers).filter((a) => a.choice !== null).length, [answers]);
+  const doubtful = useMemo(() => Object.values(doubts).filter(Boolean).length, [doubts]);
+  const progress = questions.length ? Math.round((answeredCount / questions.length) * 100) : 0;
+
+  const nextBlank = () => {
+    for (let step = 1; step <= questions.length; step++) {
+      const at = (index + step) % questions.length;
+      if (answers[questions[at].id]?.choice === undefined) return goto(at);
+    }
+    goto(index);
+  };
+
+  const toggleFullscreen = async () => {
+    try {
+      if (document.fullscreenElement) await document.exitFullscreen();
+      else await document.documentElement.requestFullscreen();
+      setFullscreen(Boolean(document.fullscreenElement));
+    } catch {
+      setError("Browser menolak mode layar penuh. Ujian tetap bisa dikerjakan.");
+    }
+  };
 
   const saveAsRank = async () => {
     if (!id) return;
@@ -241,40 +321,74 @@ export default function Exam() {
   if (!current) return <p className="muted">Soal belum tersedia.</p>;
 
   const lowTime = remaining < 5 * 60_000;
+  const sections = SECTIONS.map((name) => ({
+    name,
+    items: questions.map((q, i) => ({ q, i })).filter(({ q }) => q.section === name),
+  })).filter((s) => s.items.length > 0);
 
   return (
-    <div className="exam">
+    <div className={paused ? "exam exam-paused" : "exam"}>
       <header className="exam-bar">
-        <div>
+        <div className="exam-meta">
           <span className="pill">{attempt.mode.toUpperCase()}</span>
-          {attempt.groupLabel ? <span className="muted small"> {attempt.groupLabel}</span> : null}
+          {attempt.groupLabel ? <span className="muted small">{attempt.groupLabel}</span> : null}
+          <span className="muted small">
+            {answeredCount}/{questions.length} terjawab
+            {doubtful ? ` · ${doubtful} ragu` : ""}
+          </span>
         </div>
-        <div className={lowTime ? "exam-timer danger" : "exam-timer"} aria-live="polite">
+        <div className={lowTime ? "exam-timer danger" : "exam-timer"} aria-live="off">
           {formatDuration(remaining)}
         </div>
-        <div className="exam-progress small muted">
-          {answeredCount}/{questions.length} terjawab
+        <div className="exam-tools">
+          <div className="progress" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
+            <span style={{ width: `${progress}%` }} />
+          </div>
+          <button type="button" className="btn btn-sm" onClick={() => void toggleFullscreen()}>
+            {fullscreen ? "Keluar layar penuh" : "Layar penuh"}
+          </button>
         </div>
       </header>
 
       <div className="exam-body">
         <aside className="exam-nav" aria-label="Navigasi soal">
-          {questions.map((q, i) => {
-            const done = answers[q.id]?.choice !== null && answers[q.id]?.choice !== undefined;
-            return (
-              <button
-                key={q.id}
-                type="button"
-                className={i === index ? "qbtn qbtn-active" : done ? "qbtn qbtn-done" : "qbtn"}
-                onClick={() => {
-                  setIndex(i);
-                  questionStart.current = Date.now();
-                }}
-              >
-                {i + 1}
-              </button>
-            );
-          })}
+          {sections.map((section) => (
+            <div key={section.name} className="nav-group">
+              <p className="nav-group-title">
+                {section.name}
+                <span className="muted">
+                  {section.items.filter(({ q }) => answers[q.id]?.choice !== undefined).length}/{section.items.length}
+                </span>
+              </p>
+              <div className="nav-grid">
+                {section.items.map(({ q, i }) => {
+                  const done = answers[q.id]?.choice !== undefined;
+                  return (
+                    <button
+                      key={q.id}
+                      type="button"
+                      title={`Soal ${i + 1}${doubts[q.id] ? " · ragu" : ""}`}
+                      className={[
+                        "qbtn",
+                        i === index ? "qbtn-active" : "",
+                        doubts[q.id] ? "qbtn-doubt" : done ? "qbtn-done" : "",
+                      ]
+                        .filter(Boolean)
+                        .join(" ")}
+                      onClick={() => goto(i)}
+                    >
+                      {i + 1}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+          <div className="nav-legend small muted">
+            <span><i className="dot dot-done" /> terjawab</span>
+            <span><i className="dot dot-doubt" /> ragu</span>
+            <span><i className="dot" /> belum</span>
+          </div>
         </aside>
 
         <article className="exam-card card">
@@ -285,10 +399,14 @@ export default function Exam() {
             <span className="muted small">{current.topic}</span>
           </header>
 
-          <p className="exam-stem">{current.stem}</p>
-          {current.stem_svg ? <div className="stem-svg" dangerouslySetInnerHTML={{ __html: current.stem_svg }} /> : null}
+          <p className="exam-stem">
+            <Rendered text={current.stem} />
+          </p>
+          {current.stem_svg ? (
+            <div className="stem-svg" dangerouslySetInnerHTML={{ __html: safeSvg(current.stem_svg) }} />
+          ) : null}
 
-          <div className="options">
+          <div className={current.option_type === "svg" ? "options options-svg" : "options"}>
             {current.options.map((option, i) => {
               const selected = answers[current.id]?.choice === i;
               return (
@@ -296,26 +414,42 @@ export default function Exam() {
                   key={`${current.id}-${i}`}
                   type="button"
                   className={selected ? "option selected" : "option"}
+                  aria-pressed={selected}
                   onClick={() => choose(i)}
                 >
                   <span className="option-key">{LABELS[i]}</span>
-                  <span className="option-text">{option}</span>
+                  <span className="option-text">
+                    <Rendered text={option} />
+                  </span>
                 </button>
               );
             })}
           </div>
 
+          <div className="exam-tools-row">
+            <button
+              type="button"
+              className={doubts[current.id] ? "btn btn-sm btn-warn" : "btn btn-sm"}
+              onClick={() => setDoubts((prev) => ({ ...prev, [current.id]: !prev[current.id] }))}
+            >
+              {doubts[current.id] ? "Ragu ditandai" : "Tandai ragu-ragu"}
+            </button>
+            <button type="button" className="btn btn-sm btn-ghost" onClick={nextBlank}>
+              Lompat ke yang kosong
+            </button>
+          </div>
+
           <footer className="exam-actions">
-            <button className="btn" type="button" disabled={index === 0} onClick={() => setIndex((i) => Math.max(0, i - 1))}>
+            <button className="btn" type="button" disabled={index === 0} onClick={() => goto(index - 1)}>
               ← Sebelumnya
             </button>
             {index < questions.length - 1 ? (
-              <button className="btn btn-primary" type="button" onClick={() => setIndex((i) => Math.min(questions.length - 1, i + 1))}>
+              <button className="btn btn-primary" type="button" onClick={() => goto(index + 1)}>
                 Berikutnya →
               </button>
             ) : (
-              <button className="btn btn-primary" type="button" onClick={() => void submit()} disabled={submitting}>
-                {submitting ? "Mengirim…" : "Selesai & kirim"}
+              <button className="btn btn-primary" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
+                Selesai & kirim
               </button>
             )}
           </footer>
@@ -324,13 +458,51 @@ export default function Exam() {
 
       <div className="exam-foot">
         <span className="muted small">
-          Tekan A–D untuk memilih, ← → untuk pindah soal. Berpindah tab dan menempel teks dicatat.
+          Tekan A–{LABELS[(current.options.length || 4) - 1]} untuk memilih, ← → pindah soal. Menyalin, menempel, klik
+          kanan, dan pintasan DevTools diblokir serta dicatat.
         </span>
-        <button className="btn btn-ghost btn-sm" type="button" onClick={() => void submit()} disabled={submitting}>
+        <button className="btn btn-ghost btn-sm" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
           Akhiri sekarang
         </button>
       </div>
       {error ? <p className="error">{error}</p> : null}
+
+      {confirming ? (
+        <div className="modal" role="dialog" aria-modal="true" aria-labelledby="submit-title">
+          <div className="modal-card">
+            <h2 id="submit-title">Kirim jawaban?</h2>
+            <ul className="list small">
+              <li>{answeredCount} soal terjawab, {questions.length - answeredCount} masih kosong.</li>
+              <li>{doubtful} soal ditandai ragu-ragu.</li>
+              <li>Setelah dikirim, jawaban tidak bisa diubah.</li>
+            </ul>
+            <div className="row-actions">
+              <button className="btn btn-primary" type="button" onClick={() => void submit()} disabled={submitting}>
+                {submitting ? "Mengirim…" : "Kirim sekarang"}
+              </button>
+              <button className="btn btn-ghost" type="button" onClick={() => setConfirming(false)}>
+                Kembali mengerjakan
+              </button>
+            </div>
+          </div>
+        </div>
+      ) : null}
+
+      {paused > 0 && !confirming ? (
+        <div className="modal" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+          <div className="modal-card">
+            <h2 id="pause-title">Ujian dijeda</h2>
+            <p className="small">
+              Anda keluar dari halaman ujian {paused} kali. Timer tetap berjalan dan kejadian ini dicatat pada hasil.
+              Soal disembunyikan sampai Anda kembali.
+            </p>
+            <p className="small muted">Selesaikan di satu tab, tanpa membuka jendela lain.</p>
+            <button className="btn btn-primary" type="button" onClick={() => setPaused(0)}>
+              Kembali ke ujian
+            </button>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -412,9 +584,7 @@ function ResultView({
           </article>
           <article className="card stat-card">
             <h2>Akurasi</h2>
-            <p className="stat-big">
-              {skb.answered ? Math.round((skb.correct / skb.answered) * 100) : 0}%
-            </p>
+            <p className="stat-big">{skb.answered ? Math.round((skb.correct / skb.answered) * 100) : 0}%</p>
             <p className="small muted">dari soal yang dijawab</p>
           </article>
         </section>
@@ -430,7 +600,11 @@ function ResultView({
               <li key={flag.code}>
                 <span
                   className={
-                    flag.severity === "cheat" ? "badge badge-cheat" : flag.severity === "warn" ? "badge badge-warn" : "badge badge-soft"
+                    flag.severity === "cheat"
+                      ? "badge badge-cheat"
+                      : flag.severity === "warn"
+                        ? "badge badge-warn"
+                        : "badge badge-soft"
                   }
                 >
                   {flag.severity}
@@ -449,7 +623,12 @@ function ResultView({
       <section className="card">
         <h2>Simpan hasil ini sebagai apa?</h2>
         <div className="row-actions">
-          <button className="btn btn-primary" type="button" onClick={onRank} disabled={!user || cheating || rankState === "saved"}>
+          <button
+            className="btn btn-primary"
+            type="button"
+            onClick={onRank}
+            disabled={!user || cheating || rankState === "saved"}
+          >
             {rankState === "saved" ? "Tersimpan di peringkat" : "Kirim sebagai skor peringkat"}
           </button>
           <button className="btn" type="button" onClick={onReview}>
@@ -468,9 +647,7 @@ function ResultView({
             .
           </p>
         ) : null}
-        {cheating ? (
-          <p className="small muted">Skor dengan sinyal curang hanya bisa disimpan sebagai latihan pribadi.</p>
-        ) : null}
+        {cheating ? <p className="small muted">Skor dengan sinyal curang hanya bisa disimpan sebagai latihan pribadi.</p> : null}
         {rankState === "saved" ? (
           <p className="small muted">
             Skor masuk papan peringkat.{" "}
@@ -507,7 +684,12 @@ function ReviewList({ questions }: { questions: ReviewQuestion[] }) {
                   {q.chosen === null ? "kosong" : correct ? "benar" : "salah"}
                 </span>
               </header>
-              <p>{q.stem}</p>
+              <p>
+                <Rendered text={q.stem} />
+              </p>
+              {q.stem_svg ? (
+                <div className="stem-svg" dangerouslySetInnerHTML={{ __html: safeSvg(q.stem_svg) }} />
+              ) : null}
               <ul className="review-options">
                 {q.options.map((option, oi) => {
                   const isAnswer = q.answer !== null ? oi === q.answer : false;
@@ -517,8 +699,11 @@ function ReviewList({ questions }: { questions: ReviewQuestion[] }) {
                       key={`${q.id}-${oi}`}
                       className={[isAnswer ? "answer" : "", isChosen ? "chosen" : ""].filter(Boolean).join(" ")}
                     >
-                      <span className="option-key">{LABELS[oi]}</span> {option}
-                      {q.weights ? <span className="muted small"> (bobot {q.weights[oi]})</span> : null}
+                      <span className="option-key">{LABELS[oi]}</span>
+                      <span>
+                        <Rendered text={option} />
+                        {q.weights ? <span className="muted small"> (bobot {q.weights[oi]})</span> : null}
+                      </span>
                     </li>
                   );
                 })}

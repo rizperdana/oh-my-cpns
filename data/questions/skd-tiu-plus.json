@@ -1,0 +1,1601 @@
+{
+  "section": "TIU",
+  "questions": [
+    {
+      "id": "tiu-g-deret-001",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "3, 5, 7, 9, 11, ... Suku berikutnya adalah",
+      "options": [
+        "15",
+        "13",
+        "10",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "Pola aritmetika, beda 2. Suku berikutnya 13."
+    },
+    {
+      "id": "tiu-g-deret-002",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "2, 6, 18, 54, 162, ... Suku berikutnya adalah",
+      "options": [
+        "488",
+        "483",
+        "486",
+        "493"
+      ],
+      "answer": 2,
+      "explanation": "Pola geometri, rasio 3. Suku berikutnya 486."
+    },
+    {
+      "id": "tiu-g-deret-003",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "9, 16, 25, 36, 49, ... Suku berikutnya adalah",
+      "options": [
+        "66",
+        "61",
+        "71",
+        "64"
+      ],
+      "answer": 3,
+      "explanation": "Pola bilangan kuadrat mulai 3². Suku berikutnya 64."
+    },
+    {
+      "id": "tiu-g-deret-004",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "1, 5, 6, 11, 17, ... Suku berikutnya adalah",
+      "options": [
+        "28",
+        "30",
+        "25",
+        "35"
+      ],
+      "answer": 0,
+      "explanation": "Pola setiap suku = jumlah dua suku sebelumnya. Suku berikutnya 28."
+    },
+    {
+      "id": "tiu-g-deret-005",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "7, 13, 19, 25, 31, ... Suku berikutnya adalah",
+      "options": [
+        "39",
+        "37",
+        "34",
+        "44"
+      ],
+      "answer": 1,
+      "explanation": "Pola aritmetika, beda 6. Suku berikutnya 37."
+    },
+    {
+      "id": "tiu-g-deret-006",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "3, 9, 27, 81, 243, ... Suku berikutnya adalah",
+      "options": [
+        "731",
+        "726",
+        "729",
+        "736"
+      ],
+      "answer": 2,
+      "explanation": "Pola geometri, rasio 3. Suku berikutnya 729."
+    },
+    {
+      "id": "tiu-g-deret-007",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "9, 16, 25, 36, 49, ... Suku berikutnya adalah",
+      "options": [
+        "66",
+        "61",
+        "71",
+        "64"
+      ],
+      "answer": 3,
+      "explanation": "Pola bilangan kuadrat mulai 3². Suku berikutnya 64."
+    },
+    {
+      "id": "tiu-g-deret-008",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "2, 5, 7, 12, 19, ... Suku berikutnya adalah",
+      "options": [
+        "31",
+        "33",
+        "28",
+        "38"
+      ],
+      "answer": 0,
+      "explanation": "Pola setiap suku = jumlah dua suku sebelumnya. Suku berikutnya 31."
+    },
+    {
+      "id": "tiu-g-deret-009",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "11, 16, 21, 26, 31, ... Suku berikutnya adalah",
+      "options": [
+        "38",
+        "36",
+        "33",
+        "43"
+      ],
+      "answer": 1,
+      "explanation": "Pola aritmetika, beda 5. Suku berikutnya 36."
+    },
+    {
+      "id": "tiu-g-deret-010",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "1, 3, 9, 27, 81, ... Suku berikutnya adalah",
+      "options": [
+        "245",
+        "240",
+        "250",
+        "243"
+      ],
+      "answer": 3,
+      "explanation": "Pola geometri, rasio 3. Suku berikutnya 243."
+    },
+    {
+      "id": "tiu-g-deret-011",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "9, 16, 25, 36, 49, ... Suku berikutnya adalah",
+      "options": [
+        "64",
+        "66",
+        "61",
+        "71"
+      ],
+      "answer": 0,
+      "explanation": "Pola bilangan kuadrat mulai 3². Suku berikutnya 64."
+    },
+    {
+      "id": "tiu-g-deret-012",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "3, 5, 8, 13, 21, ... Suku berikutnya adalah",
+      "options": [
+        "36",
+        "34",
+        "31",
+        "41"
+      ],
+      "answer": 1,
+      "explanation": "Pola setiap suku = jumlah dua suku sebelumnya. Suku berikutnya 34."
+    },
+    {
+      "id": "tiu-g-deret-013",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "15, 19, 23, 27, 31, ... Suku berikutnya adalah",
+      "options": [
+        "37",
+        "32",
+        "35",
+        "42"
+      ],
+      "answer": 2,
+      "explanation": "Pola aritmetika, beda 4. Suku berikutnya 35."
+    },
+    {
+      "id": "tiu-g-deret-014",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "2, 6, 18, 54, 162, ... Suku berikutnya adalah",
+      "options": [
+        "488",
+        "483",
+        "493",
+        "486"
+      ],
+      "answer": 3,
+      "explanation": "Pola geometri, rasio 3. Suku berikutnya 486."
+    },
+    {
+      "id": "tiu-g-deret-015",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "9, 16, 25, 36, 49, ... Suku berikutnya adalah",
+      "options": [
+        "64",
+        "66",
+        "61",
+        "71"
+      ],
+      "answer": 0,
+      "explanation": "Pola bilangan kuadrat mulai 3². Suku berikutnya 64."
+    },
+    {
+      "id": "tiu-g-deret-016",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "1, 5, 6, 11, 17, ... Suku berikutnya adalah",
+      "options": [
+        "30",
+        "28",
+        "25",
+        "35"
+      ],
+      "answer": 1,
+      "explanation": "Pola setiap suku = jumlah dua suku sebelumnya. Suku berikutnya 28."
+    },
+    {
+      "id": "tiu-g-deret-017",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "19, 22, 25, 28, 31, ... Suku berikutnya adalah",
+      "options": [
+        "36",
+        "31",
+        "34",
+        "41"
+      ],
+      "answer": 2,
+      "explanation": "Pola aritmetika, beda 3. Suku berikutnya 34."
+    },
+    {
+      "id": "tiu-g-deret-018",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "3, 9, 27, 81, 243, ... Suku berikutnya adalah",
+      "options": [
+        "731",
+        "726",
+        "736",
+        "729"
+      ],
+      "answer": 3,
+      "explanation": "Pola geometri, rasio 3. Suku berikutnya 729."
+    },
+    {
+      "id": "tiu-g-deret-019",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "9, 16, 25, 36, 49, ... Suku berikutnya adalah",
+      "options": [
+        "64",
+        "66",
+        "61",
+        "71"
+      ],
+      "answer": 0,
+      "explanation": "Pola bilangan kuadrat mulai 3². Suku berikutnya 64."
+    },
+    {
+      "id": "tiu-g-deret-020",
+      "topic": "Deret Angka",
+      "difficulty": 2,
+      "stem": "2, 5, 7, 12, 19, ... Suku berikutnya adalah",
+      "options": [
+        "33",
+        "28",
+        "31",
+        "38"
+      ],
+      "answer": 2,
+      "explanation": "Pola setiap suku = jumlah dua suku sebelumnya. Suku berikutnya 31."
+    },
+    {
+      "id": "tiu-g-harga-001",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp120.000 didiskon 10%. Harga yang dibayar adalah",
+      "options": [
+        "Rp108.000",
+        "Rp110.000",
+        "Rp113.000",
+        "Rp17.000"
+      ],
+      "answer": 0,
+      "explanation": "Rp120.000 × 90% = Rp108.000."
+    },
+    {
+      "id": "tiu-g-harga-002",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp145.000 didiskon 15%. Harga yang dibayar adalah",
+      "options": [
+        "Rp130.000",
+        "Rp123.250",
+        "Rp128.250",
+        "Rp26.750"
+      ],
+      "answer": 1,
+      "explanation": "Rp145.000 × 85% = Rp123.250."
+    },
+    {
+      "id": "tiu-g-harga-003",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp170.000 didiskon 20%. Harga yang dibayar adalah",
+      "options": [
+        "Rp150.000",
+        "Rp141.000",
+        "Rp136.000",
+        "Rp39.000"
+      ],
+      "answer": 2,
+      "explanation": "Rp170.000 × 80% = Rp136.000."
+    },
+    {
+      "id": "tiu-g-harga-004",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp195.000 didiskon 25%. Harga yang dibayar adalah",
+      "options": [
+        "Rp170.000",
+        "Rp151.250",
+        "Rp53.750",
+        "Rp146.250"
+      ],
+      "answer": 3,
+      "explanation": "Rp195.000 × 75% = Rp146.250."
+    },
+    {
+      "id": "tiu-g-harga-005",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp220.000 didiskon 10%. Harga yang dibayar adalah",
+      "options": [
+        "Rp198.000",
+        "Rp210.000",
+        "Rp203.000",
+        "Rp27.000"
+      ],
+      "answer": 0,
+      "explanation": "Rp220.000 × 90% = Rp198.000."
+    },
+    {
+      "id": "tiu-g-harga-006",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp245.000 didiskon 15%. Harga yang dibayar adalah",
+      "options": [
+        "Rp230.000",
+        "Rp208.250",
+        "Rp213.250",
+        "Rp41.750"
+      ],
+      "answer": 1,
+      "explanation": "Rp245.000 × 85% = Rp208.250."
+    },
+    {
+      "id": "tiu-g-harga-007",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp270.000 didiskon 20%. Harga yang dibayar adalah",
+      "options": [
+        "Rp250.000",
+        "Rp221.000",
+        "Rp216.000",
+        "Rp59.000"
+      ],
+      "answer": 2,
+      "explanation": "Rp270.000 × 80% = Rp216.000."
+    },
+    {
+      "id": "tiu-g-harga-008",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp295.000 didiskon 25%. Harga yang dibayar adalah",
+      "options": [
+        "Rp270.000",
+        "Rp226.250",
+        "Rp78.750",
+        "Rp221.250"
+      ],
+      "answer": 3,
+      "explanation": "Rp295.000 × 75% = Rp221.250."
+    },
+    {
+      "id": "tiu-g-harga-009",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp320.000 didiskon 10%. Harga yang dibayar adalah",
+      "options": [
+        "Rp288.000",
+        "Rp310.000",
+        "Rp293.000",
+        "Rp37.000"
+      ],
+      "answer": 0,
+      "explanation": "Rp320.000 × 90% = Rp288.000."
+    },
+    {
+      "id": "tiu-g-harga-010",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp345.000 didiskon 15%. Harga yang dibayar adalah",
+      "options": [
+        "Rp330.000",
+        "Rp298.250",
+        "Rp293.250",
+        "Rp56.750"
+      ],
+      "answer": 2,
+      "explanation": "Rp345.000 × 85% = Rp293.250."
+    },
+    {
+      "id": "tiu-g-harga-011",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp370.000 didiskon 20%. Harga yang dibayar adalah",
+      "options": [
+        "Rp350.000",
+        "Rp301.000",
+        "Rp79.000",
+        "Rp296.000"
+      ],
+      "answer": 3,
+      "explanation": "Rp370.000 × 80% = Rp296.000."
+    },
+    {
+      "id": "tiu-g-harga-012",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Sebuah barang berharga Rp395.000 didiskon 25%. Harga yang dibayar adalah",
+      "options": [
+        "Rp296.250",
+        "Rp370.000",
+        "Rp301.250",
+        "Rp103.750"
+      ],
+      "answer": 0,
+      "explanation": "Rp395.000 × 75% = Rp296.250."
+    },
+    {
+      "id": "tiu-g-jarak-001",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 80 km dalam 2 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "50 km/jam",
+        "35 km/jam",
+        "40 km/jam",
+        "27 km/jam"
+      ],
+      "answer": 2,
+      "explanation": "80 km ÷ 2 jam = 40 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-002",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 123 km dalam 3 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "51 km/jam",
+        "36 km/jam",
+        "31 km/jam",
+        "41 km/jam"
+      ],
+      "answer": 3,
+      "explanation": "123 km ÷ 3 jam = 41 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-003",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 168 km dalam 4 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "42 km/jam",
+        "52 km/jam",
+        "37 km/jam",
+        "34 km/jam"
+      ],
+      "answer": 0,
+      "explanation": "168 km ÷ 4 jam = 42 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-004",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 215 km dalam 5 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "53 km/jam",
+        "43 km/jam",
+        "38 km/jam",
+        "36 km/jam"
+      ],
+      "answer": 1,
+      "explanation": "215 km ÷ 5 jam = 43 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-005",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 264 km dalam 6 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "54 km/jam",
+        "39 km/jam",
+        "44 km/jam",
+        "38 km/jam"
+      ],
+      "answer": 2,
+      "explanation": "264 km ÷ 6 jam = 44 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-006",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 90 km dalam 2 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "55 km/jam",
+        "40 km/jam",
+        "30 km/jam",
+        "45 km/jam"
+      ],
+      "answer": 3,
+      "explanation": "90 km ÷ 2 jam = 45 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-007",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 138 km dalam 3 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "46 km/jam",
+        "56 km/jam",
+        "41 km/jam",
+        "35 km/jam"
+      ],
+      "answer": 0,
+      "explanation": "138 km ÷ 3 jam = 46 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-008",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 188 km dalam 4 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "57 km/jam",
+        "47 km/jam",
+        "42 km/jam",
+        "38 km/jam"
+      ],
+      "answer": 1,
+      "explanation": "188 km ÷ 4 jam = 47 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-009",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 240 km dalam 5 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "58 km/jam",
+        "43 km/jam",
+        "48 km/jam",
+        "40 km/jam"
+      ],
+      "answer": 2,
+      "explanation": "240 km ÷ 5 jam = 48 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-010",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 294 km dalam 6 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "49 km/jam",
+        "59 km/jam",
+        "44 km/jam",
+        "42 km/jam"
+      ],
+      "answer": 0,
+      "explanation": "294 km ÷ 6 jam = 49 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-011",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 100 km dalam 2 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "60 km/jam",
+        "50 km/jam",
+        "45 km/jam",
+        "33 km/jam"
+      ],
+      "answer": 1,
+      "explanation": "100 km ÷ 2 jam = 50 km/jam."
+    },
+    {
+      "id": "tiu-g-jarak-012",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Kendaraan menempuh 153 km dalam 3 jam. Kecepatan rata-ratanya adalah",
+      "options": [
+        "61 km/jam",
+        "46 km/jam",
+        "51 km/jam",
+        "38 km/jam"
+      ],
+      "answer": 2,
+      "explanation": "153 km ÷ 3 jam = 51 km/jam."
+    },
+    {
+      "id": "tiu-g-rasio-001",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 2 : 4. Jumlah uang mereka Rp60. Uang Budi adalah",
+      "options": [
+        "Rp20",
+        "Rp30",
+        "Rp2.040",
+        "Rp40"
+      ],
+      "answer": 3,
+      "explanation": "4/6 × Rp60 = Rp40."
+    },
+    {
+      "id": "tiu-g-rasio-002",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 3 : 6. Jumlah uang mereka Rp99. Uang Budi adalah",
+      "options": [
+        "Rp66",
+        "Rp33",
+        "Rp49,5",
+        "Rp2.066"
+      ],
+      "answer": 0,
+      "explanation": "6/9 × Rp99 = Rp66."
+    },
+    {
+      "id": "tiu-g-rasio-003",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 4 : 8. Jumlah uang mereka Rp144. Uang Budi adalah",
+      "options": [
+        "Rp48",
+        "Rp96",
+        "Rp72",
+        "Rp2.096"
+      ],
+      "answer": 1,
+      "explanation": "8/12 × Rp144 = Rp96."
+    },
+    {
+      "id": "tiu-g-rasio-004",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 5 : 7. Jumlah uang mereka Rp156. Uang Budi adalah",
+      "options": [
+        "Rp65",
+        "Rp78",
+        "Rp91",
+        "Rp2.091"
+      ],
+      "answer": 2,
+      "explanation": "7/12 × Rp156 = Rp91."
+    },
+    {
+      "id": "tiu-g-rasio-005",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 2 : 5. Jumlah uang mereka Rp98. Uang Budi adalah",
+      "options": [
+        "Rp28",
+        "Rp49",
+        "Rp2.070",
+        "Rp70"
+      ],
+      "answer": 3,
+      "explanation": "5/7 × Rp98 = Rp70."
+    },
+    {
+      "id": "tiu-g-rasio-006",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 3 : 7. Jumlah uang mereka Rp150. Uang Budi adalah",
+      "options": [
+        "Rp105",
+        "Rp45",
+        "Rp75",
+        "Rp2.105"
+      ],
+      "answer": 0,
+      "explanation": "7/10 × Rp150 = Rp105."
+    },
+    {
+      "id": "tiu-g-rasio-007",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 4 : 6. Jumlah uang mereka Rp160. Uang Budi adalah",
+      "options": [
+        "Rp64",
+        "Rp96",
+        "Rp80",
+        "Rp2.096"
+      ],
+      "answer": 1,
+      "explanation": "6/10 × Rp160 = Rp96."
+    },
+    {
+      "id": "tiu-g-rasio-008",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 5 : 8. Jumlah uang mereka Rp221. Uang Budi adalah",
+      "options": [
+        "Rp85",
+        "Rp110,5",
+        "Rp136",
+        "Rp2.136"
+      ],
+      "answer": 2,
+      "explanation": "8/13 × Rp221 = Rp136."
+    },
+    {
+      "id": "tiu-g-rasio-009",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 2 : 6. Jumlah uang mereka Rp144. Uang Budi adalah",
+      "options": [
+        "Rp36",
+        "Rp72",
+        "Rp2.108",
+        "Rp108"
+      ],
+      "answer": 3,
+      "explanation": "6/8 × Rp144 = Rp108."
+    },
+    {
+      "id": "tiu-g-rasio-010",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 3 : 5. Jumlah uang mereka Rp152. Uang Budi adalah",
+      "options": [
+        "Rp57",
+        "Rp95",
+        "Rp76",
+        "Rp2.095"
+      ],
+      "answer": 1,
+      "explanation": "5/8 × Rp152 = Rp95."
+    },
+    {
+      "id": "tiu-g-rasio-011",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 4 : 7. Jumlah uang mereka Rp220. Uang Budi adalah",
+      "options": [
+        "Rp80",
+        "Rp110",
+        "Rp140",
+        "Rp2.140"
+      ],
+      "answer": 2,
+      "explanation": "7/11 × Rp220 = Rp140."
+    },
+    {
+      "id": "tiu-g-rasio-012",
+      "topic": "Perbandingan Kuantitatif",
+      "difficulty": 2,
+      "stem": "Perbandingan uang Ani dan Budi 5 : 9. Jumlah uang mereka Rp294. Uang Budi adalah",
+      "options": [
+        "Rp105",
+        "Rp147",
+        "Rp2.189",
+        "Rp189"
+      ],
+      "answer": 3,
+      "explanation": "9/14 × Rp294 = Rp189."
+    },
+    {
+      "id": "tiu-g-rata-001",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 60, 70, 80, 90, 100 adalah",
+      "options": [
+        "85",
+        "76",
+        "71",
+        "80"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah 400 ÷ 5 = 80."
+    },
+    {
+      "id": "tiu-g-rata-002",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 61, 71, 81, 91, 101 adalah",
+      "options": [
+        "81",
+        "86",
+        "77",
+        "72"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah 405 ÷ 5 = 81."
+    },
+    {
+      "id": "tiu-g-rata-003",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 62, 72, 82, 92, 102 adalah",
+      "options": [
+        "87",
+        "82",
+        "78",
+        "73"
+      ],
+      "answer": 1,
+      "explanation": "Jumlah 410 ÷ 5 = 82."
+    },
+    {
+      "id": "tiu-g-rata-004",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 63, 73, 83, 93, 103 adalah",
+      "options": [
+        "88",
+        "79",
+        "83",
+        "74"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah 415 ÷ 5 = 83."
+    },
+    {
+      "id": "tiu-g-rata-005",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 64, 74, 84, 94, 104 adalah",
+      "options": [
+        "89",
+        "80",
+        "75",
+        "84"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah 420 ÷ 5 = 84."
+    },
+    {
+      "id": "tiu-g-rata-006",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 65, 75, 85, 95, 105 adalah",
+      "options": [
+        "85",
+        "90",
+        "81",
+        "76"
+      ],
+      "answer": 0,
+      "explanation": "Jumlah 425 ÷ 5 = 85."
+    },
+    {
+      "id": "tiu-g-rata-007",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 66, 76, 86, 96, 106 adalah",
+      "options": [
+        "91",
+        "86",
+        "82",
+        "77"
+      ],
+      "answer": 1,
+      "explanation": "Jumlah 430 ÷ 5 = 86."
+    },
+    {
+      "id": "tiu-g-rata-008",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 67, 77, 87, 97, 107 adalah",
+      "options": [
+        "92",
+        "83",
+        "87",
+        "78"
+      ],
+      "answer": 2,
+      "explanation": "Jumlah 435 ÷ 5 = 87."
+    },
+    {
+      "id": "tiu-g-rata-009",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 68, 78, 88, 98, 108 adalah",
+      "options": [
+        "93",
+        "84",
+        "79",
+        "88"
+      ],
+      "answer": 3,
+      "explanation": "Jumlah 440 ÷ 5 = 88."
+    },
+    {
+      "id": "tiu-g-rata-010",
+      "topic": "Penalaran Numerik",
+      "difficulty": 2,
+      "stem": "Rata-rata data 69, 79, 89, 99, 109 adalah",
+      "options": [
+        "94",
+        "89",
+        "85",
+        "80"
+      ],
+      "answer": 1,
+      "explanation": "Jumlah 445 ÷ 5 = 89."
+    },
+    {
+      "id": "tiu-g-kerja-001",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 6 hari, B dalam 10 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "3,75 hari",
+        "4,75 hari",
+        "6 hari",
+        "1,88 hari"
+      ],
+      "answer": 0,
+      "explanation": "1/6 + 1/10 = 16/60, jadi 3,75 hari."
+    },
+    {
+      "id": "tiu-g-kerja-002",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 7 hari, B dalam 11 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "5,28 hari",
+        "4,28 hari",
+        "7 hari",
+        "2,14 hari"
+      ],
+      "answer": 1,
+      "explanation": "1/7 + 1/11 = 18/77, jadi 4,28 hari."
+    },
+    {
+      "id": "tiu-g-kerja-003",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 8 hari, B dalam 12 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "5,8 hari",
+        "8 hari",
+        "4,8 hari",
+        "2,4 hari"
+      ],
+      "answer": 2,
+      "explanation": "1/8 + 1/12 = 20/96, jadi 4,8 hari."
+    },
+    {
+      "id": "tiu-g-kerja-004",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 9 hari, B dalam 13 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "6,32 hari",
+        "9 hari",
+        "2,66 hari",
+        "5,32 hari"
+      ],
+      "answer": 3,
+      "explanation": "1/9 + 1/13 = 22/117, jadi 5,32 hari."
+    },
+    {
+      "id": "tiu-g-kerja-005",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 10 hari, B dalam 14 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "5,83 hari",
+        "6,83 hari",
+        "10 hari",
+        "2,92 hari"
+      ],
+      "answer": 0,
+      "explanation": "1/10 + 1/14 = 24/140, jadi 5,83 hari."
+    },
+    {
+      "id": "tiu-g-kerja-006",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 11 hari, B dalam 15 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "7,35 hari",
+        "6,35 hari",
+        "11 hari",
+        "3,17 hari"
+      ],
+      "answer": 1,
+      "explanation": "1/11 + 1/15 = 26/165, jadi 6,35 hari."
+    },
+    {
+      "id": "tiu-g-kerja-007",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 12 hari, B dalam 16 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "7,86 hari",
+        "12 hari",
+        "6,86 hari",
+        "3,43 hari"
+      ],
+      "answer": 2,
+      "explanation": "1/12 + 1/16 = 28/192, jadi 6,86 hari."
+    },
+    {
+      "id": "tiu-g-kerja-008",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 13 hari, B dalam 17 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "8,37 hari",
+        "13 hari",
+        "3,68 hari",
+        "7,37 hari"
+      ],
+      "answer": 3,
+      "explanation": "1/13 + 1/17 = 30/221, jadi 7,37 hari."
+    },
+    {
+      "id": "tiu-g-kerja-009",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 14 hari, B dalam 18 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "7,88 hari",
+        "8,88 hari",
+        "14 hari",
+        "3,94 hari"
+      ],
+      "answer": 0,
+      "explanation": "1/14 + 1/18 = 32/252, jadi 7,88 hari."
+    },
+    {
+      "id": "tiu-g-kerja-010",
+      "topic": "Aritmetika/Soal Cerita",
+      "difficulty": 2,
+      "stem": "Pekerja A menyelesaikan pekerjaan dalam 15 hari, B dalam 19 hari. Bila bekerja bersama, pekerjaan selesai dalam",
+      "options": [
+        "9,38 hari",
+        "15 hari",
+        "8,38 hari",
+        "4,19 hari"
+      ],
+      "answer": 2,
+      "explanation": "1/15 + 1/19 = 34/285, jadi 8,38 hari."
+    },
+    {
+      "id": "tiu-g-analogi-001",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Dokter : Stetoskop = ... : ...",
+      "options": [
+        "Petani : Cangkul",
+        "Guru : Murid",
+        "Nelayan : Jaring",
+        "Pilot : Bandara"
+      ],
+      "answer": 2,
+      "explanation": "Hubungan dokter–stetoskop paling dekat dengan nelayan : jaring."
+    },
+    {
+      "id": "tiu-g-analogi-002",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Buku : Halaman = ... : ...",
+      "options": [
+        "Mobil : Jalan",
+        "Pena : Tinta",
+        "Sepatu : Kaki",
+        "Rumah : Kamar"
+      ],
+      "answer": 3,
+      "explanation": "Hubungan buku–halaman paling dekat dengan rumah : kamar."
+    },
+    {
+      "id": "tiu-g-analogi-003",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Air : Haus = ... : ...",
+      "options": [
+        "Makanan : Lapar",
+        "Tidur : Lelah",
+        "Api : Panas",
+        "Obat : Sakit"
+      ],
+      "answer": 0,
+      "explanation": "Hubungan air–haus paling dekat dengan makanan : lapar."
+    },
+    {
+      "id": "tiu-g-analogi-004",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Gunting : Memotong = ... : ...",
+      "options": [
+        "Pisau : Memasak",
+        "Pena : Menulis",
+        "Sapu : Membersihkan",
+        "Kunci : Pintu"
+      ],
+      "answer": 1,
+      "explanation": "Hubungan gunting–memotong paling dekat dengan pena : menulis."
+    },
+    {
+      "id": "tiu-g-analogi-005",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Gempa : Richter = ... : ...",
+      "options": [
+        "Berat : Kilogram",
+        "Angin : Beaufort",
+        "Suhu : Celsius",
+        "Hujan : Awan"
+      ],
+      "answer": 2,
+      "explanation": "Hubungan gempa–richter paling dekat dengan suhu : celsius."
+    },
+    {
+      "id": "tiu-g-analogi-006",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Kata : Kalimat = ... : ...",
+      "options": [
+        "Pasir : Semen",
+        "Rumah : Kota",
+        "Kayu : Pohon",
+        "Bata : Dinding"
+      ],
+      "answer": 3,
+      "explanation": "Hubungan kata–kalimat paling dekat dengan bata : dinding."
+    },
+    {
+      "id": "tiu-g-analogi-007",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Padi : Beras = ... : ...",
+      "options": [
+        "Kedelai : Tahu",
+        "Jagung : Tepung",
+        "Gandum : Roti",
+        "Kelapa : Minyak"
+      ],
+      "answer": 0,
+      "explanation": "Hubungan padi–beras paling dekat dengan kedelai : tahu."
+    },
+    {
+      "id": "tiu-g-analogi-008",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Siang : Malam = ... : ...",
+      "options": [
+        "Panas : Dingin",
+        "Terang : Gelap",
+        "Pagi : Sore",
+        "Bulan : Bintang"
+      ],
+      "answer": 1,
+      "explanation": "Hubungan siang–malam paling dekat dengan terang : gelap."
+    },
+    {
+      "id": "tiu-g-analogi-009",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Guru : Mengajar = ... : ...",
+      "options": [
+        "Sopir : Kendaraan",
+        "Polisi : Seragam",
+        "Dokter : Mengobati",
+        "Petani : Sawah"
+      ],
+      "answer": 2,
+      "explanation": "Hubungan guru–mengajar paling dekat dengan dokter : mengobati."
+    },
+    {
+      "id": "tiu-g-analogi-010",
+      "topic": "Analogi",
+      "difficulty": 2,
+      "stem": "Bunga : Vas = ... : ...",
+      "options": [
+        "Surat : Amplop",
+        "Buku : Rak",
+        "Air : Gelas",
+        "Foto : Bingkai"
+      ],
+      "answer": 0,
+      "explanation": "Hubungan bunga–vas paling dekat dengan surat : amplop."
+    },
+    {
+      "id": "tiu-g-sinonim-001",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"ABOLISI\" adalah",
+      "options": [
+        "Penghapusan",
+        "Pengurangan",
+        "Pembebasan",
+        "Pemulihan"
+      ],
+      "answer": 0,
+      "explanation": "\"ABOLISI\" bersinonim dengan \"Penghapusan\"."
+    },
+    {
+      "id": "tiu-g-sinonim-002",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"ANDAL\" adalah",
+      "options": [
+        "Cepat",
+        "Tangguh",
+        "Ramah",
+        "Pintar"
+      ],
+      "answer": 1,
+      "explanation": "\"ANDAL\" bersinonim dengan \"Tangguh\"."
+    },
+    {
+      "id": "tiu-g-sinonim-003",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"BAKU\" adalah",
+      "options": [
+        "Paten",
+        "Mutlak",
+        "Standar",
+        "Kuat"
+      ],
+      "answer": 2,
+      "explanation": "\"BAKU\" bersinonim dengan \"Standar\"."
+    },
+    {
+      "id": "tiu-g-sinonim-004",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"DIKOTOMI\" adalah",
+      "options": [
+        "Pemisahan",
+        "Persatuan",
+        "Perbandingan",
+        "Dua bagian"
+      ],
+      "answer": 3,
+      "explanation": "\"DIKOTOMI\" bersinonim dengan \"Dua bagian\"."
+    },
+    {
+      "id": "tiu-g-sinonim-005",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"EFISIEN\" adalah",
+      "options": [
+        "Hemat",
+        "Cepat",
+        "Tepat",
+        "Murah"
+      ],
+      "answer": 0,
+      "explanation": "\"EFISIEN\" bersinonim dengan \"Hemat\"."
+    },
+    {
+      "id": "tiu-g-sinonim-006",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"FASIH\" adalah",
+      "options": [
+        "Cepat",
+        "Lancar",
+        "Runtut",
+        "Jelas"
+      ],
+      "answer": 1,
+      "explanation": "\"FASIH\" bersinonim dengan \"Lancar\"."
+    },
+    {
+      "id": "tiu-g-sinonim-007",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"GASAL\" adalah",
+      "options": [
+        "Genap",
+        "Awal",
+        "Ganjil",
+        "Tunggal"
+      ],
+      "answer": 2,
+      "explanation": "\"GASAL\" bersinonim dengan \"Ganjil\"."
+    },
+    {
+      "id": "tiu-g-sinonim-008",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"HIBRIDA\" adalah",
+      "options": [
+        "Tunggal",
+        "Asli",
+        "Baru",
+        "Campuran"
+      ],
+      "answer": 3,
+      "explanation": "\"HIBRIDA\" bersinonim dengan \"Campuran\"."
+    },
+    {
+      "id": "tiu-g-sinonim-009",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"IMPLISIT\" adalah",
+      "options": [
+        "Tersirat",
+        "Tersurat",
+        "Tegas",
+        "Jelas"
+      ],
+      "answer": 0,
+      "explanation": "\"IMPLISIT\" bersinonim dengan \"Tersirat\"."
+    },
+    {
+      "id": "tiu-g-sinonim-010",
+      "topic": "Sinonim",
+      "difficulty": 2,
+      "stem": "Sinonim kata \"JUMBO\" adalah",
+      "options": [
+        "Kecil",
+        "Berat",
+        "Raksasa",
+        "Besar kepala"
+      ],
+      "answer": 2,
+      "explanation": "\"JUMBO\" bersinonim dengan \"Raksasa\"."
+    },
+    {
+      "id": "tiu-g-antonim-001",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"ABADI\" adalah",
+      "options": [
+        "Kekal",
+        "Lestari",
+        "Panjang",
+        "Sementara"
+      ],
+      "answer": 3,
+      "explanation": "Lawan kata \"ABADI\" adalah \"Sementara\"."
+    },
+    {
+      "id": "tiu-g-antonim-002",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"AMBIGU\" adalah",
+      "options": [
+        "Jelas",
+        "Ragu",
+        "Samar",
+        "Kabur"
+      ],
+      "answer": 0,
+      "explanation": "Lawan kata \"AMBIGU\" adalah \"Jelas\"."
+    },
+    {
+      "id": "tiu-g-antonim-003",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"BOROS\" adalah",
+      "options": [
+        "Kikir",
+        "Hemat",
+        "Mewah",
+        "Banyak"
+      ],
+      "answer": 1,
+      "explanation": "Lawan kata \"BOROS\" adalah \"Hemat\"."
+    },
+    {
+      "id": "tiu-g-antonim-004",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"CEMERLANG\" adalah",
+      "options": [
+        "Terang",
+        "Bersinar",
+        "Suram",
+        "Mentari"
+      ],
+      "answer": 2,
+      "explanation": "Lawan kata \"CEMERLANG\" adalah \"Suram\"."
+    },
+    {
+      "id": "tiu-g-antonim-005",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"DANGKAL\" adalah",
+      "options": [
+        "Rata",
+        "Tipis",
+        "Landai",
+        "Mendalam"
+      ],
+      "answer": 3,
+      "explanation": "Lawan kata \"DANGKAL\" adalah \"Mendalam\"."
+    },
+    {
+      "id": "tiu-g-antonim-006",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"GAIB\" adalah",
+      "options": [
+        "Nyata",
+        "Halus",
+        "Samar",
+        "Tersembunyi"
+      ],
+      "answer": 0,
+      "explanation": "Lawan kata \"GAIB\" adalah \"Nyata\"."
+    },
+    {
+      "id": "tiu-g-antonim-007",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"HARMONIS\" adalah",
+      "options": [
+        "Selaras",
+        "Bertentangan",
+        "Serasi",
+        "Rukun"
+      ],
+      "answer": 1,
+      "explanation": "Lawan kata \"HARMONIS\" adalah \"Bertentangan\"."
+    },
+    {
+      "id": "tiu-g-antonim-008",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"IMIGRASI\" adalah",
+      "options": [
+        "Migrasi",
+        "Transmigrasi",
+        "Emigrasi",
+        "Urbanisasi"
+      ],
+      "answer": 2,
+      "explanation": "Lawan kata \"IMIGRASI\" adalah \"Emigrasi\"."
+    },
+    {
+      "id": "tiu-g-antonim-009",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"KONKRET\" adalah",
+      "options": [
+        "Nyata",
+        "Pasti",
+        "Jelas",
+        "Abstrak"
+      ],
+      "answer": 3,
+      "explanation": "Lawan kata \"KONKRET\" adalah \"Abstrak\"."
+    },
+    {
+      "id": "tiu-g-antonim-010",
+      "topic": "Antonim",
+      "difficulty": 2,
+      "stem": "Antonim kata \"LUAS\" adalah",
+      "options": [
+        "Besar",
+        "Sempit",
+        "Panjang",
+        "Lebar"
+      ],
+      "answer": 1,
+      "explanation": "Lawan kata \"LUAS\" adalah \"Sempit\"."
+    },
+    {
+      "id": "tiu-g-silogisme-001",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Semua pegawai wajib mengikuti apel. Sebagian pegawai memakai seragam dinas. Kesimpulan yang tepat adalah",
+      "options": [
+        "Semua yang memakai seragam dinas adalah pegawai baru",
+        "Sebagian yang memakai seragam dinas wajib mengikuti apel",
+        "Tidak ada pegawai yang memakai seragam",
+        "Apel hanya untuk pegawai baru"
+      ],
+      "answer": 1,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-002",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Semua ASN bertugas melayani publik. Budi adalah ASN. Kesimpulan yang tepat adalah",
+      "options": [
+        "Budi bukan pelayan publik",
+        "Budi bekerja di luar negeri",
+        "Budi bertugas melayani publik",
+        "Budi tidak wajib masuk kantor"
+      ],
+      "answer": 2,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-003",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Jika hujan, upacara dibatalkan. Upacara tidak dibatalkan. Kesimpulan yang tepat adalah",
+      "options": [
+        "Hujan turun",
+        "Upacara digelar di dalam",
+        "Upacara diundur",
+        "Tidak hujan"
+      ],
+      "answer": 3,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-004",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Semua dokter mempelajari anatomi. Sebagian dokter bekerja di puskesmas. Kesimpulan yang tepat adalah",
+      "options": [
+        "Sebagian yang bekerja di puskesmas mempelajari anatomi",
+        "Semua yang mempelajari anatomi bekerja di puskesmas",
+        "Tidak ada dokter di puskesmas",
+        "Anatomi tidak dipelajari dokter"
+      ],
+      "answer": 0,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-005",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Tidak ada pegawai yang boleh menerima gratifikasi. Pak Andi pegawai. Kesimpulan yang tepat adalah",
+      "options": [
+        "Pak Andi boleh menerima hadiah",
+        "Pak Andi tidak boleh menerima gratifikasi",
+        "Gratifikasi hanya untuk pejabat",
+        "Pak Andi bukan pegawai"
+      ],
+      "answer": 1,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-006",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Semua laporan diperiksa sebelum dikirim. Laporan A sudah dikirim. Kesimpulan yang tepat adalah",
+      "options": [
+        "Laporan A belum diperiksa",
+        "Laporan A tidak perlu diperiksa",
+        "Laporan A sudah diperiksa",
+        "Laporan A dikirim tanpa diperiksa"
+      ],
+      "answer": 2,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-007",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Jika anggaran disetujui, kegiatan berjalan. Kegiatan tidak berjalan. Kesimpulan yang tepat adalah",
+      "options": [
+        "Anggaran disetujui",
+        "Kegiatan tetap berjalan",
+        "Anggaran sedang dibahas",
+        "Anggaran tidak disetujui"
+      ],
+      "answer": 3,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    },
+    {
+      "id": "tiu-g-silogisme-008",
+      "topic": "Silogisme",
+      "difficulty": 2,
+      "stem": "Semua peserta seleksi lulus tes dasar. Sebagian peserta berasal dari luar kota. Kesimpulan yang tepat adalah",
+      "options": [
+        "Sebagian peserta dari luar kota lulus tes dasar",
+        "Semua peserta dari luar kota gagal",
+        "Tidak ada peserta dari luar kota",
+        "Tes dasar hanya untuk warga kota"
+      ],
+      "answer": 0,
+      "explanation": "Kesimpulan harus mengikuti premis tanpa menambah informasi baru."
+    }
+  ]
+}

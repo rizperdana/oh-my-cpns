@@ -16,6 +16,9 @@ export interface Question {
 export interface ClientSignals {
   blur?: number;
   paste?: number;
+  copy?: number;
+  contextmenu?: number;
+  shortcut?: number;
   fullscreen_exit?: number;
   keydown_allowed?: boolean;
   webdriver?: boolean;
@@ -149,9 +152,6 @@ export function detectFlags(
   } else if ((signals.blur ?? 0) > 0) {
     flags.push({ code: "pindah_tab_ringan", label: "Sempat berpindah tab", severity: "info", detail: `${signals.blur} kali` });
   }
-  if ((signals.paste ?? 0) > 0) {
-    flags.push({ code: "tempel", label: "Menempelkan (paste) teks ke halaman ujian", severity: "cheat" });
-  }
   if ((signals.fullscreen_exit ?? 0) > 0) {
     flags.push({ code: "keluar_layar_penuh", label: "Keluar dari mode layar penuh", severity: "warn", detail: `${signals.fullscreen_exit} kali` });
   }
@@ -163,6 +163,33 @@ export function detectFlags(
   }
   if ((signals.visibility_hidden_ms ?? 0) > 120_000) {
     flags.push({ code: "lama_tidak_terlihat", label: "Halaman lama tidak terlihat", severity: "warn", detail: `${Math.round((signals.visibility_hidden_ms ?? 0) / 1000)} detik` });
+  }
+  if ((signals.paste ?? 0) > 0) {
+    flags.push({ code: "tempel", label: "Menempelkan (paste) teks ke halaman ujian", severity: "cheat" });
+  }
+  if ((signals.copy ?? 0) > 0) {
+    flags.push({
+      code: "salin_soal",
+      label: "Menyalin teks soal saat ujian",
+      severity: "cheat",
+      detail: `${signals.copy} kali`,
+    });
+  }
+  if ((signals.shortcut ?? 0) > 0) {
+    flags.push({
+      code: "pintasan_terlarang",
+      label: "Menekan pintasan terlarang (DevTools/sumber halaman)",
+      severity: "cheat",
+      detail: `${signals.shortcut} kali`,
+    });
+  }
+  if ((signals.contextmenu ?? 0) > 0) {
+    flags.push({
+      code: "menu_klik_kanan",
+      label: "Membuka menu klik kanan saat ujian",
+      severity: "warn",
+      detail: `${signals.contextmenu} kali`,
+    });
   }
   if (timings.length > 0 && medianMs < 900 && answered.length > 10) {
     flags.push({ code: "terlalu_cepat", label: "Kecepatan menjawab tidak wajar", severity: "cheat", detail: `median ${medianMs} ms/soal` });

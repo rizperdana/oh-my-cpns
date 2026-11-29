@@ -34,7 +34,21 @@ app.use("*", async (c, next) => {
 });
 
 
-app.onError((err, c) => c.json({ error: err.message || "internal_error" }, 500));
+app.onError((err, c) => {
+  const message = err.message ?? "";
+  // Kuota tulis D1 gratis (100k baris/hari) habis: beri pesan yang bisa ditindaklanjuti,
+  // bukan kode SQLITE mentah.
+  if (/row write limit/i.test(message)) {
+    return c.json(
+      {
+        error: "db_write_limit",
+        message: "Penyimpanan harian sedang penuh. Coba lagi setelah pukul 07.00 WIB (00.00 UTC).",
+      },
+      503,
+    );
+  }
+  return c.json({ error: message || "internal_error" }, 500);
+});
 
 // --- meta -------------------------------------------------------------------
 

@@ -4,6 +4,9 @@ import twk from "../data/questions/skd-twk.json";
 import tkp from "../data/questions/skd-tkp.json";
 import tiuCurated from "../data/questions/skd-tiu-curated.json";
 import tiuGenerated from "../data/questions/skd-tiu-generated.json";
+import tiuPlus from "../data/questions/skd-tiu-plus.json";
+import twkPlus from "../data/questions/skd-twk-plus.json";
+import tkpPlus from "../data/questions/skd-tkp-plus.json";
 
 import skbHukum from "../data/questions/skb-hukum.json";
 import skbPeradilan from "../data/questions/skb-peradilan.json";
@@ -72,7 +75,8 @@ function normalize(raw: RawQuestion, section: Question["section"], group: string
     topic: raw.topic ?? "Umum",
     group_key: group,
     difficulty: raw.difficulty ?? 3,
-    stem: raw.stem,
+    // Penanda "[tiu-c-0101]" di akhir batang soal hanya untuk penulis bank.
+    stem: raw.stem.replace(/\s*\[[a-z0-9-]+\]\s*$/i, "").trim(),
     stem_svg: raw.stem_svg ?? null,
     option_type: raw.option_type ?? null,
     options: raw.options.map((o) => o.trim()),
@@ -82,11 +86,17 @@ function normalize(raw: RawQuestion, section: Question["section"], group: string
   };
 }
 
-const twkQ = (twk as BankFile).questions.map((q) => normalize(q, "TWK", null));
-const tiuQ = [...(tiuCurated as BankFile).questions, ...(tiuGenerated as BankFile).questions].map((q) =>
-  normalize(q, "TIU", null),
+const twkQ = [...(twk as BankFile).questions, ...(twkPlus as BankFile).questions].map((q) =>
+  normalize(q, "TWK", null),
 );
-const tkpQ = (tkp as BankFile).questions.map((q) => normalize(q, "TKP", null));
+const tiuQ = [
+  ...(tiuCurated as BankFile).questions,
+  ...(tiuGenerated as BankFile).questions,
+  ...(tiuPlus as BankFile).questions,
+].map((q) => normalize(q, "TIU", null));
+const tkpQ = [...(tkp as BankFile).questions, ...(tkpPlus as BankFile).questions].map((q) =>
+  normalize(q, "TKP", null),
+);
 
 export const SKD_BANK = { TWK: twkQ, TIU: tiuQ, TKP: tkpQ };
 

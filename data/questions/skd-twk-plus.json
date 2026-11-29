@@ -1,0 +1,845 @@
+{
+  "section": "TWK",
+  "questions": [
+    {
+      "id": "skd-twk-plus-001",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Rumusan Pancasila dalam Piagam Jakarta disusun oleh panitia yang diketuai oleh",
+      "options": [
+        "Ir. Soekarno",
+        "Moh. Hatta",
+        "Ahmad Soebardjo",
+        "Ki Bagus Hadikusumo"
+      ],
+      "answer": 0,
+      "explanation": "Panitia Sembilan diketuai Ir. Soekarno."
+    },
+    {
+      "id": "skd-twk-plus-002",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Sila ke-2 Pancasila dilambangkan dengan",
+      "options": [
+        "Bintang",
+        "Rantai",
+        "Kepala banteng",
+        "Pohon beringin"
+      ],
+      "answer": 1,
+      "explanation": "Sila ke-2 dilambangkan rantai."
+    },
+    {
+      "id": "skd-twk-plus-003",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Sila ke-4 Pancasila dilambangkan dengan",
+      "options": [
+        "Bintang",
+        "Rantai",
+        "Kepala banteng",
+        "Padi dan kapas"
+      ],
+      "answer": 2,
+      "explanation": "Sila ke-4 dilambangkan kepala banteng."
+    },
+    {
+      "id": "skd-twk-plus-004",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Sila ke-5 Pancasila dilambangkan dengan",
+      "options": [
+        "Pohon beringin",
+        "Rantai",
+        "Bintang",
+        "Padi dan kapas"
+      ],
+      "answer": 3,
+      "explanation": "Sila ke-5 dilambangkan padi dan kapas."
+    },
+    {
+      "id": "skd-twk-plus-005",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Nilai musyawarah untuk mencapai kesepakatan tercermin pada sila ke",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explanation": "Musyawarah adalah inti sila ke-4."
+    },
+    {
+      "id": "skd-twk-plus-006",
+      "topic": "Pancasila",
+      "difficulty": 2,
+      "stem": "Pancasila sebagai dasar negara tercantum dalam Pembukaan UUD 1945 alinea ke",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Alinea ke-4 memuat Pancasila sebagai dasar negara."
+    },
+    {
+      "id": "skd-twk-plus-007",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Lembaga yang berwenang mengubah UUD 1945 adalah",
+      "options": [
+        "DPR",
+        "Presiden",
+        "MPR",
+        "Mahkamah Konstitusi"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 3 ayat (1) UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-008",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Masa jabatan Presiden dan Wakil Presiden menurut UUD 1945 adalah",
+      "options": [
+        "4 tahun",
+        "6 tahun",
+        "7 tahun",
+        "5 tahun"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 7 UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-009",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Amandemen UUD 1945 dilakukan sebanyak",
+      "options": [
+        "4 kali",
+        "2 kali",
+        "3 kali",
+        "5 kali"
+      ],
+      "answer": 0,
+      "explanation": "Amandemen 1999, 2000, 2001, 2002."
+    },
+    {
+      "id": "skd-twk-plus-010",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Kekuasaan kehakiman menurut UUD 1945 dijalankan oleh",
+      "options": [
+        "Presiden",
+        "DPR",
+        "Mahkamah Agung dan badan peradilan di bawahnya",
+        "MPR"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 24 ayat (2) UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-011",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Hak mengajukan rancangan undang-undang dimiliki oleh",
+      "options": [
+        "DPR saja",
+        "Presiden saja",
+        "MPR dan DPD",
+        "DPR dan Presiden"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 20 ayat (1) dan Pasal 5 ayat (1)."
+    },
+    {
+      "id": "skd-twk-plus-012",
+      "topic": "UUD 1945",
+      "difficulty": 2,
+      "stem": "Lembaga yang menguji undang-undang terhadap UUD 1945 adalah",
+      "options": [
+        "Mahkamah Konstitusi",
+        "Mahkamah Agung",
+        "Komisi Yudisial",
+        "DPD"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 24C UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-013",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Bentuk negara Indonesia menurut Pasal 1 ayat (1) UUD 1945 adalah",
+      "options": [
+        "Serikat",
+        "Kesatuan",
+        "Federasi",
+        "Konfederasi"
+      ],
+      "answer": 1,
+      "explanation": "Negara Kesatuan Republik Indonesia."
+    },
+    {
+      "id": "skd-twk-plus-014",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Kedaulatan di tangan rakyat yang dilaksanakan menurut UUD diatur Pasal",
+      "options": [
+        "1 ayat (1)",
+        "2 ayat (1)",
+        "1 ayat (2)",
+        "27 ayat (1)"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 1 ayat (2) UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-015",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Wilayah laut Indonesia ditetapkan berdasarkan konvensi",
+      "options": [
+        "Deklarasi Bangkok",
+        "Piagam ASEAN",
+        "Perjanjian Renville",
+        "UNCLOS 1982"
+      ],
+      "answer": 3,
+      "explanation": "Diratifikasi lewat UU 17/1985."
+    },
+    {
+      "id": "skd-twk-plus-016",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Semboyan negara Indonesia adalah",
+      "options": [
+        "Bhinneka Tunggal Ika",
+        "Tut Wuri Handayani",
+        "Jalesveva Jayamahe",
+        "Kartika Eka Paksi"
+      ],
+      "answer": 0,
+      "explanation": "Berbeda-beda tetapi tetap satu."
+    },
+    {
+      "id": "skd-twk-plus-017",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Tujuan negara Indonesia tercantum dalam Pembukaan UUD 1945 alinea ke",
+      "options": [
+        "1",
+        "4",
+        "2",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "Alinea ke-4 memuat tujuan negara."
+    },
+    {
+      "id": "skd-twk-plus-018",
+      "topic": "NKRI",
+      "difficulty": 2,
+      "stem": "Sistem pemerintahan Indonesia menurut UUD 1945 adalah",
+      "options": [
+        "Parlementer",
+        "Monarki konstitusional",
+        "Presidensial",
+        "Federal"
+      ],
+      "answer": 2,
+      "explanation": "Presiden kepala negara sekaligus kepala pemerintahan."
+    },
+    {
+      "id": "skd-twk-plus-019",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Semboyan Bhinneka Tunggal Ika berasal dari kitab",
+      "options": [
+        "Negarakertagama",
+        "Arjunawiwaha",
+        "Ramayana",
+        "Sutasoma"
+      ],
+      "answer": 3,
+      "explanation": "Karya Mpu Tantular."
+    },
+    {
+      "id": "skd-twk-plus-020",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Semboyan negara diatur dalam",
+      "options": [
+        "Pasal 35 UUD 1945",
+        "Pasal 36A UUD 1945",
+        "Pasal 37 UUD 1945",
+        "Pasal 34 UUD 1945"
+      ],
+      "answer": 1,
+      "explanation": "Pasal 36A tentang lambang negara dan semboyan."
+    },
+    {
+      "id": "skd-twk-plus-021",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Sikap yang mencerminkan Bhinneka Tunggal Ika adalah",
+      "options": [
+        "Menyeragamkan budaya daerah",
+        "Mendahulukan suku sendiri",
+        "Menghormati perbedaan agama dan suku",
+        "Menolak bahasa daerah"
+      ],
+      "answer": 2,
+      "explanation": "Keberagaman dihormati, bukan diseragamkan."
+    },
+    {
+      "id": "skd-twk-plus-022",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Kebebasan beragama dijamin UUD 1945 Pasal",
+      "options": [
+        "27",
+        "28",
+        "31",
+        "29"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 29 tentang agama."
+    },
+    {
+      "id": "skd-twk-plus-023",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Ancaman terhadap kebinekaan yang perlu dicegah adalah",
+      "options": [
+        "Intoleransi dan diskriminasi",
+        "Gotong royong",
+        "Musyawarah",
+        "Kegiatan seni daerah"
+      ],
+      "answer": 0,
+      "explanation": "Intoleransi memecah persatuan."
+    },
+    {
+      "id": "skd-twk-plus-024",
+      "topic": "Bhinneka Tunggal Ika",
+      "difficulty": 2,
+      "stem": "Prinsip gotong royong tercermin pada kegiatan",
+      "options": [
+        "Menutup akses jalan warga",
+        "Kerja bakti membersihkan lingkungan",
+        "Menolak pendatang",
+        "Memilih pengurus secara tertutup"
+      ],
+      "answer": 1,
+      "explanation": "Kerja bakti adalah wujud gotong royong."
+    },
+    {
+      "id": "skd-twk-plus-025",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Hari Bela Negara diperingati setiap",
+      "options": [
+        "17 Agustus",
+        "1 Oktober",
+        "19 Desember",
+        "28 Oktober"
+      ],
+      "answer": 2,
+      "explanation": "Ditetapkan lewat Keppres 28/2006."
+    },
+    {
+      "id": "skd-twk-plus-026",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Pendidikan kewarganegaraan bertujuan membentuk",
+      "options": [
+        "Pegawai negeri",
+        "Prajurit",
+        "Politisi",
+        "Warga negara yang sadar hak dan kewajiban"
+      ],
+      "answer": 3,
+      "explanation": "Membentuk kesadaran hak dan kewajiban."
+    },
+    {
+      "id": "skd-twk-plus-027",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Bela negara nonfisik seorang ASN diwujudkan dengan",
+      "options": [
+        "Bekerja profesional dan menolak korupsi",
+        "Membeli produk asing",
+        "Menghindari tugas",
+        "Menyebar hoaks"
+      ],
+      "answer": 0,
+      "explanation": "Bela negara nonfisik lewat kerja profesional."
+    },
+    {
+      "id": "skd-twk-plus-028",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Nilai dasar bela negara meliputi",
+      "options": [
+        "Keuntungan pribadi",
+        "Cinta tanah air, sadar berbangsa, setia pada Pancasila",
+        "Loyalitas pada golongan",
+        "Kekuasaan"
+      ],
+      "answer": 1,
+      "explanation": "Nilai dasar menurut UU 23/2019."
+    },
+    {
+      "id": "skd-twk-plus-029",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Sumpah Pemuda diikrarkan pada",
+      "options": [
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "28 Oktober 1928",
+        "20 Mei 1908"
+      ],
+      "answer": 2,
+      "explanation": "Kongres Pemuda II."
+    },
+    {
+      "id": "skd-twk-plus-030",
+      "topic": "Nasionalisme & Bela Negara",
+      "difficulty": 2,
+      "stem": "Nasionalisme yang sehat ditunjukkan dengan",
+      "options": [
+        "Mencintai produk dalam negeri tanpa merendahkan bangsa lain",
+        "Menolak semua budaya asing",
+        "Memboikot negara lain",
+        "Menganggap bangsa sendiri paling unggul"
+      ],
+      "answer": 0,
+      "explanation": "Nasionalisme menghargai bangsa lain."
+    },
+    {
+      "id": "skd-twk-plus-031",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Gratifikasi wajib dilaporkan kepada",
+      "options": [
+        "Polisi",
+        "KPK",
+        "Atasan langsung saja",
+        "Inspektorat daerah"
+      ],
+      "answer": 1,
+      "explanation": "UU 20/2001 mewajibkan laporan gratifikasi ke KPK."
+    },
+    {
+      "id": "skd-twk-plus-032",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Benturan kepentingan terjadi ketika",
+      "options": [
+        "Dua rekan berbeda pendapat",
+        "Atasan memberi tugas tambahan",
+        "Kepentingan pribadi memengaruhi keputusan jabatan",
+        "Rapat berlangsung lama"
+      ],
+      "answer": 2,
+      "explanation": "Benturan kepentingan mengancam objektivitas."
+    },
+    {
+      "id": "skd-twk-plus-033",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Whistleblower adalah",
+      "options": [
+        "Pelaku korupsi",
+        "Pemberi suap",
+        "Penerima gratifikasi",
+        "Pelapor dugaan tindak pidana korupsi"
+      ],
+      "answer": 3,
+      "explanation": "Pelapor berhak atas perlindungan."
+    },
+    {
+      "id": "skd-twk-plus-034",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Prinsip pengadaan barang/jasa yang bebas korupsi adalah",
+      "options": [
+        "Transparan, akuntabel, dan kompetitif",
+        "Cepat tanpa dokumen",
+        "Langsung tunjuk",
+        "Harga tertinggi"
+      ],
+      "answer": 0,
+      "explanation": "Prinsip pengadaan menurut Perpres 16/2018 jo. 12/2021."
+    },
+    {
+      "id": "skd-twk-plus-035",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Sikap ASN saat ditawari hadiah oleh vendor adalah",
+      "options": [
+        "Menerima jika nilainya kecil",
+        "Menolak dan melaporkan",
+        "Menerima diam-diam",
+        "Membagikan ke rekan"
+      ],
+      "answer": 1,
+      "explanation": "Hadiah dari vendor termasuk gratifikasi."
+    },
+    {
+      "id": "skd-twk-plus-036",
+      "topic": "Integritas & Anti-Korupsi",
+      "difficulty": 2,
+      "stem": "Integritas ASN tercermin dari",
+      "options": [
+        "Kemampuan berbicara di publik",
+        "Kedekatan dengan atasan",
+        "Konsistensi ucapan, aturan, dan perbuatan",
+        "Jumlah pelatihan"
+      ],
+      "answer": 2,
+      "explanation": "Integritas adalah konsistensi nilai dan tindakan."
+    },
+    {
+      "id": "skd-twk-plus-037",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Pemilu dilaksanakan berdasarkan asas",
+      "options": [
+        "Cepat, murah, tertib",
+        "Terbuka dan tertulis",
+        "Musyawarah dan mufakat",
+        "Langsung, umum, bebas, rahasia, jujur, dan adil"
+      ],
+      "answer": 3,
+      "explanation": "Pasal 22E ayat (1) UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-038",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Lembaga yang memilih Presiden saat terjadi kekosongan adalah",
+      "options": [
+        "MPR",
+        "DPR",
+        "DPD",
+        "Mahkamah Agung"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 8 ayat (3) UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-039",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Tiga pilar demokrasi menurut UUD 1945 adalah",
+      "options": [
+        "Presiden, MPR, dan DPR",
+        "Eksekutif, legislatif, dan yudikatif",
+        "Pusat, provinsi, kabupaten",
+        "Partai, ormas, dan pers"
+      ],
+      "answer": 1,
+      "explanation": "Trias politica."
+    },
+    {
+      "id": "skd-twk-plus-040",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Fungsi DPR antara lain",
+      "options": [
+        "Mengadili perkara",
+        "Menetapkan UUD",
+        "Memilih gubernur",
+        "Legislasi, anggaran, dan pengawasan"
+      ],
+      "answer": 3,
+      "explanation": "Tiga fungsi DPR menurut UU MD3."
+    },
+    {
+      "id": "skd-twk-plus-041",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Nilai demokrasi yang sesuai Pancasila adalah",
+      "options": [
+        "Musyawarah yang menghargai pendapat minoritas",
+        "Keputusan sepihak mayoritas",
+        "Voting tanpa diskusi",
+        "Penunjukan tanpa proses"
+      ],
+      "answer": 0,
+      "explanation": "Demokrasi Pancasila menekankan musyawarah."
+    },
+    {
+      "id": "skd-twk-plus-042",
+      "topic": "Pilar Negara & Demokrasi",
+      "difficulty": 2,
+      "stem": "Kebebasan memperoleh dan menyampaikan informasi dijamin Pasal",
+      "options": [
+        "27",
+        "28F",
+        "29",
+        "30"
+      ],
+      "answer": 1,
+      "explanation": "Pasal 28F UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-043",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Organisasi pergerakan nasional modern pertama adalah",
+      "options": [
+        "Sarekat Islam",
+        "Indische Partij",
+        "Budi Utomo",
+        "PNI"
+      ],
+      "answer": 2,
+      "explanation": "Budi Utomo berdiri 20 Mei 1908."
+    },
+    {
+      "id": "skd-twk-plus-044",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Peristiwa Rengasdengklok bertujuan",
+      "options": [
+        "Menyerang Jepang",
+        "Menyusun UUD",
+        "Membentuk KNIP",
+        "Mendesak Soekarno-Hatta segera memproklamasikan kemerdekaan"
+      ],
+      "answer": 3,
+      "explanation": "Golongan muda mendesak proklamasi segera."
+    },
+    {
+      "id": "skd-twk-plus-045",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Konferensi Meja Bundar diadakan pada tahun",
+      "options": [
+        "1949",
+        "1945",
+        "1946",
+        "1950"
+      ],
+      "answer": 0,
+      "explanation": "KMB di Den Haag mengakui kedaulatan RI."
+    },
+    {
+      "id": "skd-twk-plus-046",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Dekrit Presiden 5 Juli 1959 berisi",
+      "options": [
+        "Pembentukan Orde Baru",
+        "Pembubaran Konstituante dan kembali ke UUD 1945",
+        "Pengangkatan gubernur",
+        "Pemilihan umum"
+      ],
+      "answer": 1,
+      "explanation": "Dekrit memberlakukan kembali UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-047",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Pemberontakan PKI yang terjadi pada 1965 dikenal sebagai",
+      "options": [
+        "Madiun Affair",
+        "DI/TII",
+        "G30S/PKI",
+        "PRRI"
+      ],
+      "answer": 2,
+      "explanation": "Gerakan 30 September 1965."
+    },
+    {
+      "id": "skd-twk-plus-048",
+      "topic": "Sejarah Perjuangan Bangsa",
+      "difficulty": 2,
+      "stem": "Julukan Bapak Proklamator diberikan kepada",
+      "options": [
+        "Soepomo",
+        "Tan Malaka",
+        "Sjahrir",
+        "Soekarno dan Mohammad Hatta"
+      ],
+      "answer": 3,
+      "explanation": "Dua tokoh proklamasi."
+    },
+    {
+      "id": "skd-twk-plus-049",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Bahasa negara Indonesia diatur dalam Pasal",
+      "options": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "answer": 0,
+      "explanation": "Pasal 36 UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-050",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Lambang negara Indonesia adalah",
+      "options": [
+        "Burung Elang Jawa",
+        "Rajawali",
+        "Garuda Pancasila",
+        "Merpati"
+      ],
+      "answer": 2,
+      "explanation": "Pasal 36A UUD 1945."
+    },
+    {
+      "id": "skd-twk-plus-051",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Perisai Garuda memuat simbol sila berjumlah",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answer": 3,
+      "explanation": "Lima simbol sila Pancasila."
+    },
+    {
+      "id": "skd-twk-plus-052",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Pita yang dicengkeram Garuda bertuliskan",
+      "options": [
+        "Bhinneka Tunggal Ika",
+        "Pancasila",
+        "Merdeka",
+        "Nusantara"
+      ],
+      "answer": 0,
+      "explanation": "Semboyan negara."
+    },
+    {
+      "id": "skd-twk-plus-053",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Warna bendera Indonesia adalah",
+      "options": [
+        "Merah hitam",
+        "Merah putih",
+        "Putih biru",
+        "Hijau putih"
+      ],
+      "answer": 1,
+      "explanation": "Merah berarti berani, putih berarti suci."
+    },
+    {
+      "id": "skd-twk-plus-054",
+      "topic": "Bahasa & Lambang Negara",
+      "difficulty": 2,
+      "stem": "Pencipta lagu Indonesia Raya adalah",
+      "options": [
+        "Ismail Marzuki",
+        "Kusbini",
+        "W.R. Supratman",
+        "C. Simanjuntak"
+      ],
+      "answer": 2,
+      "explanation": "Diperdengarkan pada Sumpah Pemuda 1928."
+    },
+    {
+      "id": "skd-twk-plus-055",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Kepala daerah dipilih melalui",
+      "options": [
+        "Penunjukan Presiden",
+        "Penunjukan Menteri Dalam Negeri",
+        "Penunjukan DPRD",
+        "Pilkada oleh rakyat"
+      ],
+      "answer": 3,
+      "explanation": "Pilkada langsung sejak UU 32/2004."
+    },
+    {
+      "id": "skd-twk-plus-056",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Urusan pemerintahan absolut meliputi",
+      "options": [
+        "Politik luar negeri, pertahanan, dan keamanan",
+        "Pendidikan",
+        "Kesehatan",
+        "Pekerjaan umum"
+      ],
+      "answer": 0,
+      "explanation": "UU 23/2014 tentang Pemerintahan Daerah."
+    },
+    {
+      "id": "skd-twk-plus-057",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Dana dari pusat ke daerah terdiri atas",
+      "options": [
+        "Pajak restoran",
+        "DAU, DAK, dan dana bagi hasil",
+        "Retribusi parkir",
+        "Dividen BUMN"
+      ],
+      "answer": 1,
+      "explanation": "Dana transfer pusat-ke-daerah."
+    },
+    {
+      "id": "skd-twk-plus-058",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Tujuan otonomi daerah adalah",
+      "options": [
+        "Memperkecil peran pusat",
+        "Memperbesar kekuasaan daerah",
+        "Mempercepat pelayanan publik dan kesejahteraan",
+        "Mengurangi jumlah provinsi"
+      ],
+      "answer": 2,
+      "explanation": "Desentralisasi mendekatkan layanan."
+    },
+    {
+      "id": "skd-twk-plus-059",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Pemerintahan daerah provinsi dipimpin oleh",
+      "options": [
+        "Bupati",
+        "Wali kota",
+        "Camat",
+        "Gubernur"
+      ],
+      "answer": 3,
+      "explanation": "Gubernur memimpin provinsi."
+    },
+    {
+      "id": "skd-twk-plus-060",
+      "topic": "Otonomi Daerah & Desentralisasi",
+      "difficulty": 2,
+      "stem": "Asas penyelenggaraan pemerintahan daerah meliputi",
+      "options": [
+        "Sentralisasi dan monopoli",
+        "Desentralisasi, dekonsentrasi, dan tugas pembantuan",
+        "Privatisasi",
+        "Referendum"
+      ],
+      "answer": 1,
+      "explanation": "Tiga asas menurut UU Pemerintahan Daerah."
+    }
+  ]
+}
