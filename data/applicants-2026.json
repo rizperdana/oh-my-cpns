@@ -1,0 +1,47 @@
+{
+  "snapshot": "2026-12-01T09:49:00+07:00",
+  "source": "BKN @bkngoidofficial — update pelamar dan submit per instansi",
+  "note": "Pelamar = sudah memilih formasi. Submit = sudah menyelesaikan pendaftaran. BKN tidak merilis angka per jabatan, jadi angka formasi dialokasikan proporsional dari estimasi pola 2024.",
+  "totals": {
+    "registered": 297061,
+    "submitted": 65389
+  },
+  "quota": {
+    "published": 132498,
+    "total": 154052
+  },
+  "notPublished": [
+    {
+      "agency": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+      "quota": 10456
+    },
+    {
+      "agency": "Kementerian Pemuda dan Olahraga",
+      "quota": null
+    }
+  ],
+  "agencies": {
+    "Badan Gizi Nasional": { "registered": 10779, "submitted": 1515 },
+    "Badan Intelijen Negara": { "registered": 329, "submitted": 4 },
+    "Badan Pemeriksa Keuangan": { "registered": 21658, "submitted": 4308 },
+    "Badan Pengawasan Keuangan dan Pembangunan": { "registered": 20251, "submitted": 5623 },
+    "Badan Pusat Statistik": { "registered": 4991, "submitted": 695 },
+    "Badan Siber dan Sandi Negara": { "registered": 14923, "submitted": 1686 },
+    "Kejaksaan Republik Indonesia": { "registered": 1761, "submitted": 61 },
+    "Kementerian Agama": { "registered": 2101, "submitted": 291 },
+    "Kementerian Hak Asasi Manusia": { "registered": 32669, "submitted": 9430 },
+    "Kementerian Hukum": { "registered": 46526, "submitted": 14292 },
+    "Kementerian Imigrasi dan Pemasyarakatan": { "registered": 11804, "submitted": 1231 },
+    "Kementerian Kehutanan": { "registered": 54657, "submitted": 13281 },
+    "Kementerian Kelautan dan Perikanan": { "registered": 9284, "submitted": 2426 },
+    "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional": { "registered": 1579, "submitted": 139 },
+    "Kementerian Kesehatan": { "registered": 2295, "submitted": 194 },
+    "Kementerian Keuangan": { "registered": 4538, "submitted": 944 },
+    "Kementerian Koperasi": { "registered": 21476, "submitted": 6152 },
+    "Kementerian Luar Negeri": { "registered": 110, "submitted": 0 },
+    "Kementerian Pendidikan Dasar dan Menengah": { "registered": 475, "submitted": 4 },
+    "Kementerian Pertanian": { "registered": 9045, "submitted": 1704 },
+    "Kepolisian Negara": { "registered": 6027, "submitted": 495 },
+    "Mahkamah Agung RI": { "registered": 19783, "submitted": 914 }
+  }
+}

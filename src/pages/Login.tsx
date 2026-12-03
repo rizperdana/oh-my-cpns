@@ -58,7 +58,7 @@ export default function Login() {
       <section className="card auth-card">
         <h1>{tab === "login" ? "Masuk" : "Buat akun"}</h1>
         <p className="muted small">
-          Cukup username dan password — tanpa nomor telepon. Akun dipakai untuk menyimpan progres dan ikut papan
+          Cukup username dan password, tanpa nomor telepon. Akun dipakai untuk menyimpan progres dan ikut papan
           peringkat. Latihan tetap bisa dilakukan tanpa akun.
         </p>
 
@@ -84,7 +84,7 @@ export default function Login() {
               required
               placeholder="mis. budi_cpns"
             />
-            <p className="hint">3–20 karakter: huruf, angka, titik, garis bawah.</p>
+            <p className="hint">3-20 karakter: huruf, angka, titik, garis bawah.</p>
           </div>
 
           {tab === "register" ? (

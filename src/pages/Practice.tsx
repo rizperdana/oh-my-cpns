@@ -80,7 +80,7 @@ export default function Practice() {
         >
           <h2>SKD</h2>
           <p className="small muted">
-            TWK {meta?.banks.twk ?? 0} · TIU {meta?.banks.tiu ?? 0} · TKP {meta?.banks.tkp ?? 0} soal
+            TWK {meta?.banks.twk ?? 0}, TIU {meta?.banks.tiu ?? 0}, TKP {meta?.banks.tkp ?? 0} soal
           </p>
           <p className="small">110 soal / 100 menit. Ambang batas dihitung otomatis.</p>
         </button>
@@ -109,7 +109,7 @@ export default function Practice() {
             />
             {formation ? (
               <p className="small muted">
-                Formasi terpilih: <strong>{formation.title}</strong> — {formation.agency}
+                Formasi terpilih: <strong>{formation.title}</strong> ({formation.agency})
               </p>
             ) : formationId ? (
               <p className="small muted">Formasi tidak ditemukan; rumpun dipilih manual di bawah.</p>
@@ -129,7 +129,7 @@ export default function Practice() {
               {skbGroups.map((g) => (
                 <option key={g.key} value={g.key}>
                   {g.label}
-                  {g.count ? ` — ${formatNumber(g.count)} soal` : ""}
+                  {g.count ? `, ${formatNumber(g.count)} soal` : ""}
                 </option>
               ))}
             </select>

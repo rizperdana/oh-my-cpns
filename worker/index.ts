@@ -8,16 +8,18 @@ import {
   buildSkbAttempt,
   getQuestions,
   presentQuestion,
+  listTopics,
   revealQuestion,
   skbGroupLabel,
   toOriginalChoice,
   type DrillSection,
 } from "./bank";
 import { allow, clientIp } from "./limit";
-import { detectFlags, flagSeverity, scoreAttempt, type AnswerEntry, type ClientSignals } from "./scoring";
+import { detectFlags, flagSeverity, scoreAttempt, SKD_THRESHOLD, type AnswerEntry, type ClientSignals } from "./scoring";
 import type { Question } from "./scoring";
 import flow from "../data/flow.json";
 import {
+  applicantSummary,
   formationCount,
   formationFacets,
   formationLabel,
@@ -78,6 +80,7 @@ app.get("/api/meta", (c) =>
       label: skbGroupLabel(key),
     })),
     count: bankStats(),
+    live: applicantSummary(),
     user: publicUser(c.get("user")),
   }),
 );
@@ -98,8 +101,25 @@ app.get("/api/drill", (c) => {
     rawSection === "TWK" || rawSection === "TIU" || rawSection === "TKP" || rawSection === "SKB" ? rawSection : "TIU";
   const count = Math.min(25, Math.max(5, Number(c.req.query("count") ?? 10) || 10));
   const groupKey = c.req.query("group") ?? null;
+  const topic = c.req.query("topic") ?? null;
   const seed = (c.req.query("seed") ?? "").replace(/[^a-zA-Z0-9_-]/g, "").slice(0, 32) || auth.randomToken(8);
-  const questions = buildDrill(section, count, seed, groupKey);
+
+  if (c.req.query("ids")) {
+    const ids = [...new Set(c.req.query("ids")!.split(",").map((s) => s.trim()).filter(Boolean))].slice(0, 25);
+    const found = getQuestions(ids);
+    if (!found.length) return c.json({ error: "ids_unknown", message: "Soal tidak ditemukan di bank." }, 400);
+    return c.json({
+      drill: {
+        section: found[0].section,
+        seed,
+        groupKey: null,
+        groupLabel: null,
+        topic: null,
+        questions: found.map((q) => revealQuestion(q, seed)),
+      },
+    });
+  }
+  const questions = buildDrill(section, count, seed, groupKey, topic);
   if (!questions.length) return c.json({ error: "bank_empty" }, 503);
   return c.json({
     drill: {
@@ -107,9 +127,18 @@ app.get("/api/drill", (c) => {
       seed,
       groupKey: section === "SKB" ? groupKey : null,
       groupLabel: section === "SKB" ? skbGroupLabel(groupKey) : null,
+      topic: topic || null,
       questions: questions.map((q) => revealQuestion(q, seed)),
     },
   });
+});
+
+app.get("/api/topics", (c) => {
+  const rawSection = (c.req.query("section") ?? "TIU").toUpperCase();
+  const section: DrillSection =
+    rawSection === "TWK" || rawSection === "TIU" || rawSection === "TKP" || rawSection === "SKB" ? rawSection : "TIU";
+  const groupKey = c.req.query("group") ?? null;
+  return c.json({ topics: listTopics(section, groupKey) });
 });
 
 app.put("/api/me/formation", async (c) => {
@@ -400,6 +429,114 @@ app.get("/api/attempts", async (c) => {
       ...attemptView(r),
       groupLabel: r.mode === "skb" ? skbGroupLabel(r.group_key) : null,
     })),
+  });
+});
+
+// Peta kesiapan: skor terbaik per subtes vs ambang batas, rentetan latihan,
+// dan subtes terlemah — dipakai halaman Profil. Baca saja, tanpa tulis D1.
+app.get("/api/progress", async (c) => {
+  const user = c.get("user");
+  if (!user) return c.json({ error: "unauthorized" }, 401);
+  const rows = await c.env.DB.prepare(
+    `SELECT mode, breakdown, finished_at, flagged, submission, question_ids, answers FROM attempts
+     WHERE user_id = ? AND finished_at IS NOT NULL ORDER BY created_at DESC LIMIT 50`,
+  )
+    .bind(user.id)
+    .all<{
+      mode: string;
+      breakdown: string | null;
+      finished_at: string;
+      flagged: number;
+      submission: string;
+      question_ids: string;
+      answers: string | null;
+    }>();
+  const done = rows.results ?? [];
+  const threshold = SKD_THRESHOLD;
+  const best = { twk: 0, tiu: 0, tkp: 0, total: 0 };
+  let latest: typeof best | null = null;
+  const dayKeys = new Set<string>();
+  let rankAttempts = 0;
+  for (const row of done) {
+    if (row.submission === "rank" && !row.flagged) rankAttempts += 1;
+    dayKeys.add(new Date(new Date(row.finished_at).getTime() + 7 * 3600_000).toISOString().slice(0, 10));
+    if (row.mode !== "skd" || !row.breakdown) continue;
+    const b = JSON.parse(row.breakdown) as {
+      kind: string;
+      sections?: Record<"TWK" | "TIU" | "TKP", { points: number }>;
+      total?: number;
+    };
+    if (b.kind !== "skd" || !b.sections) continue;
+    const cur = { twk: b.sections.TWK.points, tiu: b.sections.TIU.points, tkp: b.sections.TKP.points, total: b.total ?? 0 };
+    best.twk = Math.max(best.twk, cur.twk);
+    best.tiu = Math.max(best.tiu, cur.tiu);
+    best.tkp = Math.max(best.tkp, cur.tkp);
+    best.total = Math.max(best.total, cur.total);
+    if (!latest) latest = cur;
+  }
+  const today = new Date(Date.now() + 7 * 3600_000).toISOString().slice(0, 10);
+  let current = 0;
+  let cursor = new Date(`${today}T00:00:00Z`).getTime();
+  for (;;) {
+    const key = new Date(cursor).toISOString().slice(0, 10);
+    if (dayKeys.has(key)) current += 1;
+    else if (current > 0 || key !== today) break;
+    cursor -= 86400_000;
+  }
+  let longest = 0;
+  let run = 0;
+  let prev = 0;
+  for (const key of [...dayKeys].sort()) {
+    const day = new Date(`${key}T00:00:00Z`).getTime();
+    run = prev && day - prev <= 86400_000 * 1.5 ? run + 1 : 1;
+    longest = Math.max(longest, run);
+    prev = day;
+  }
+  // Akurasi per topik: dipakai kartu "fokus berikutnya" di Profil. Diturunkan
+  // dari jawaban tersimpan, jadi tidak ada kolom baru di D1.
+  const topicStats = new Map<string, { section: string; topic: string; answered: number; correct: number; points: number; max: number }>();
+  for (const row of done) {
+    if (row.mode !== "skd" && row.mode !== "skb") continue;
+    const qs = getQuestions(JSON.parse(row.question_ids) as string[]);
+    if (!qs.length) continue;
+    const answers = row.answers ? (JSON.parse(row.answers) as Record<string, AnswerEntry>) : {};
+    const scored = scoreAttempt(row.mode as "skd" | "skb", qs, answers);
+    for (let i = 0; i < qs.length; i += 1) {
+      const q = qs[i];
+      const d = scored.detail[i];
+      const key = `${q.section}\u0000${q.topic}`;
+      const agg = topicStats.get(key) ?? { section: q.section, topic: q.topic, answered: 0, correct: 0, points: 0, max: 0 };
+      if (d.chosen !== null) agg.answered += 1;
+      if (d.correct) agg.correct += 1;
+      agg.points += d.points;
+      agg.max += 5;
+      topicStats.set(key, agg);
+    }
+  }
+  const topics = [...topicStats.values()]
+    .filter((t) => t.answered >= 3)
+    .map((t) => ({ ...t, accuracy: t.max > 0 ? Math.round((t.points / t.max) * 100) : 0 }))
+    .sort((a, b) => a.accuracy - b.accuracy || b.answered - a.answered)
+    .slice(0, 12);
+  const focus = topics.length && topics[0].accuracy < 70 ? topics[0] : null;
+  const gaps: ["TWK" | "TIU" | "TKP", number][] = [
+    ["TWK", best.twk - threshold.twk],
+    ["TIU", best.tiu - threshold.tiu],
+    ["TKP", best.tkp - threshold.tkp],
+  ];
+  return c.json({
+    progress: {
+      attempts: done.length,
+      rankAttempts,
+      streak: { current, best: longest },
+      best,
+      latest,
+      threshold,
+      weakest: done.length > 0 && gaps[0][1] < 0 ? gaps[0][0] : null,
+      ready: best.total >= threshold.total && gaps[0][1] >= 0,
+      topics,
+      focus,
+    },
   });
 });
 

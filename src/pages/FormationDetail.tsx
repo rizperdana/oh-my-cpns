@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { api, formatNumber } from "../lib/api";
 import { useAuth } from "../lib/auth";
+import { chanceText, demandBadge, oddsText } from "../lib/demand";
 import type { Formation } from "../lib/types";
 
 export default function FormationDetail() {
@@ -127,15 +128,15 @@ export default function FormationDetail() {
             </div>
             <div>
               <dt>Kualifikasi pendidikan</dt>
-              <dd>{formation.education || "—"}</dd>
+              <dd>{formation.education || "-"}</dd>
             </div>
             <div>
               <dt>Unit penempatan</dt>
-              <dd>{formation.unit ?? "—"}</dd>
+              <dd>{formation.unit ?? "-"}</dd>
             </div>
             <div>
               <dt>Lokasi</dt>
-              <dd>{formation.location ?? "—"}</dd>
+              <dd>{formation.location ?? "-"}</dd>
             </div>
             <div>
               <dt>Rumpun SKB</dt>
@@ -146,7 +147,7 @@ export default function FormationDetail() {
               <div>
                 <dt>Gaji</dt>
                 <dd>
-                  Rp{formatNumber(formation.salary_min)} – Rp
+                  Rp{formatNumber(formation.salary_min)}-Rp
                   {formatNumber(formation.salary_max ?? formation.salary_min)} per bulan
                 </dd>
               </div>
@@ -155,7 +156,7 @@ export default function FormationDetail() {
               <div>
                 <dt>Batas usia</dt>
                 <dd>
-                  {formation.usia_min}–{formation.usia_max} tahun
+                  {formation.usia_min}-{formation.usia_max} tahun
                 </dd>
               </div>
             ) : null}
@@ -178,6 +179,73 @@ export default function FormationDetail() {
         </article>
       </section>
 
+
+      {formation.live_odds != null ? (
+        <section className="card live-card">
+          <div className="row-between">
+            <h2>Peluang saat ini</h2>
+            <span className="pill pill-soft">BKN · 1 Des 2026</span>
+          </div>
+          <div className="live-metrics">
+            <div>
+              <span>Pelamar</span>
+              <strong>{formatNumber(formation.live_applicants ?? 0)}</strong>
+              <small>sudah pilih formasi</small>
+            </div>
+            <div>
+              <span>Submit</span>
+              <strong>{formatNumber(formation.live_submitted ?? 0)}</strong>
+              <small>selesai daftar</small>
+            </div>
+            <div>
+              <span>Rasio kursi : pelamar</span>
+              <strong>{oddsText(formation.live_odds)}</strong>
+              <small>{demandBadge(formation.live_demand)?.label ?? "-"}</small>
+            </div>
+            <div>
+              <span>Perkiraan lolos</span>
+              <strong>{chanceText(formation.live_odds)}</strong>
+              <small>jika semua pelamar bersaing</small>
+            </div>
+          </div>
+          <p className="muted small">
+            BKN hanya merilis total per instansi, jadi angka formasi ini dialokasikan proporsional dari pola pelamar
+            2024 dalam instansi yang sama. Angka bergerak sampai pendaftaran tutup 21 Desember 2026.
+            {formation.live_submitted_odds != null
+              ? ` Jika hanya pelamar yang sudah submit, rasionya ${oddsText(formation.live_submitted_odds)}.`
+              : ""}
+          </p>
+        </section>
+      ) : null}
+      {formation.est_applicants != null ? (
+        <section className="card">
+          <h2>Proyeksi akhir (pola 2024)</h2>
+          <dl className="kv">
+            <div>
+              <dt>Estimasi pelamar</dt>
+              <dd>
+                ±{formatNumber(formation.est_applicants)}
+                {formation.est_low != null && formation.est_high != null
+                  ? ` (rentang ${formatNumber(formation.est_low)}–${formatNumber(formation.est_high)})`
+                  : ""}
+              </dd>
+            </div>
+            <div>
+              <dt>Peluang per kursi</dt>
+              <dd>{oddsText(formation.odds)}</dd>
+            </div>
+            <div>
+              <dt>Tekanan pelamar</dt>
+              <dd>{demandBadge(formation.demand)?.label ?? "-"}</dd>
+            </div>
+          </dl>
+          <p className="muted small">
+            Estimasi dari pola pelamar CPNS 2024 (3,03 juta pelamar Memenuhi Syarat) untuk jenjang,
+            rumpun SKB, dan instansi yang sama. Bukan angka resmi 2026; pakai rentangnya, bukan titiknya.
+          </p>
+        </section>
+      ) : null}
+
       {formation.jobdesc ? (
         <section className="card">
           <h2>Uraian tugas</h2>
@@ -199,7 +267,7 @@ export default function FormationDetail() {
       <section className="callout">
         <h2>Sebelum melamar</h2>
         <ul className="list">
-          <li>Cocokkan jurusan Anda dengan daftar kualifikasi pendidikan di pengumuman resmi instansi — bukan hanya nama jenjang.</li>
+          <li>Cocokkan jurusan Anda dengan daftar kualifikasi pendidikan di pengumuman resmi instansi; bukan hanya nama jenjang.</li>
           <li>Formasi cum laude mensyaratkan predikat pujian dan akreditasi program studi A/unggul.</li>
           <li>Formasi khusus punya dokumen tambahan: surat keterangan dokter, video aktivitas, atau surat keterangan kepala daerah.</li>
           <li>Latihan SKB di sini memakai rumpun <strong>{formation.skbGroupLabel ?? formation.skb_group}</strong>, bukan soal resmi instansi.</li>

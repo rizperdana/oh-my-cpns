@@ -170,7 +170,7 @@ export default function Exam() {
       const left = Math.max(0, deadline - Date.now());
       setRemaining(left);
       if (left === 0) {
-        setError("Waktu habis — jawaban dikirim otomatis.");
+        setError("Waktu habis, jawaban dikirim otomatis.");
         void submit();
       }
     };
@@ -347,6 +347,11 @@ export default function Exam() {
   if (!current) return <p className="muted">Soal belum tersedia.</p>;
 
   const lowTime = remaining < 5 * 60_000;
+  // Laju: sisa detik dibagi sisa soal, dibandingkan jatah rata-rata ujian.
+  const unanswered = questions.length - answeredCount;
+  const budgetSec = Math.round((attempt.minutes * 60) / questions.length);
+  const paceSec = unanswered > 0 ? Math.round(remaining / 1000 / unanswered) : 0;
+  const paceState = unanswered === 0 ? "selesai" : paceSec < budgetSec * 0.6 ? "tergesa" : paceSec > budgetSec * 1.8 ? "longgar" : "pas";
   const sections = SECTIONS.map((name) => ({
     name,
     items: questions.map((q, i) => ({ q, i })).filter(({ q }) => q.section === name),
@@ -362,13 +367,16 @@ export default function Exam() {
             {answeredCount}/{questions.length} terjawab
             {doubtful ? ` · ${doubtful} ragu` : ""}
           </span>
+          <span className={`small pace pace-${paceState}`} title={`Jatah rata-rata ${budgetSec} detik per soal`}>
+            {unanswered === 0 ? "semua terjawab" : `± ${paceSec} dtk/soal sisa`}
+          </span>
         </div>
         <div className={lowTime ? "exam-timer danger" : "exam-timer"} aria-live="off">
           {formatDuration(remaining)}
         </div>
         <div className="exam-tools">
           <div className="progress" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}>
-            <span style={{ width: `${progress}%` }} />
+            <span style={{ transform: `scaleX(${progress / 100})` }} />
           </div>
           <button type="button" className="btn btn-sm" onClick={() => void toggleFullscreen()}>
             {fullscreen ? "Keluar layar penuh" : "Layar penuh"}
@@ -411,9 +419,9 @@ export default function Exam() {
             </div>
           ))}
           <div className="nav-legend small muted">
-            <span><i className="dot dot-done" /> terjawab</span>
-            <span><i className="dot dot-doubt" /> ragu</span>
-            <span><i className="dot" /> belum</span>
+            <span><i className="legend-mark legend-mark-done" /> terjawab</span>
+            <span><i className="legend-mark legend-mark-doubt" /> ragu</span>
+            <span><i className="legend-mark" /> belum</span>
           </div>
         </aside>
 
@@ -467,11 +475,11 @@ export default function Exam() {
 
           <footer className="exam-actions">
             <button className="btn" type="button" disabled={index === 0} onClick={() => goto(index - 1)}>
-              ← Sebelumnya
+              Sebelumnya
             </button>
             {index < questions.length - 1 ? (
               <button className="btn btn-primary" type="button" onClick={() => goto(index + 1)}>
-                Berikutnya →
+                Berikutnya
               </button>
             ) : (
               <button className="btn btn-primary" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
@@ -484,8 +492,8 @@ export default function Exam() {
 
       <div className="exam-foot">
         <span className="muted small">
-          Tekan A–{LABELS[(current.options.length || 4) - 1]} untuk memilih, ← → pindah soal. Menyalin, menempel, klik
-          kanan, dan pintasan DevTools diblokir serta dicatat.
+          Tekan A sampai {LABELS[(current.options.length || 4) - 1]} untuk memilih, tombol panah untuk pindah soal. Menyalin,
+          menempel, klik kanan, dan pintasan DevTools diblokir serta dicatat.
         </span>
         <button className="btn btn-ghost btn-sm" type="button" onClick={() => setConfirming(true)} disabled={submitting}>
           Akhiri sekarang
@@ -547,6 +555,7 @@ function ResultView({
   user: { id: number } | null;
 }) {
   const cheating = result.severity === "cheat";
+  const wrongIds = (result.detail ?? []).filter((d) => !d.correct).map((d) => d.id).slice(0, 25);
   const skd = result.breakdown.kind === "skd" ? result.breakdown : null;
   const skb = result.breakdown.kind === "skb" ? result.breakdown : null;
 
@@ -565,7 +574,7 @@ function ResultView({
         </div>
         <div className="result-verdict">
           {cheating ? (
-            <span className="badge badge-cheat">Terindikasi curang — tidak bisa masuk peringkat</span>
+            <span className="badge badge-cheat">Terindikasi curang; tidak bisa masuk peringkat</span>
           ) : result.severity === "warn" ? (
             <span className="badge badge-warn">Ada sinyal perlu ditinjau</span>
           ) : (
@@ -636,7 +645,7 @@ function ResultView({
                   {flag.severity}
                 </span>{" "}
                 {flag.label}
-                {flag.detail ? <span className="muted small"> — {flag.detail}</span> : null}
+                {flag.detail ? <span className="muted small"> ({flag.detail})</span> : null}
               </li>
             ))}
           </ul>
@@ -660,6 +669,11 @@ function ResultView({
           <button className="btn" type="button" onClick={onReview}>
             Lihat pembahasan
           </button>
+          {wrongIds.length > 0 ? (
+            <Link className="btn" to={`/dril?ids=${encodeURIComponent(wrongIds.join(","))}`}>
+              Ulangi {wrongIds.length} soal salah
+            </Link>
+          ) : null}
           <Link className="btn btn-ghost" to="/latihan">
             Latihan lagi
           </Link>

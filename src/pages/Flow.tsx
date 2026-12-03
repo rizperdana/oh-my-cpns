@@ -80,43 +80,45 @@ export default function Flow() {
         <article className="card">
           <h2>Format dan ambang batas SKD</h2>
           <p className="muted small">
-            {skdFormat.questions} soal / {skdFormat.minutes} menit — TWK {skdFormat.twk}, TIU {skdFormat.tiu}, TKP{" "}
-            {skdFormat.tkp}.
+            {skdFormat.questions} soal / {skdFormat.minutes} menit (TWK {skdFormat.twk}, TIU {skdFormat.tiu}, TKP{" "}
+            {skdFormat.tkp}).
           </p>
-          <table className="table table-tight">
-            <thead>
-              <tr>
-                <th>Formasi</th>
-                <th className="num">TWK</th>
-                <th className="num">TIU</th>
-                <th className="num">TKP</th>
-                <th className="num">Total</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Umum</td>
-                <td className="num">{umum.twk ?? "—"}</td>
-                <td className="num">{umum.tiu ?? "—"}</td>
-                <td className="num">{umum.tkp ?? "—"}</td>
-                <td className="num">—</td>
-              </tr>
-              <tr>
-                <td>Cum laude</td>
-                <td className="num">—</td>
-                <td className="num">{cumlaude.tiu ?? "—"}</td>
-                <td className="num">—</td>
-                <td className="num">{cumlaude.total ?? "—"}</td>
-              </tr>
-              <tr>
-                <td>Disabilitas / Papua</td>
-                <td className="num">—</td>
-                <td className="num">{disabilitas.tiu ?? "—"}</td>
-                <td className="num">—</td>
-                <td className="num">{disabilitas.total ?? "—"}</td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="table-wrap">
+            <table className="table table-tight table-stack">
+              <thead>
+                <tr>
+                  <th scope="col">Formasi</th>
+                  <th className="num" scope="col">TWK</th>
+                  <th className="num" scope="col">TIU</th>
+                  <th className="num" scope="col">TKP</th>
+                  <th className="num" scope="col">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="Formasi">Umum</td>
+                  <td className="num" data-label="TWK">{umum.twk ?? "-"}</td>
+                  <td className="num" data-label="TIU">{umum.tiu ?? "-"}</td>
+                  <td className="num" data-label="TKP">{umum.tkp ?? "-"}</td>
+                  <td className="num" data-label="Total">-</td>
+                </tr>
+                <tr>
+                  <td data-label="Formasi">Cum laude</td>
+                  <td className="num" data-label="TWK">-</td>
+                  <td className="num" data-label="TIU">{cumlaude.tiu ?? "-"}</td>
+                  <td className="num" data-label="TKP">-</td>
+                  <td className="num" data-label="Total">{cumlaude.total ?? "-"}</td>
+                </tr>
+                <tr>
+                  <td data-label="Formasi">Disabilitas / Papua</td>
+                  <td className="num" data-label="TWK">-</td>
+                  <td className="num" data-label="TIU">{disabilitas.tiu ?? "-"}</td>
+                  <td className="num" data-label="TKP">-</td>
+                  <td className="num" data-label="Total">{disabilitas.total ?? "-"}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <p className="muted small">Bobot nilai akhir: SKD {weights.skd}% · SKB {weights.skb}%.</p>
           <p className="muted small">{rankingRule}.</p>
         </article>

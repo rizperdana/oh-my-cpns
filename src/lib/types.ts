@@ -14,9 +14,21 @@ export interface SkbGroup {
   count?: number;
 }
 
+export interface LiveStats {
+  snapshot: string;
+  source: string;
+  note: string;
+  totals: { registered: number; submitted: number };
+  quota: { published: number; total: number };
+  agencyCount: number;
+  submitRate: number;
+  notPublished: { agency: string; quota: number | null }[];
+}
+
 export interface Meta {
   banks: { twk: number; tiu: number; tkp: number; skb: SkbGroup[]; total: number };
   skbGroups: SkbGroup[];
+  live: LiveStats;
   user: User | null;
 }
 
@@ -47,6 +59,16 @@ export interface Formation {
   pdf: string | null;
   page: number | null;
   skbGroupLabel?: string;
+  est_applicants: number | null;
+  est_low: number | null;
+  est_high: number | null;
+  live_applicants: number | null;
+  live_submitted: number | null;
+  live_odds: number | null;
+  live_submitted_odds: number | null;
+  live_demand: "padat" | "sedang" | "sepi" | null;
+  odds: number | null;
+  demand: "padat" | "sedang" | "sepi" | null;
 }
 
 export interface Facets {
@@ -55,6 +77,7 @@ export interface Facets {
   groups: { grp: string; n: number; label: string }[];
   majors: { major: string; n: number }[];
   totals: { formations: number; quota: number };
+  live: LiveStats;
 }
 
 export interface ClientQuestion {
@@ -210,4 +233,27 @@ export interface FlowData {
     requirements: string[];
   };
   faq: { q: string; a: string }[];
+}
+
+export interface TopicStat {
+  section: string;
+  topic: string;
+  answered: number;
+  correct: number;
+  points: number;
+  max: number;
+  accuracy: number;
+}
+
+export interface Progress {
+  attempts: number;
+  rankAttempts: number;
+  streak: { current: number; best: number };
+  best: { twk: number; tiu: number; tkp: number; total: number };
+  latest: { twk: number; tiu: number; tkp: number; total: number } | null;
+  threshold: { twk: number; tiu: number; tkp: number; total: number };
+  weakest: "TWK" | "TIU" | "TKP" | null;
+  ready: boolean;
+  topics: TopicStat[];
+  focus: TopicStat | null;
 }

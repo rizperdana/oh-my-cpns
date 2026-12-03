@@ -68,6 +68,9 @@ export type Breakdown = SkdBreakdown | SkbBreakdown;
 const POINT_PER_CORRECT = 5;
 const MAX_TKP_WEIGHT = 5;
 
+/** Ambang batas SKD KemenPAN-RB 2026: per subtes dan total. */
+export const SKD_THRESHOLD = { twk: 65, tiu: 80, tkp: 166, total: 311 } as const;
+
 export function scoreAttempt(
   mode: "skd" | "skb",
   questions: Question[],
@@ -101,7 +104,7 @@ export function scoreAttempt(
       if (d.correct) s.correct += 1;
       s.max += q.section === "TKP" ? MAX_TKP_WEIGHT : POINT_PER_CORRECT;
     }
-    const threshold = { twk: 65, tiu: 80, tkp: 166, total: 311 };
+    const threshold = SKD_THRESHOLD;
     const passed = {
       twk: sections.TWK.points >= threshold.twk,
       tiu: sections.TIU.points >= threshold.tiu,

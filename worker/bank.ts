@@ -279,15 +279,25 @@ export function buildDrill(
   count: number,
   seed: string,
   groupKey?: string | null,
+  topic?: string | null,
 ): Question[] {
   const rand = mulberry32(seedFrom(seed));
+  const topicMatch = (q: Question) => !topic || q.topic.toLowerCase() === topic.toLowerCase();
   if (section === "SKB") {
     const bank = (groupKey && SKB_BANKS.get(groupKey)) || SKB_BANKS.get("administrasi")!;
     const ownCount = Math.max(0, count - Math.ceil(count * 0.2));
-    const own = pickByTopic(bank.questions, ownCount, rand);
-    return [...own, ...pickByTopic(UMUM_QUESTIONS, count - own.length, rand)];
+    const own = pickByTopic(bank.questions.filter(topicMatch), ownCount, rand);
+    return [...own, ...pickByTopic(UMUM_QUESTIONS.filter(topicMatch), count - own.length, rand)];
   }
-  return pickByTopic(SKD_BANK[section], count, rand);
+  return pickByTopic(SKD_BANK[section].filter(topicMatch), count, rand);
+}
+
+export function listTopics(section: DrillSection, groupKey?: string | null): string[] {
+  const pool =
+    section === "SKB"
+      ? ((groupKey && SKB_BANKS.get(groupKey)) || SKB_BANKS.get("administrasi")!).questions
+      : SKD_BANK[section];
+  return [...new Set(pool.map((q) => q.topic))].sort((a, b) => a.localeCompare(b, "id"));
 }
 
 /** Soal + urutan opsi untuk latihan cepat, termasuk kunci dan pembahasan. */

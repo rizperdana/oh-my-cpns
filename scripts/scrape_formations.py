@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""Scrape CPNS 2026 formations (incl. salary) from the public SSCASN portal API.
+"""Scrape CPNS formations (incl. salary) from the public SSCASN portal API.
 
-Source: https://api-rekrutmen.bkn.go.id/portal/api/spf — the JSON payload the
-official /daftar-formasi page fetches. Each row is one *jenis formasi* of a
-jabatan at a unit/location; we group them into one formation per
-(instansi, jabatan, pendidikan, lokasi, usia) and fold the jenis quotas into
-quota_umum / quota_papua / quota_disabilitas / quota_cumlaude.
+Sumber: `portal/api/event` (daftar event) lalu satu payload per event di
+`portal/api/spf/<event_id>` — persis data yang dipakai halaman /daftar-formasi.
+Satu baris = satu *jenis formasi* sebuah jabatan pada unit/lokasi; baris
+digabung jadi satu formasi per (instansi, jabatan, pendidikan, lokasi, usia),
+lalu kuota tiap jenis dilipat ke quota_umum / quota_papua / quota_disabilitas /
+quota_cumlaude. Hanya pengadaan CPNS yang disimpan; event PPPK dilewati.
 
 Output:
     data/formations.json               list of formation records
     data/formation-requirements.json   { requirements_id: [str, ...] }
 
 Usage:
-    python3 scripts/scrape_formations.py [--cache /tmp/spf.json]
+    python3 scripts/scrape_formations.py [--cache /tmp/spf-events]
 """
 import hashlib
 import json
@@ -26,8 +27,8 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from extract_formations import edu_level, skb_group  # noqa: E402
 
-API = "https://api-rekrutmen.bkn.go.id/portal/api/spf"
-CACHE = "/tmp/spf.json"
+API = "https://api-rekrutmen.bkn.go.id/portal/api"
+CACHE = "/tmp/spf-events"
 OUT = os.path.join(ROOT, "data", "formations.json")
 OUT_REQ = os.path.join(ROOT, "data", "formation-requirements.json")
 
@@ -67,17 +68,34 @@ PROVINCES = [
 KAB_RE = re.compile(r"\b(Kab\.|Kabupaten|Kota)\s+([A-Z][A-Za-z .]{2,40})")
 
 
-def load(cache):
-    if os.path.exists(cache):
-        return json.load(open(cache, encoding="utf-8"))
-    req = urllib.request.Request(API, headers={
+def fetch_json(url):
+    req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/141 Safari/537.36",
         "accept": "application/json",
     })
-    with urllib.request.urlopen(req, timeout=180) as res:
-        payload = json.loads(res.read().decode("utf-8"))
-    json.dump(payload, open(cache, "w", encoding="utf-8"))
-    return payload
+    with urllib.request.urlopen(req, timeout=240) as res:
+        return json.loads(res.read().decode("utf-8"))
+
+
+def load(cache_dir):
+    """Baris CPNS dari seluruh event; tiap event di-cache per event_id."""
+    os.makedirs(cache_dir, exist_ok=True)
+    events_file = os.path.join(cache_dir, "events.json")
+    if os.path.exists(events_file):
+        events = json.load(open(events_file, encoding="utf-8"))
+    else:
+        events = fetch_json(f"{API}/event")
+        json.dump(events, open(events_file, "w", encoding="utf-8"))
+    rows = []
+    for ev in events["data"]:
+        path = os.path.join(cache_dir, f"spf-{ev['event_id']}.json")
+        if os.path.exists(path):
+            payload = json.load(open(path, encoding="utf-8"))
+        else:
+            payload = fetch_json(f"{API}/spf/{ev['event_id']}")
+            json.dump(payload, open(path, "w", encoding="utf-8"))
+        rows.extend(payload.get("data") or [])
+    return rows
 
 
 def agency_short(name):
@@ -117,8 +135,8 @@ def main():
     args = sys.argv[1:]
     if "--cache" in args:
         cache = args[args.index("--cache") + 1]
-    payload = load(cache)
-    rows = [r for r in payload["data"] if r.get("jenis_pengadaan") == "CPNS"]
+    payload_rows = load(cache)
+    rows = [r for r in payload_rows if r.get("jenis_pengadaan") == "CPNS"]
 
     groups = {}
     order = []

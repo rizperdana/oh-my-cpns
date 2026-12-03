@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { api, errorMessage, formatDuration } from "../lib/api";
 import { useAuth } from "../lib/auth";
-import type { AttemptSummary, Formation } from "../lib/types";
+import type { AttemptSummary, Formation, Progress } from "../lib/types";
 
 export default function Profile() {
   const { user, loading, setUser } = useAuth();
@@ -18,6 +18,7 @@ export default function Profile() {
   const [confirmName, setConfirmName] = useState("");
   const [confirmPw, setConfirmPw] = useState("");
   const [dangerBusy, setDangerBusy] = useState(false);
+  const [progress, setProgress] = useState<Progress | null>(null);
 
   useEffect(() => {
     if (!loading && !user) navigate("/masuk", { replace: true });
@@ -26,8 +27,15 @@ export default function Profile() {
   useEffect(() => {
     if (!user) return;
     let alive = true;
-    api<{ attempts: AttemptSummary[] }>("/api/attempts")
-      .then((res) => alive && setAttempts(res.attempts))
+    Promise.all([
+      api<{ attempts: AttemptSummary[] }>("/api/attempts"),
+      api<{ progress: Progress }>("/api/progress").catch(() => null),
+    ])
+      .then(([res, prog]) => {
+        if (!alive) return;
+        setAttempts(res.attempts);
+        if (prog) setProgress(prog.progress);
+      })
       .catch((err: Error) => alive && setError(err.message));
     if (user.formationId) {
       api<{ formation: Formation }>(`/api/formations/${user.formationId}`)
@@ -149,6 +157,102 @@ export default function Profile() {
         </article>
       </section>
 
+      {progress ? (
+        <section className="card readiness">
+          <div className="row-between">
+            <h2>Peta kesiapan SKD</h2>
+            <span className={`stamp-verdict${progress.ready ? " stamp-verdict-pass" : ""}`}>
+              {progress.ready ? "Semua ambang terlewati" : "Belum semua ambang"}
+            </span>
+          </div>
+          <p className="muted small">
+            Skor terbaik tiap subtes dibandingkan ambang batas resmi (TWK 65, TIU 80, TKP 166, total 311). Bar
+            menunjukkan posisi terbaik Anda; tanda pada bar adalah ambang lolos.
+          </p>
+          <ul className="meters">
+            {(["TWK", "TIU", "TKP"] as const).map((key) => {
+              const k = key.toLowerCase() as "twk" | "tiu" | "tkp";
+              const value = progress.best[k];
+              const threshold = progress.threshold[k];
+              const max = key === "TWK" ? 150 : key === "TIU" ? 175 : 225;
+              return (
+                <li key={key}>
+                  <span className="meter-label">{key}</span>
+                  <span className="meter-bar" role="img" aria-label={`${key} ${value} dari ambang ${threshold}`}>
+                    <span className="meter-fill" style={{ width: `${Math.min(100, (value / max) * 100)}%` }} />
+                    <span className="meter-mark" style={{ left: `${(threshold / max) * 100}%` }} />
+                  </span>
+                  <span className="meter-value small">
+                    {value}
+                    <span className="muted"> / ambang {threshold}</span>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+          <p className="small">
+            Rentetan latihan: <strong>{progress.streak.current} hari</strong>
+            {progress.streak.best > 1 ? <span className="muted"> · terpanjang {progress.streak.best} hari</span> : null}
+          </p>
+          {progress.weakest ? (
+            <p className="small">
+              Fokus berikutnya: <strong>{progress.weakest}</strong> masih di bawah ambang.{" "}
+              <Link to={`/dril?section=${progress.weakest}`} className="link">
+                Dril {progress.weakest} sekarang
+              </Link>
+            </p>
+          ) : progress.attempts > 0 ? (
+            <p className="small muted">Semua subtes sudah di atas ambang pada latihan terbaik Anda.</p>
+          ) : (
+            <p className="muted small">
+              Belum ada data. Selesaikan satu latihan SKD untuk melihat peta kesiapan.{" "}
+              <Link to="/latihan" className="link">
+                Mulai SKD
+              </Link>
+            </p>
+          )}
+          {progress.topics.length > 0 ? (
+            <>
+              <h3 className="small-heading">Topik paling lemah</h3>
+              <div className="table-wrap">
+                <table className="table table-tight table-stack">
+                  <thead>
+                    <tr>
+                      <th scope="col">Topik</th>
+                      <th scope="col">Subtes</th>
+                      <th className="num" scope="col">Akurasi</th>
+                      <th className="num" scope="col">Soal</th>
+                      <th scope="col"><span className="sr-only">Aksi</span></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {progress.topics.slice(0, 5).map((t) => (
+                      <tr key={`${t.section}-${t.topic}`}>
+                        <td data-label="Topik">{t.topic}</td>
+                        <td className="small muted" data-label="Subtes">{t.section}</td>
+                        <td className="num" data-label="Akurasi">{t.accuracy}%</td>
+                        <td className="num small muted" data-label="Soal">{t.answered}</td>
+                        <td className="num" data-label="Aksi">
+                          <Link
+                            to={`/dril?section=${t.section}&topic=${encodeURIComponent(t.topic)}`}
+                            className="link small"
+                          >
+                            Dril
+                          </Link>
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="muted small">
+                Akurasi dihitung dari skor per soal (TKP memakai bobot), minimal tiga soal terjawab.
+              </p>
+            </>
+          ) : null}
+        </section>
+      ) : null}
+
       <section className="card">
         <h2>Formasi target</h2>
         {formation ? (
@@ -157,7 +261,7 @@ export default function Profile() {
               <Link to={`/formasi/${formation.id}`} className="link">
                 {formation.title}
               </Link>{" "}
-              — {formation.agency}
+              ({formation.agency})
             </p>
             <p className="muted small">
               Rumpun SKB: {formation.skbGroupLabel ?? formation.skb_group}. Latihan SKB otomatis memakai rumpun ini.
@@ -194,30 +298,30 @@ export default function Profile() {
           </p>
         ) : (
           <div className="table-wrap">
-            <table className="table table-tight">
+            <table className="table table-tight table-wide table-stack">
               <thead>
                 <tr>
-                  <th>Tanggal</th>
-                  <th>Tes</th>
-                  <th>Rumpun</th>
-                  <th className="num">Skor</th>
-                  <th className="num">Waktu</th>
-                  <th>Status</th>
-                  <th />
+                  <th scope="col">Tanggal</th>
+                  <th scope="col">Tes</th>
+                  <th scope="col">Rumpun</th>
+                  <th className="num" scope="col">Skor</th>
+                  <th className="num" scope="col">Waktu</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span className="sr-only">Aksi</span></th>
                 </tr>
               </thead>
               <tbody>
                 {attempts.map((a) => (
                   <tr key={a.id}>
-                    <td className="small">{new Date(a.startedAt).toLocaleDateString("id-ID", { day: "2-digit", month: "short", year: "numeric" })}</td>
-                    <td>{a.mode.toUpperCase()}</td>
-                    <td className="small">{a.groupLabel ?? "—"}</td>
-                    <td className="num cell-strong">
-                      {a.score ?? "—"}
+                    <td className="small" data-label="Tanggal">{new Date(a.startedAt).toLocaleDateString("id-ID", { day: "2-digit", month: "short", year: "numeric" })}</td>
+                    <td data-label="Tes">{a.mode.toUpperCase()}</td>
+                    <td className="small" data-label="Rumpun">{a.groupLabel ?? "-"}</td>
+                    <td className="num cell-strong" data-label="Skor">
+                      {a.score ?? "-"}
                       {a.maxScore ? <span className="muted small"> / {a.maxScore}</span> : null}
                     </td>
-                    <td className="num small">{a.durationMs ? formatDuration(a.durationMs) : "—"}</td>
-                    <td>
+                    <td className="num small" data-label="Waktu">{a.durationMs ? formatDuration(a.durationMs) : "-"}</td>
+                    <td data-label="Status">
                       {a.flagged ? (
                         <span className="badge badge-cheat">curang</span>
                       ) : a.submission === "rank" ? (
@@ -228,7 +332,7 @@ export default function Profile() {
                         <span className="badge badge-soft">berjalan</span>
                       )}
                     </td>
-                    <td>
+                    <td data-label="Aksi">
                       {a.finishedAt ? (
                         <Link to={`/ujian/${a.id}`} className="link small">
                           Lihat

@@ -73,7 +73,7 @@ export default function Leaderboard() {
         <div className="empty">
           <p>Belum ada skor peringkat di kategori ini.</p>
           <p className="small muted">
-            Jadilah yang pertama —{" "}
+            Jadilah yang pertama,{" "}
             <Link to="/latihan" className="link">
               mulai latihan
             </Link>
@@ -84,34 +84,34 @@ export default function Leaderboard() {
 
       {rows.length > 0 ? (
         <div className="table-wrap">
-          <table className="table">
+          <table className="table table-wide table-stack leaderboard">
             <thead>
               <tr>
-                <th className="num">#</th>
-                <th>Peserta</th>
-                <th>Formasi</th>
-                {mode === "skb" ? <th>Rumpun</th> : null}
-                <th className="num">Skor</th>
-                <th className="num">Waktu</th>
+                <th className="num" scope="col">#</th>
+                <th scope="col">Peserta</th>
+                <th scope="col">Formasi</th>
+                {mode === "skb" ? <th scope="col">Rumpun</th> : null}
+                <th className="num" scope="col">Skor</th>
+                <th className="num" scope="col">Waktu</th>
               </tr>
             </thead>
             <tbody>
               {rows.map((row) => (
                 <tr key={row.id}>
-                  <td className="num">{row.rank}</td>
-                  <td>
+                  <td className="num" data-label="#">{row.rank}</td>
+                  <td data-label="Peserta">
                     <span className="cell-strong">{row.display_name || row.username}</span>
                     <span className="cell-sub">@{row.username}</span>
                   </td>
-                  <td>
-                    {row.title ? <span className="cell-strong">{row.title}</span> : <span className="muted">—</span>}
+                  <td data-label="Formasi">
+                    {row.title ? <span className="cell-strong">{row.title}</span> : <span className="muted">-</span>}
                     {row.agency ? <span className="cell-sub">{row.agency}</span> : null}
                   </td>
-                  {mode === "skb" ? <td>{row.groupLabel ?? "—"}</td> : null}
-                  <td className="num cell-strong">
+                  {mode === "skb" ? <td data-label="Rumpun">{row.groupLabel ?? "-"}</td> : null}
+                  <td className="num cell-strong" data-label="Skor">
                     {row.score} <span className="muted small">/ {row.max_score}</span>
                   </td>
-                  <td className="num small">{formatDuration(row.duration_ms)}</td>
+                  <td className="num small" data-label="Waktu">{formatDuration(row.duration_ms)}</td>
                 </tr>
               ))}
             </tbody>

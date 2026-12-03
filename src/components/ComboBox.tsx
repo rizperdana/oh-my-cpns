@@ -129,7 +129,7 @@ export default function ComboBox({
             </li>
           ))}
           {list.length > shown.length ? (
-            <li className="combo-empty">{list.length - shown.length} opsi lain — ketik untuk menyaring.</li>
+            <li className="combo-empty">{list.length - shown.length} opsi lain, ketik untuk menyaring.</li>
           ) : null}
         </ul>
       ) : null}

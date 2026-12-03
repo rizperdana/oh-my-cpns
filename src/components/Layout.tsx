@@ -3,10 +3,10 @@ import type { ReactNode } from "react";
 import { useAuth } from "../lib/auth";
 
 const NAV = [
-  { to: "/formasi", label: "Formasi" },
-  { to: "/alur", label: "Alur CPNS" },
-  { to: "/latihan", label: "Latihan" },
-  { to: "/dril", label: "Dril cepat" },
+  { to: "/formasi", label: "Cari formasi" },
+  { to: "/alur", label: "Tahapan CPNS" },
+  { to: "/latihan", label: "Latihan soal" },
+  { to: "/dril", label: "Latihan cepat" },
   { to: "/peringkat", label: "Peringkat" },
 ];
 
@@ -19,11 +19,17 @@ export default function Layout({ children }: { children: ReactNode }) {
         Lewati ke konten
       </a>
       <header className="topbar">
-        <Link to="/" className="brand">
-          <span className="brand-mark">CPNS</span>
-          <span className="brand-text">Oh My CPNS</span>
+        <Link to="/" className="brand" aria-label="Oh My CPNS — beranda">
+          <span className="brand-mark" aria-hidden="true">
+            <svg className="brand-symbol" viewBox="0 0 24 24" fill="none">
+              <path d="M5 18.5h14M7 16V9.5l5-3 5 3V16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M10 16v-3.5h4V16" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
+              <path d="m9 8 1-2 2 1 2-1 1 2" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </span>
+          <span className="brand-text">Oh My CPNS<span className="brand-caption">Temani langkahmu menuju CPNS</span></span>
         </Link>
-        <nav className="nav">
+        <nav className="nav" aria-label="Navigasi utama">
           {NAV.map((item) => (
             <NavLink
               key={item.to}
@@ -53,7 +59,7 @@ export default function Layout({ children }: { children: ReactNode }) {
 
       <footer className="footer">
         <div>
-          <strong>Oh My CPNS</strong> — latihan SKD/SKB dan peta formasi CPNS {2026}.
+          <strong>Oh My CPNS</strong>: latihan SKD/SKB dan peta formasi CPNS {2026}.
         </div>
         <div className="muted small">
           Data formasi diambil dari pengumuman resmi instansi. Portal pendaftaran:{" "}
